@@ -4,7 +4,7 @@
     "code": "114/078",
     "name": "メガルカリオZex 【MUR】{114/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93438.webp",
-    "priceA": 40000,
+    "priceA": 35000,
     "priceB": 27000,
     "priceC": 13000,
     "priceD": 2200
@@ -64,10 +64,10 @@
     "code": "109/078",
     "name": "シンボラーex 【SAR】{109/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93433.webp",
-    "priceA": 400,
+    "priceA": 500,
     "priceB": 250,
     "priceC": 150,
-    "priceD": 20
+    "priceD": 25
   },
   {
     "rarity": "SR",
@@ -854,20 +854,20 @@
     "code": "128/103",
     "name": "ミュウツーex 30th【SAR】{128/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85233.webp",
-    "priceA": 1800,
-    "priceB": 1260,
-    "priceC": 720,
-    "priceD": 90
+    "priceA": 1700,
+    "priceB": 1190,
+    "priceC": 680,
+    "priceD": 85
   },
   {
     "rarity": "SAR",
     "code": "130/103",
     "name": "ニンフィアex 30th【SAR】{130/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85235.webp",
-    "priceA": 1300,
-    "priceB": 910,
-    "priceC": 520,
-    "priceD": 65
+    "priceA": 1400,
+    "priceB": 980,
+    "priceC": 560,
+    "priceD": 70
   },
   {
     "rarity": "SAR",
