@@ -4,7 +4,7 @@
     "code": "114/078",
     "name": "メガルカリオZex 【MUR】{114/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93438.webp",
-    "priceA": 35000,
+    "priceA": 36000,
     "priceB": 27000,
     "priceC": 13000,
     "priceD": 2200
@@ -14,7 +14,7 @@
     "code": "110/078",
     "name": "メガルカリオZex 【SAR】{110/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93434.webp",
-    "priceA": 7500,
+    "priceA": 8200,
     "priceB": 5100,
     "priceC": 2500,
     "priceD": 420
@@ -64,20 +64,20 @@
     "code": "109/078",
     "name": "シンボラーex 【SAR】{109/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93433.webp",
-    "priceA": 500,
+    "priceA": 600,
     "priceB": 250,
     "priceC": 150,
-    "priceD": 25
+    "priceD": 30
   },
   {
     "rarity": "SR",
     "code": "096/078",
     "name": "メガルカリオZex 【SR】{096/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93420.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SR",
@@ -94,20 +94,20 @@
     "code": "105/078",
     "name": "テレパス超エネルギー 【SR】{105/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93429.webp",
-    "priceA": 400,
+    "priceA": 300,
     "priceB": 250,
     "priceC": 150,
-    "priceD": 20
+    "priceD": 15
   },
   {
     "rarity": "SR",
     "code": "101/078",
     "name": "コルニの本気 【SR】{101/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93425.webp",
-    "priceA": 300,
+    "priceA": 400,
     "priceB": 200,
     "priceC": 100,
-    "priceD": 15
+    "priceD": 20
   },
   {
     "rarity": "SR",
@@ -244,10 +244,10 @@
     "code": "081/078",
     "name": "カメックス 【AR】{081/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93405.webp",
-    "priceA": 500,
-    "priceB": 350,
-    "priceC": 200,
-    "priceD": 25
+    "priceA": 600,
+    "priceB": 420,
+    "priceC": 240,
+    "priceD": 30
   },
   {
     "rarity": "AR",
@@ -364,10 +364,10 @@
     "code": "057/078",
     "name": "メガルカリオZex 【RR】{057/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93362.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 300,
+    "priceB": 210,
+    "priceC": 120,
+    "priceD": 15
   },
   {
     "rarity": "RR",
@@ -494,10 +494,10 @@
     "code": "141/103",
     "name": "ひかるセレビィ LV.18 30th/復刻版【-】{141/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85116.webp",
-    "priceA": 800,
-    "priceB": 560,
-    "priceC": 320,
-    "priceD": 40
+    "priceA": 700,
+    "priceB": 490,
+    "priceC": 280,
+    "priceD": 35
   },
   {
     "rarity": "復刻版",
