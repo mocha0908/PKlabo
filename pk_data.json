@@ -1,1315 +1,5 @@
 [
   {
-    "rarity": "MUR",
-    "code": "114/078",
-    "name": "メガルカリオZex 【MUR】{114/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93438.webp",
-    "priceA": 28000,
-    "priceB": 19600,
-    "priceC": 11200,
-    "priceD": 1400
-  },
-  {
-    "rarity": "SAR",
-    "code": "110/078",
-    "name": "メガルカリオZex 【SAR】{110/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93434.webp",
-    "priceA": 8000,
-    "priceB": 5600,
-    "priceC": 3200,
-    "priceD": 400
-  },
-  {
-    "rarity": "SAR",
-    "code": "108/078",
-    "name": "メガアブソルZex 【SAR】{108/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93432.webp",
-    "priceA": 3400,
-    "priceB": 2380,
-    "priceC": 1360,
-    "priceD": 170
-  },
-  {
-    "rarity": "SAR",
-    "code": "111/078",
-    "name": "メガガブリアスZex 【SAR】{111/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93435.webp",
-    "priceA": 3000,
-    "priceB": 2100,
-    "priceC": 1200,
-    "priceD": 150
-  },
-  {
-    "rarity": "SAR",
-    "code": "112/078",
-    "name": "コルニの本気 【SAR】{112/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93436.webp",
-    "priceA": 1400,
-    "priceB": 980,
-    "priceC": 560,
-    "priceD": 70
-  },
-  {
-    "rarity": "SAR",
-    "code": "113/078",
-    "name": "マキシの熱血 【SAR】{113/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93437.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
-  },
-  {
-    "rarity": "SAR",
-    "code": "109/078",
-    "name": "シンボラーex 【SAR】{109/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93433.webp",
-    "priceA": 300,
-    "priceB": 250,
-    "priceC": 150,
-    "priceD": 15
-  },
-  {
-    "rarity": "SR",
-    "code": "096/078",
-    "name": "メガルカリオZex 【SR】{096/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93420.webp",
-    "priceA": 1400,
-    "priceB": 980,
-    "priceC": 560,
-    "priceD": 70
-  },
-  {
-    "rarity": "SR",
-    "code": "093/078",
-    "name": "メガアブソルZex 【SR】{093/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93417.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
-  },
-  {
-    "rarity": "SR",
-    "code": "105/078",
-    "name": "テレパス超エネルギー 【SR】{105/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93429.webp",
-    "priceA": 400,
-    "priceB": 250,
-    "priceC": 150,
-    "priceD": 20
-  },
-  {
-    "rarity": "SR",
-    "code": "101/078",
-    "name": "コルニの本気 【SR】{101/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93425.webp",
-    "priceA": 600,
-    "priceB": 420,
-    "priceC": 240,
-    "priceD": 30
-  },
-  {
-    "rarity": "SR",
-    "code": "098/078",
-    "name": "メガガブリアスZex 【SR】{098/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93422.webp",
-    "priceA": 300,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 15
-  },
-  {
-    "rarity": "SR",
-    "code": "099/078",
-    "name": "ポケギア3.0 【SR】{099/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93423.webp",
-    "priceA": 200,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 10
-  },
-  {
-    "rarity": "SR",
-    "code": "091/078",
-    "name": "ジュカインex 【SR】{091/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93415.webp",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "SR",
-    "code": "092/078",
-    "name": "フローゼルex 【SR】{092/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93416.webp",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "SR",
-    "code": "094/078",
-    "name": "シンボラーex 【SR】{094/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93418.webp",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "SR",
-    "code": "095/078",
-    "name": "メガキラフロルex 【SR】{095/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93419.webp",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "SR",
-    "code": "097/078",
-    "name": "トゲデマルex 【SR】{097/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93421.webp",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "SR",
-    "code": "102/078",
-    "name": "マキシの熱血 【SR】{102/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93426.webp",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "SR",
-    "code": "103/078",
-    "name": "レポーター 【SR】{103/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93427.webp",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "SR",
-    "code": "100/078",
-    "name": "きずなのタスキ 【SR】{100/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93424.webp",
-    "priceA": 20,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "SR",
-    "code": "104/078",
-    "name": "ファイトアリーナ 【SR】{104/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93428.webp",
-    "priceA": 20,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "SR",
-    "code": "106/078",
-    "name": "シャドー悪エネルギー 【SR】{106/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93430.webp",
-    "priceA": 20,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "SR",
-    "code": "107/078",
-    "name": "マグネット鋼エネルギー 【SR】{107/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93431.webp",
-    "priceA": 20,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "AR",
-    "code": "081/078",
-    "name": "カメックス 【AR】{081/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93405.webp",
-    "priceA": 800,
-    "priceB": 560,
-    "priceC": 320,
-    "priceD": 40
-  },
-  {
-    "rarity": "AR",
-    "code": "080/078",
-    "name": "キュウコン 【AR】{080/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93404.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "079/078",
-    "name": "マダツボミ 【AR】{079/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93403.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "082/078",
-    "name": "ブイゼル 【AR】{082/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93406.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "083/078",
-    "name": "ヤレユータン 【AR】{083/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93407.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "084/078",
-    "name": "ブリムオン 【AR】{084/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93408.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "085/078",
-    "name": "リオル 【AR】{085/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93409.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "086/078",
-    "name": "ルチャブル 【AR】{086/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93410.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "087/078",
-    "name": "タイレーツ 【AR】{087/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93411.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "088/078",
-    "name": "キラーメ 【AR】{088/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93412.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "089/078",
-    "name": "ペルシアン 【AR】{089/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93413.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "AR",
-    "code": "090/078",
-    "name": "レジギガス 【AR】{090/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93414.webp",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 20
-  },
-  {
-    "rarity": "RR",
-    "code": "057/078",
-    "name": "メガルカリオZex 【RR】{057/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93362.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "RR",
-    "code": "030/078",
-    "name": "メガアブソルZex 【RR】{030/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93335.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 4,
-    "priceD": 1
-  },
-  {
-    "rarity": "RR",
-    "code": "008/078",
-    "name": "ジュカインex 【RR】{008/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93313.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 4,
-    "priceD": 1
-  },
-  {
-    "rarity": "RR",
-    "code": "020/078",
-    "name": "フローゼルex 【RR】{020/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93325.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 4,
-    "priceD": 1
-  },
-  {
-    "rarity": "RR",
-    "code": "031/078",
-    "name": "シンボラーex 【RR】{031/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93336.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 4,
-    "priceD": 1
-  },
-  {
-    "rarity": "RR",
-    "code": "054/078",
-    "name": "メガキラフロルex 【RR】{054/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93359.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 4,
-    "priceD": 1
-  },
-  {
-    "rarity": "RR",
-    "code": "059/078",
-    "name": "トゲデマルex 【RR】{059/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93364.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 4,
-    "priceD": 1
-  },
-  {
-    "rarity": "RR",
-    "code": "067/078",
-    "name": "メガガブリアスZex 【RR】{067/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93372.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 4,
-    "priceD": 1
-  },
-  {
-    "rarity": "復刻版",
-    "code": "137/103",
-    "name": "リザードン LV.76 30th/復刻版【-】{137/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85112.webp",
-    "priceA": 9000,
-    "priceB": 6300,
-    "priceC": 3600,
-    "priceD": 450
-  },
-  {
-    "rarity": "復刻版",
-    "code": "142/103",
-    "name": "ルギア 30th/復刻版/クリスタルタイプ【-】{142/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85117.webp",
-    "priceA": 10000,
-    "priceB": 7000,
-    "priceC": 4000,
-    "priceD": 500
-  },
-  {
-    "rarity": "復刻版",
-    "code": "165/103",
-    "name": "コイキング 30th/復刻版【-】{165/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85139.webp",
-    "priceA": 3500,
-    "priceB": 2450,
-    "priceC": 1400,
-    "priceD": 175
-  },
-  {
-    "rarity": "復刻版",
-    "code": "150/103",
-    "name": "ゲンガー 30th/復刻版/グレート【-】{150/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85125.webp",
-    "priceA": 2000,
-    "priceB": 1400,
-    "priceC": 800,
-    "priceD": 100
-  },
-  {
-    "rarity": "復刻版",
-    "code": "136/103",
-    "name": "ピカチュウ LV.12 30th/復刻版【-】{136/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85111.webp",
-    "priceA": 2400,
-    "priceB": 1680,
-    "priceC": 960,
-    "priceD": 120
-  },
-  {
-    "rarity": "復刻版",
-    "code": "141/103",
-    "name": "ひかるセレビィ LV.18 30th/復刻版【-】{141/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85116.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
-  },
-  {
-    "rarity": "復刻版",
-    "code": "160/103",
-    "name": "ピカチュウ&ゼクロムGX 30th/復刻版【-】{160/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85134.webp",
-    "priceA": 900,
-    "priceB": 630,
-    "priceC": 360,
-    "priceD": 45
-  },
-  {
-    "rarity": "復刻版",
-    "code": "151/103+152/103",
-    "name": "ダークライ＆クレセリアLEGEND 30th/復刻版【-】{151/103+152/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85126.webp",
-    "priceA": 600,
-    "priceB": 420,
-    "priceC": 240,
-    "priceD": 30
-  },
-  {
-    "rarity": "復刻版",
-    "code": "154/103",
-    "name": "レックウザEX 30th/復刻版【-】{154/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85128.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
-  },
-  {
-    "rarity": "復刻版",
-    "code": "144/103",
-    "name": "わるいバンギラス 30th/復刻版【-】{144/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85119.webp",
-    "priceA": 700,
-    "priceB": 490,
-    "priceC": 280,
-    "priceD": 35
-  },
-  {
-    "rarity": "復刻版",
-    "code": "163/103",
-    "name": "ミュウVMAX 30th/復刻版【-】{163/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85137.webp",
-    "priceA": 600,
-    "priceB": 420,
-    "priceC": 240,
-    "priceD": 30
-  },
-  {
-    "rarity": "復刻版",
-    "code": "153/103",
-    "name": "N 30th/復刻版【-】{153/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85127.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "復刻版",
-    "code": "151/103",
-    "name": "(上)ダークライ＆クレセリアLEGEND 30th/復刻版【-】{151/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85729.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "復刻版",
-    "code": "152/103",
-    "name": "(下)ダークライ＆クレセリアLEGEND 30th/復刻版【-】{152/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85730.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "復刻版",
-    "code": "138/103",
-    "name": "カスミ 30th/復刻版【-】{138/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85113.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "復刻版",
-    "code": "146/103",
-    "name": "メタグロスδ-デルタ種 30th/復刻版【-】{146/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85121.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "復刻版",
-    "code": "139/103",
-    "name": "エリカのプリン LV.13 30th/復刻版【-】{139/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85114.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "145/103",
-    "name": "ハッサムex 30th/復刻版【-】{145/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85120.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "156/103",
-    "name": "MサーナイトEX 30th/復刻版【-】{156/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85130.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "復刻版",
-    "code": "162/103",
-    "name": "ライコウ 30th/復刻版【-】{162/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85136.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "復刻版",
-    "code": "147/103",
-    "name": "パルキアLV.X 30th/復刻版【-】{147/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85122.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "140/103",
-    "name": "ニューラ LV.34 30th/復刻版【-】{140/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85115.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "143/103",
-    "name": "エネコロロ 30th/復刻版【-】{143/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85118.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "148/103",
-    "name": "ユクシー LV.55 30th/復刻版【-】{148/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85123.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "149/103",
-    "name": "クロバットG LV.44 30th/復刻版【-】{149/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85124.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "155/103",
-    "name": "ゲノセクトEX 30th/復刻版【-】{155/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85129.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "157/103",
-    "name": "ゲッコウガBREAK 30th/復刻版【-】{157/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85131.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "158/103",
-    "name": "ソルガレオGX 30th/復刻版【-】{158/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85132.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "159/103",
-    "name": "マッシブーンGX 30th/復刻版【-】{159/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85133.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "161/103",
-    "name": "ザシアンV 30th/復刻版【-】{161/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85135.webp",
-    "priceA": 250,
-    "priceB": 175,
-    "priceC": 100,
-    "priceD": 13
-  },
-  {
-    "rarity": "復刻版",
-    "code": "164/103",
-    "name": "アルセウスVSTAR 30th/復刻版【-】{164/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85138.webp",
-    "priceA": 300,
-    "priceB": 210,
-    "priceC": 120,
-    "priceD": 15
-  },
-  {
-    "rarity": "FUR",
-    "code": "131/M-P",
-    "name": "ピカチュウex 未開封/FUR仕様/30th【-】{131/M-P}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85738.webp",
-    "priceA": 16000,
-    "priceB": 11200,
-    "priceC": 6400,
-    "priceD": 800
-  },
-  {
-    "rarity": "FUR",
-    "code": "131/M-P",
-    "name": "ピカチュウex FUR仕様/30th【-】{131/M-P}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85340.webp",
-    "priceA": 14000,
-    "priceB": 9800,
-    "priceC": 5600,
-    "priceD": 700
-  },
-  {
-    "rarity": "FUR",
-    "code": "132/M-P",
-    "name": "ピカチュウex 未開封/FUR仕様/30th【-】{132/M-P}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85739.webp",
-    "priceA": 12000,
-    "priceB": 8400,
-    "priceC": 4800,
-    "priceD": 600
-  },
-  {
-    "rarity": "FUR",
-    "code": "132/M-P",
-    "name": "ピカチュウex FUR仕様/30th【-】{132/M-P}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85341.webp",
-    "priceA": 10000,
-    "priceB": 7000,
-    "priceC": 4000,
-    "priceD": 500
-  },
-  {
-    "rarity": "FUR",
-    "code": "135/103",
-    "name": "ミュウex 30th【FUR】{135/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85240.webp",
-    "priceA": 3000,
-    "priceB": 2100,
-    "priceC": 1200,
-    "priceD": 150
-  },
-  {
-    "rarity": "FUR",
-    "code": "134/103",
-    "name": "ミュウツーex 30th【FUR】{134/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85239.webp",
-    "priceA": 2100,
-    "priceB": 1470,
-    "priceC": 840,
-    "priceD": 105
-  },
-  {
-    "rarity": "SAR",
-    "code": "127/103",
-    "name": "ピカチュウex 30th【SAR】{127/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85232.webp",
-    "priceA": 3200,
-    "priceB": 2240,
-    "priceC": 1280,
-    "priceD": 160
-  },
-  {
-    "rarity": "SAR",
-    "code": "129/103",
-    "name": "ミュウex 30th【SAR】{129/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85234.webp",
-    "priceA": 3300,
-    "priceB": 2310,
-    "priceC": 1320,
-    "priceD": 165
-  },
-  {
-    "rarity": "SAR",
-    "code": "126/103",
-    "name": "ピカチュウex 30th【SAR】{126/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85231.webp",
-    "priceA": 3000,
-    "priceB": 2100,
-    "priceC": 1200,
-    "priceD": 150
-  },
-  {
-    "rarity": "SAR",
-    "code": "131/103",
-    "name": "ゲンガーex 30th【SAR】{131/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85236.webp",
-    "priceA": 3000,
-    "priceB": 2100,
-    "priceC": 1200,
-    "priceD": 150
-  },
-  {
-    "rarity": "SAR",
-    "code": "128/103",
-    "name": "ミュウツーex 30th【SAR】{128/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85233.webp",
-    "priceA": 1800,
-    "priceB": 1260,
-    "priceC": 720,
-    "priceD": 90
-  },
-  {
-    "rarity": "SAR",
-    "code": "130/103",
-    "name": "ニンフィアex 30th【SAR】{130/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85235.webp",
-    "priceA": 1400,
-    "priceB": 980,
-    "priceC": 560,
-    "priceD": 70
-  },
-  {
-    "rarity": "SAR",
-    "code": "132/103",
-    "name": "ジラーチex 30th【SAR】{132/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85237.webp",
-    "priceA": 1300,
-    "priceB": 910,
-    "priceC": 520,
-    "priceD": 65
-  },
-  {
-    "rarity": "SAR",
-    "code": "125/103",
-    "name": "ゲッコウガex 30th【SAR】{125/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85230.webp",
-    "priceA": 800,
-    "priceB": 560,
-    "priceC": 320,
-    "priceD": 40
-  },
-  {
-    "rarity": "SAR",
-    "code": "124/103",
-    "name": "ホゲータex 30th【SAR】{124/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85229.webp",
-    "priceA": 500,
-    "priceB": 350,
-    "priceC": 200,
-    "priceD": 25
-  },
-  {
-    "rarity": "SAR",
-    "code": "133/103",
-    "name": "ボーマンダex 30th【SAR】{133/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85238.webp",
-    "priceA": 600,
-    "priceB": 420,
-    "priceC": 240,
-    "priceD": 30
-  },
-  {
-    "rarity": "SAR",
-    "code": "044/040",
-    "name": "ブラッキーex SAR仕様/30th【-】{044/040}[MF]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85203.webp",
-    "priceA": 7000,
-    "priceB": 4900,
-    "priceC": 2800,
-    "priceD": 350
-  },
-  {
-    "rarity": "SAR",
-    "code": "043/040",
-    "name": "エーフィex SAR仕様/30th【-】{043/040}[MF]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85202.webp",
-    "priceA": 2300,
-    "priceB": 1610,
-    "priceC": 920,
-    "priceD": 115
-  },
-  {
-    "rarity": "RR",
-    "code": "057/103",
-    "name": "ミュウex 30th【RR】{057/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85067.webp",
-    "priceA": 10,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 2
-  },
-  {
-    "rarity": "RR",
-    "code": "047/103",
-    "name": "ピカチュウex 30th【RR】{047/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85057.webp",
-    "priceA": 10,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 2
-  },
-  {
-    "rarity": "RR",
-    "code": "048/103",
-    "name": "ピカチュウex 30th【RR】{048/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85058.webp",
-    "priceA": 10,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 2
-  },
-  {
-    "rarity": "RR",
-    "code": "076/103",
-    "name": "ゲンガーex 30th【RR】{076/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85086.webp",
-    "priceA": 10,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 2
-  },
-  {
-    "rarity": "RR",
-    "code": "059/103",
-    "name": "ニンフィアex 30th【RR】{059/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85069.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "RR",
-    "code": "055/103",
-    "name": "ミュウツーex 30th【RR】{055/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85065.webp",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "-",
-    "code": "101/103",
-    "name": "ハイパーボール 30th【-】{101/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85140.webp",
-    "priceA": 5,
-    "priceB": 2,
-    "priceC": 2,
-    "priceD": 1
-  },
-  {
-    "rarity": "-",
-    "code": "102/103",
-    "name": "ポケパッド 30th【-】{102/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85141.webp",
-    "priceA": 5,
-    "priceB": 2,
-    "priceC": 2,
-    "priceD": 1
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "041/103",
-    "name": "ピカチュウ 30th-25/30【-】{041/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85051.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "034/103",
-    "name": "ピカチュウ 30th-18/30【-】{034/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85044.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "037/103",
-    "name": "ピカチュウ 30th-21/30【-】{037/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85047.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "017/103",
-    "name": "ピカチュウ 30th-01/30【-】{017/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85027.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "019/103",
-    "name": "ピカチュウ 30th-03/30【-】{019/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85029.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "024/103",
-    "name": "ピカチュウ 30th-08/30【-】{024/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85034.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "025/103",
-    "name": "ピカチュウ 30th-09/30【-】{025/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85035.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "026/103",
-    "name": "ピカチュウ 30th-10/30【-】{026/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85036.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "027/103",
-    "name": "ピカチュウ 30th-11/30【-】{027/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85037.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "033/103",
-    "name": "ピカチュウ 30th-17/30【-】{033/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85043.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "038/103",
-    "name": "ピカチュウ 30th-22/30【-】{038/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85048.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "039/103",
-    "name": "ピカチュウ 30th-23/30【-】{039/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85049.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "040/103",
-    "name": "ピカチュウ 30th-24/30【-】{040/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85050.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "042/103",
-    "name": "ピカチュウ 30th-26/30【-】{042/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85052.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "043/103",
-    "name": "ピカチュウ 30th-27/30【-】{043/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85053.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "045/103",
-    "name": "ピカチュウ 30th-29/30【-】{045/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85055.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "046/103",
-    "name": "ピカチュウ 30th-30/30【-】{046/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85056.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "018/103",
-    "name": "ピカチュウ 30th-02/30【-】{018/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85028.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "020/103",
-    "name": "ピカチュウ 30th-04/30【-】{020/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85030.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "021/103",
-    "name": "ピカチュウ 30th-05/30【-】{021/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85031.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "022/103",
-    "name": "ピカチュウ 30th-06/30【-】{022/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85032.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "023/103",
-    "name": "ピカチュウ 30th-07/30【-】{023/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85033.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "028/103",
-    "name": "ピカチュウ 30th-12/30【-】{028/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85038.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "029/103",
-    "name": "ピカチュウ 30th-13/30【-】{029/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85039.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "030/103",
-    "name": "ピカチュウ 30th-14/30【-】{030/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85040.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "031/103",
-    "name": "ピカチュウ 30th-15/30【-】{031/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85041.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "032/103",
-    "name": "ピカチュウ 30th-16/30【-】{032/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85042.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "035/103",
-    "name": "ピカチュウ 30th-19/30【-】{035/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85045.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "036/103",
-    "name": "ピカチュウ 30th-20/30【-】{036/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85046.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "ピカチュウ",
-    "code": "044/103",
-    "name": "ピカチュウ 30th-28/30【-】{044/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85054.webp",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
     "rarity": "AR",
     "code": "109/100",
     "name": "Nのレシラム 【AR】{109/100}[SV9]",
@@ -2584,10 +1274,10 @@
     "code": "182/165",
     "name": "ハクリュー 【AR】{182/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43841.webp",
-    "priceA": 700,
-    "priceB": 489,
-    "priceC": 280,
-    "priceD": 35
+    "priceA": 800,
+    "priceB": 560,
+    "priceC": 320,
+    "priceD": 40
   },
   {
     "rarity": "AR",
@@ -3594,7 +2284,7 @@
     "code": "127/100",
     "name": "Nのゾロアークex 【SAR】{127/100}[SV9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63636.webp",
-    "priceA": 5700,
+    "priceA": 5600,
     "priceB": 3900,
     "priceC": 1900,
     "priceD": 320
@@ -3604,17 +2294,17 @@
     "code": "242/193",
     "name": "Nのゾロアークex 【SAR】{242/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73739.webp",
-    "priceA": 3500,
-    "priceB": 2400,
-    "priceC": 1200,
-    "priceD": 200
+    "priceA": 3800,
+    "priceB": 2700,
+    "priceC": 1300,
+    "priceD": 220
   },
   {
     "rarity": "SAR",
     "code": "173/086",
     "name": "Nの筋書き 【SAR】{173/086}[SV11B]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67342.webp",
-    "priceA": 2600,
+    "priceA": 2500,
     "priceB": 1800,
     "priceC": 900,
     "priceD": 150
@@ -3664,7 +2354,7 @@
     "code": "090/063",
     "name": "アセロラのいたずら 【SAR】{090/063}[M1S]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70078.webp",
-    "priceA": 1400,
+    "priceA": 1300,
     "priceB": 1000,
     "priceC": 510,
     "priceD": 85
@@ -3674,10 +2364,10 @@
     "code": "089/064",
     "name": "アローラナッシーex 【SAR】{089/064}[SV7a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/59577.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
@@ -3704,7 +2394,7 @@
     "code": "223/187",
     "name": "イーブイex 【SAR】{223/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62024.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -3714,7 +2404,7 @@
     "code": "224/187",
     "name": "イーブイex 【SAR】{224/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62025.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -3724,7 +2414,7 @@
     "code": "092/071",
     "name": "イーユイex 【SAR】{092/071}[SV2D]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/41854.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -3764,17 +2454,17 @@
     "code": "098/073",
     "name": "ウェーニバルex 【SAR】{098/073}[SV1a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/40600.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
     "code": "093/071",
     "name": "ウガツホムラex 【SAR】{093/071}[SV5K]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53294.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -3784,7 +2474,7 @@
     "code": "094/071",
     "name": "ウネルミナモex 【SAR】{094/071}[SV5K]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53295.webp",
-    "priceA": 1500,
+    "priceA": 1400,
     "priceB": 1000,
     "priceC": 540,
     "priceD": 90
@@ -3794,7 +2484,7 @@
     "code": "211/187",
     "name": "エーフィex 【SAR】{211/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62012.webp",
-    "priceA": 3500,
+    "priceA": 3400,
     "priceB": 2400,
     "priceC": 1200,
     "priceD": 200
@@ -3804,7 +2494,7 @@
     "code": "206/165",
     "name": "エリカの招待 【SAR】{206/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43865.webp",
-    "priceA": 2600,
+    "priceA": 2500,
     "priceB": 1800,
     "priceC": 900,
     "priceD": 150
@@ -3824,10 +2514,10 @@
     "code": "213/172",
     "name": "エンテイV 【SAR】{213/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38393.webp",
-    "priceA": 2100,
-    "priceB": 1500,
-    "priceC": 750,
-    "priceD": 120
+    "priceA": 2300,
+    "priceB": 1600,
+    "priceC": 840,
+    "priceD": 140
   },
   {
     "rarity": "SAR",
@@ -3924,7 +2614,7 @@
     "code": "111/080",
     "name": "オドリドリex 【SAR】{111/080}[M2]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/71714.webp",
-    "priceA": 1500,
+    "priceA": 1400,
     "priceB": 1000,
     "priceC": 540,
     "priceD": 90
@@ -3944,7 +2634,7 @@
     "code": "236/172",
     "name": "カイ 【SAR】{236/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38416.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -3964,10 +2654,10 @@
     "code": "229/187",
     "name": "カキツバタ 【SAR】{229/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62030.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 100,
+    "priceB": 70,
+    "priceC": 40,
+    "priceD": 5
   },
   {
     "rarity": "SAR",
@@ -3984,30 +2674,30 @@
     "code": "091/066",
     "name": "ガチグマアカツキex 【SAR】{091/066}[SV5a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/54811.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
     "code": "225/187",
     "name": "ガチグマアカツキex 【SAR】{225/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62026.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 100,
+    "priceB": 70,
+    "priceC": 40,
+    "priceD": 5
   },
   {
     "rarity": "SAR",
     "code": "248/193",
     "name": "カナリィ 【SAR】{248/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73745.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -4024,7 +2714,7 @@
     "code": "085/062",
     "name": "ガブリアスex 【SAR】{085/062}[SV3a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/47874.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4034,17 +2724,17 @@
     "code": "127/102",
     "name": "カミツオロチex 【SAR】{127/102}[SV7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/58237.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
     "code": "202/165",
     "name": "カメックスex 【SAR】{202/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43861.webp",
-    "priceA": 8000,
+    "priceA": 7900,
     "priceB": 5400,
     "priceC": 2700,
     "priceD": 450
@@ -4054,10 +2744,10 @@
     "code": "089/064",
     "name": "キチキギスex 【SAR】{089/064}[SV6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/57378.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -4074,7 +2764,7 @@
     "code": "099/073",
     "name": "キハダ 【SAR】{099/073}[SV1a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/40601.webp",
-    "priceA": 2600,
+    "priceA": 2500,
     "priceB": 1800,
     "priceC": 900,
     "priceD": 150
@@ -4094,7 +2784,7 @@
     "code": "168/086",
     "name": "キュレムex 【SAR】{168/086}[SV11B]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67337.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -4104,17 +2794,17 @@
     "code": "111/076",
     "name": "ギリー 【SAR】{111/076}[M6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/83046.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 100,
+    "priceB": 70,
+    "priceC": 40,
+    "priceD": 5
   },
   {
     "rarity": "SAR",
     "code": "088/066",
     "name": "グソクムシャex 【SAR】{088/066}[SV4K]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/49651.webp",
-    "priceA": 1500,
+    "priceA": 1400,
     "priceB": 1000,
     "priceC": 540,
     "priceD": 90
@@ -4134,27 +2824,27 @@
     "code": "095/071",
     "name": "グルーシャ 【SAR】{095/071}[SV2P]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/41829.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
     "code": "206/187",
     "name": "グレイシアex 【SAR】{206/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62007.webp",
-    "priceA": 3500,
-    "priceB": 2400,
-    "priceC": 1200,
-    "priceD": 200
+    "priceA": 4300,
+    "priceB": 3000,
+    "priceC": 1500,
+    "priceD": 250
   },
   {
     "rarity": "SAR",
     "code": "217/172",
     "name": "グレイシアVSTAR 【SAR】{217/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38397.webp",
-    "priceA": 1900,
+    "priceA": 1800,
     "priceB": 1300,
     "priceC": 690,
     "priceD": 110
@@ -4174,7 +2864,7 @@
     "code": "172/086",
     "name": "ゲノセクトex 【SAR】{172/086}[SV11B]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67341.webp",
-    "priceA": 2000,
+    "priceA": 1900,
     "priceB": 1400,
     "priceC": 720,
     "priceD": 120
@@ -4184,7 +2874,7 @@
     "code": "169/086",
     "name": "ケルディオex 【SAR】{169/086}[SV11W]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67578.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -4204,7 +2894,7 @@
     "code": "103/078",
     "name": "コライドンex 【SAR】{103/078}[SV1S]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/39524.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -4214,7 +2904,7 @@
     "code": "101/078",
     "name": "サーナイトex 【SAR】{101/078}[SV1S]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/39522.webp",
-    "priceA": 8900,
+    "priceA": 8800,
     "priceB": 6000,
     "priceC": 3000,
     "priceD": 500
@@ -4224,7 +2914,7 @@
     "code": "348/190",
     "name": "サーナイトex 【SAR】{348/190}[SV4a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/51077.webp",
-    "priceA": 8900,
+    "priceA": 8800,
     "priceB": 6000,
     "priceC": 3000,
     "priceD": 500
@@ -4234,17 +2924,17 @@
     "code": "249/193",
     "name": "サーファー 【SAR】{249/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73746.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 100,
+    "priceB": 70,
+    "priceC": 40,
+    "priceD": 5
   },
   {
     "rarity": "SAR",
     "code": "087/062",
     "name": "サーフゴーex 【SAR】{087/062}[SV3a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/47876.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4264,10 +2954,10 @@
     "code": "207/165",
     "name": "サカキのカリスマ 【SAR】{207/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43866.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
@@ -4284,7 +2974,7 @@
     "code": "092/066",
     "name": "サザレ 【SAR】{092/066}[SV5a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/54812.webp",
-    "priceA": 3500,
+    "priceA": 3400,
     "priceB": 2400,
     "priceC": 1200,
     "priceD": 200
@@ -4294,7 +2984,7 @@
     "code": "133/106",
     "name": "サザンドラex 【SAR】{133/106}[SV8]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/60258.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4304,7 +2994,7 @@
     "code": "171/086",
     "name": "サザンドラex 【SAR】{171/086}[SV11W]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67580.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -4344,7 +3034,7 @@
     "code": "204/165",
     "name": "サンダーex 【SAR】{204/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43863.webp",
-    "priceA": 7100,
+    "priceA": 7000,
     "priceB": 4800,
     "priceC": 2400,
     "priceD": 400
@@ -4354,7 +3044,7 @@
     "code": "209/187",
     "name": "サンダースex 【SAR】{209/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62010.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -4384,7 +3074,7 @@
     "code": "167/086",
     "name": "ジャローダex 【SAR】{167/086}[SV11B]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67336.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4394,7 +3084,7 @@
     "code": "205/187",
     "name": "シャワーズex 【SAR】{205/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62006.webp",
-    "priceA": 2600,
+    "priceA": 2500,
     "priceB": 1800,
     "priceC": 900,
     "priceD": 150
@@ -4414,7 +3104,7 @@
     "code": "239/172",
     "name": "シロナの覇気 【SAR】{239/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38419.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -4424,17 +3114,17 @@
     "code": "215/172",
     "name": "スイクンV 【SAR】{215/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38395.webp",
-    "priceA": 2100,
-    "priceB": 1500,
-    "priceC": 750,
-    "priceD": 120
+    "priceA": 2500,
+    "priceB": 1800,
+    "priceC": 900,
+    "priceD": 150
   },
   {
     "rarity": "SAR",
     "code": "093/066",
     "name": "スイレンのお世話 【SAR】{093/066}[SV5a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/54813.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4444,7 +3134,7 @@
     "code": "129/101",
     "name": "スグリ 【SAR】{129/101}[SV6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/55726.webp",
-    "priceA": 1500,
+    "priceA": 1400,
     "priceB": 1000,
     "priceC": 540,
     "priceD": 90
@@ -4494,7 +3184,7 @@
     "code": "130/101",
     "name": "ゼイユ 【SAR】{130/101}[SV6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/55727.webp",
-    "priceA": 7100,
+    "priceA": 7000,
     "priceB": 4800,
     "priceC": 2400,
     "priceD": 400
@@ -4554,7 +3244,7 @@
     "code": "228/172",
     "name": "ダークライVSTAR 【SAR】{228/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38408.webp",
-    "priceA": 2400,
+    "priceA": 2300,
     "priceB": 1600,
     "priceC": 840,
     "priceD": 140
@@ -4564,7 +3254,7 @@
     "code": "245/193",
     "name": "ダイゴのメタグロスex 【SAR】{245/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73742.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4574,7 +3264,7 @@
     "code": "095/071",
     "name": "タケルライコex 【SAR】{095/071}[SV5K]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53296.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -4594,7 +3284,7 @@
     "code": "131/102",
     "name": "タロ 【SAR】{131/102}[SV7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/58241.webp",
-    "priceA": 2600,
+    "priceA": 2500,
     "priceB": 1800,
     "priceC": 900,
     "priceD": 150
@@ -4634,7 +3324,7 @@
     "code": "117/083",
     "name": "チラチーノex 【SAR】{117/083}[M4]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/79902.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4644,17 +3334,17 @@
     "code": "088/062",
     "name": "チリ 【SAR】{088/062}[SV3a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/47877.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
     "code": "090/066",
     "name": "チルタリスex 【SAR】{090/066}[SV4M]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/49682.webp",
-    "priceA": 3500,
+    "priceA": 3400,
     "priceB": 2400,
     "priceC": 1200,
     "priceD": 200
@@ -4684,7 +3374,7 @@
     "code": "222/172",
     "name": "デオキシスVMAX 【SAR】{222/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38402.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4694,7 +3384,7 @@
     "code": "223/172",
     "name": "デオキシスVSTAR 【SAR】{223/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38403.webp",
-    "priceA": 2300,
+    "priceA": 2200,
     "priceB": 1600,
     "priceC": 810,
     "priceD": 130
@@ -4704,7 +3394,7 @@
     "code": "093/071",
     "name": "デカヌチャンex 【SAR】{093/071}[SV2D]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/41855.webp",
-    "priceA": 2800,
+    "priceA": 2700,
     "priceB": 1900,
     "priceC": 990,
     "priceD": 160
@@ -4714,10 +3404,10 @@
     "code": "093/071",
     "name": "テツノイサハex 【SAR】{093/071}[SV5M]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53323.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -4754,7 +3444,7 @@
     "code": "094/071",
     "name": "テツノカシラex 【SAR】{094/071}[SV5M]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53324.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4774,10 +3464,10 @@
     "code": "089/066",
     "name": "テツノブジンex 【SAR】{089/066}[SV4M]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/49681.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -4804,7 +3494,7 @@
     "code": "130/102",
     "name": "テラパゴスex 【SAR】{130/102}[SV7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/58240.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4834,17 +3524,17 @@
     "code": "173/086",
     "name": "トウコ 【SAR】{173/086}[SV11W]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67582.webp",
-    "priceA": 3500,
-    "priceB": 2400,
-    "priceC": 1200,
-    "priceD": 200
+    "priceA": 4700,
+    "priceB": 3300,
+    "priceC": 1600,
+    "priceD": 270
   },
   {
     "rarity": "SAR",
     "code": "090/066",
     "name": "トドロクツキex 【SAR】{090/066}[SV4K]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/49653.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -4894,10 +3584,10 @@
     "code": "243/172",
     "name": "ナタネの活気 【SAR】{243/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38423.webp",
-    "priceA": 1100,
-    "priceB": 770,
-    "priceC": 440,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 700,
+    "priceC": 400,
+    "priceD": 50
   },
   {
     "rarity": "SAR",
@@ -4914,7 +3604,7 @@
     "code": "350/190",
     "name": "ナンジャモ 【SAR】{350/190}[SV4a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/51079.webp",
-    "priceA": 3000,
+    "priceA": 2900,
     "priceB": 2100,
     "priceC": 1000,
     "priceD": 170
@@ -4924,7 +3614,7 @@
     "code": "125/100",
     "name": "ナンジャモのハラバリーex 【SAR】{125/100}[SV9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63634.webp",
-    "priceA": 3900,
+    "priceA": 3800,
     "priceB": 2700,
     "priceC": 1300,
     "priceD": 220
@@ -4934,7 +3624,7 @@
     "code": "236/193",
     "name": "ナンジャモのハラバリーex 【SAR】{236/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73733.webp",
-    "priceA": 1500,
+    "priceA": 1400,
     "priceB": 1000,
     "priceC": 540,
     "priceD": 90
@@ -4944,7 +3634,7 @@
     "code": "114/080",
     "name": "ニャースex 【SAR】{114/080}[M3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/78741.webp",
-    "priceA": 2600,
+    "priceA": 2500,
     "priceB": 1800,
     "priceC": 900,
     "priceD": 150
@@ -4954,7 +3644,7 @@
     "code": "212/187",
     "name": "ニンフィアex 【SAR】{212/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62013.webp",
-    "priceA": 7100,
+    "priceA": 7000,
     "priceB": 4800,
     "priceC": 2400,
     "priceD": 400
@@ -5004,7 +3694,7 @@
     "code": "129/102",
     "name": "バウッツェルex 【SAR】{129/102}[SV7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/58239.webp",
-    "priceA": 2600,
+    "priceA": 2500,
     "priceB": 1800,
     "priceC": 900,
     "priceD": 150
@@ -5014,7 +3704,7 @@
     "code": "093/071",
     "name": "パオジアンex 【SAR】{093/071}[SV2P]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/41827.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -5024,7 +3714,7 @@
     "code": "214/172",
     "name": "バオッキーVSTAR 【SAR】{214/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38394.webp",
-    "priceA": 2800,
+    "priceA": 2700,
     "priceB": 1900,
     "priceC": 990,
     "priceD": 160
@@ -5044,7 +3734,7 @@
     "code": "089/062",
     "name": "パラソルおねえさん 【SAR】{089/062}[SV3a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/47878.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -5074,7 +3764,7 @@
     "code": "234/193",
     "name": "ピカチュウex 【SAR】{234/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73731.webp",
-    "priceA": 9800,
+    "priceA": 9700,
     "priceB": 6600,
     "priceC": 3300,
     "priceD": 550
@@ -5094,7 +3784,7 @@
     "code": "115/080",
     "name": "ヒカリ 【SAR】{115/080}[M2]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/71718.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -5104,7 +3794,7 @@
     "code": "136/108",
     "name": "ピジョットex 【SAR】{136/108}[SV3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/45927.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -5114,7 +3804,7 @@
     "code": "234/172",
     "name": "ヒスイゾロアークVSTAR 【SAR】{234/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38414.webp",
-    "priceA": 1900,
+    "priceA": 1800,
     "priceB": 1300,
     "priceC": 690,
     "priceD": 110
@@ -5154,7 +3844,7 @@
     "code": "089/063",
     "name": "ヒビキの冒険 【SAR】{089/063}[SV9a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/64588.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -5174,7 +3864,7 @@
     "code": "202/187",
     "name": "ブースターex 【SAR】{202/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62003.webp",
-    "priceA": 3500,
+    "priceA": 3400,
     "priceB": 2400,
     "priceC": 1200,
     "priceD": 200
@@ -5184,7 +3874,7 @@
     "code": "203/165",
     "name": "フーディンex 【SAR】{203/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43862.webp",
-    "priceA": 3900,
+    "priceA": 3800,
     "priceB": 2700,
     "priceC": 1300,
     "priceD": 220
@@ -5204,7 +3894,7 @@
     "code": "200/165",
     "name": "フシギバナex 【SAR】{200/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43859.webp",
-    "priceA": 7100,
+    "priceA": 7000,
     "priceB": 4800,
     "priceC": 2400,
     "priceD": 400
@@ -5264,10 +3954,10 @@
     "code": "170/086",
     "name": "ブルンゲルex 【SAR】{170/086}[SV11W]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67579.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
@@ -5304,7 +3994,7 @@
     "code": "088/063",
     "name": "ペパーのマフィティフex 【SAR】{088/063}[SV9a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/64587.webp",
-    "priceA": 1500,
+    "priceA": 1400,
     "priceB": 1000,
     "priceC": 540,
     "priceD": 90
@@ -5314,7 +4004,7 @@
     "code": "097/071",
     "name": "ベルのまごころ 【SAR】{097/071}[SV5M]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53327.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -5324,7 +4014,7 @@
     "code": "129/100",
     "name": "ボーマンダex 【SAR】{129/100}[SV9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63638.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -5335,9 +4025,9 @@
     "name": "ボスの指令/ゲーチス 【SAR】{100/073}[SV1a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/40602.webp",
     "priceA": 2600,
-    "priceB": 1800,
-    "priceC": 900,
-    "priceD": 150
+    "priceB": 1900,
+    "priceC": 960,
+    "priceD": 160
   },
   {
     "rarity": "SAR",
@@ -5364,10 +4054,10 @@
     "code": "128/100",
     "name": "ホップのザシアンex 【SAR】{128/100}[SV9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63637.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -5414,7 +4104,7 @@
     "code": "096/073",
     "name": "マスカーニャex 【SAR】{096/073}[SV1a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/40598.webp",
-    "priceA": 3900,
+    "priceA": 3800,
     "priceB": 2700,
     "priceC": 1300,
     "priceD": 220
@@ -5424,17 +4114,17 @@
     "code": "090/063",
     "name": "マチスの取引 【SAR】{090/063}[M1L]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70049.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 100,
+    "priceB": 70,
+    "priceC": 40,
+    "priceD": 5
   },
   {
     "rarity": "SAR",
     "code": "097/071",
     "name": "マツバの確信 【SAR】{097/071}[SV5K]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/53298.webp",
-    "priceA": 3000,
+    "priceA": 2900,
     "priceB": 2100,
     "priceC": 1000,
     "priceD": 170
@@ -5444,7 +4134,7 @@
     "code": "243/193",
     "name": "マリィのオーロンゲex 【SAR】{243/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73740.webp",
-    "priceA": 1500,
+    "priceA": 1400,
     "priceB": 1000,
     "priceC": 540,
     "priceD": 90
@@ -5454,10 +4144,10 @@
     "code": "135/106",
     "name": "ミカンのまなざし 【SAR】{135/106}[SV8]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/60260.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
@@ -5474,7 +4164,7 @@
     "code": "105/078",
     "name": "ミモザ 【SAR】{105/078}[SV1V]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/39556.webp",
-    "priceA": 3500,
+    "priceA": 3400,
     "priceB": 2400,
     "priceC": 1200,
     "priceD": 200
@@ -5504,7 +4194,7 @@
     "code": "221/172",
     "name": "ミュウツーVSTAR 【SAR】{221/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38401.webp",
-    "priceA": 8000,
+    "priceA": 7900,
     "priceB": 5400,
     "priceC": 2700,
     "priceD": 450
@@ -5514,7 +4204,7 @@
     "code": "102/078",
     "name": "ミライドンex 【SAR】{102/078}[SV1V]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/39553.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -5524,7 +4214,7 @@
     "code": "131/106",
     "name": "ミロカロスex 【SAR】{131/106}[SV8]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/60256.webp",
-    "priceA": 5300,
+    "priceA": 5200,
     "priceB": 3600,
     "priceC": 1800,
     "priceD": 300
@@ -5534,17 +4224,17 @@
     "code": "117/081",
     "name": "ムク 【SAR】{117/081}[M5]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/81474.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
     "code": "115/080",
     "name": "メイのはげまし 【SAR】{115/080}[M3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/78742.webp",
-    "priceA": 3500,
+    "priceA": 3400,
     "priceB": 2400,
     "priceC": 1200,
     "priceD": 200
@@ -5564,7 +4254,7 @@
     "code": "246/193",
     "name": "メガカイリューex 【SAR】{246/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73743.webp",
-    "priceA": 8900,
+    "priceA": 8800,
     "priceB": 6000,
     "priceC": 3000,
     "priceD": 500
@@ -5574,27 +4264,27 @@
     "code": "089/063",
     "name": "メガガルーラex 【SAR】{089/063}[M1S]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70077.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
     "code": "107/076",
     "name": "メガグソクムシャex 【SAR】{107/076}[M6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/83042.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 100,
+    "priceB": 70,
+    "priceC": 40,
+    "priceD": 5
   },
   {
     "rarity": "SAR",
     "code": "114/083",
     "name": "メガゲッコウガex 【SAR】{114/083}[M4]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/79899.webp",
-    "priceA": 7100,
+    "priceA": 7000,
     "priceB": 4800,
     "priceC": 2400,
     "priceD": 400
@@ -5624,7 +4314,7 @@
     "code": "087/063",
     "name": "メガサーナイトex 【SAR】{087/063}[M1S]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70075.webp",
-    "priceA": 3900,
+    "priceA": 3800,
     "priceB": 2700,
     "priceC": 1300,
     "priceD": 220
@@ -5644,20 +4334,20 @@
     "code": "113/080",
     "name": "メガジガルデex 【SAR】{113/080}[M3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/78740.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
     "code": "235/193",
     "name": "メガシビルドンex 【SAR】{235/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73732.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 100,
+    "priceB": 70,
+    "priceC": 40,
+    "priceD": 5
   },
   {
     "rarity": "SAR",
@@ -5674,10 +4364,10 @@
     "code": "111/080",
     "name": "メガスターミーex 【SAR】{111/080}[M3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/78738.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -5704,7 +4394,7 @@
     "code": "114/081",
     "name": "メガダークライex 【SAR】{114/081}[M5]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/81471.webp",
-    "priceA": 5300,
+    "priceA": 5200,
     "priceB": 3600,
     "priceC": 1800,
     "priceD": 300
@@ -5734,17 +4424,17 @@
     "code": "112/080",
     "name": "メガピクシーex 【SAR】{112/080}[M3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/78739.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
     "code": "087/063",
     "name": "メガフシギバナex 【SAR】{087/063}[M1L]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70046.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -5774,10 +4464,10 @@
     "code": "085/063",
     "name": "メガヤンマex 【SAR】{085/063}[SV9a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/64584.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -5794,10 +4484,10 @@
     "code": "088/063",
     "name": "メガラティアスex 【SAR】{088/063}[M1S]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70076.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
@@ -5814,7 +4504,7 @@
     "code": "088/063",
     "name": "メガルカリオex 【SAR】{088/063}[M1L]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70047.webp",
-    "priceA": 2600,
+    "priceA": 2500,
     "priceB": 1800,
     "priceC": 900,
     "priceD": 150
@@ -5844,10 +4534,10 @@
     "code": "170/086",
     "name": "メロエッタex 【SAR】{170/086}[SV11B]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67339.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
@@ -5874,10 +4564,10 @@
     "code": "090/064",
     "name": "モモワロウex 【SAR】{090/064}[SV6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/57379.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -5894,10 +4584,10 @@
     "code": "115/081",
     "name": "モルペコex 【SAR】{115/081}[M5]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/81472.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "SAR",
@@ -5924,7 +4614,7 @@
     "code": "108/076",
     "name": "ライコウex 【SAR】{108/076}[M6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/83043.webp",
-    "priceA": 2300,
+    "priceA": 2200,
     "priceB": 1600,
     "priceC": 810,
     "priceD": 130
@@ -5934,7 +4624,7 @@
     "code": "218/172",
     "name": "ライコウV 【SAR】{218/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38398.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -5944,17 +4634,17 @@
     "code": "097/073",
     "name": "ラウドボーンex 【SAR】{097/073}[SV1a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/40599.webp",
-    "priceA": 2600,
-    "priceB": 1800,
-    "priceC": 900,
-    "priceD": 150
+    "priceA": 2700,
+    "priceB": 1900,
+    "priceC": 990,
+    "priceD": 160
   },
   {
     "rarity": "SAR",
     "code": "087/064",
     "name": "ラティアスex 【SAR】{087/064}[SV7a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/59575.webp",
-    "priceA": 9800,
+    "priceA": 9700,
     "priceB": 6600,
     "priceC": 3300,
     "priceD": 550
@@ -5964,7 +4654,7 @@
     "code": "200/187",
     "name": "リーフィアex 【SAR】{200/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62001.webp",
-    "priceA": 3500,
+    "priceA": 3400,
     "priceB": 2400,
     "priceC": 1200,
     "priceD": 200
@@ -5974,7 +4664,7 @@
     "code": "210/172",
     "name": "リーフィアVSTAR 【SAR】{210/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38390.webp",
-    "priceA": 2100,
+    "priceA": 2000,
     "priceB": 1500,
     "priceC": 750,
     "priceD": 120
@@ -5984,7 +4674,7 @@
     "code": "126/100",
     "name": "リーリエのピッピex 【SAR】{126/100}[SV9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63635.webp",
-    "priceA": 8900,
+    "priceA": 8800,
     "priceB": 6000,
     "priceC": 3000,
     "priceD": 500
@@ -5994,7 +4684,7 @@
     "code": "091/063",
     "name": "リーリエの決心 【SAR】{091/063}[M1L]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70050.webp",
-    "priceA": 6200,
+    "priceA": 6100,
     "priceB": 4200,
     "priceC": 2100,
     "priceD": 350
@@ -6034,7 +4724,7 @@
     "code": "211/172",
     "name": "リザードンV 【SAR】{211/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38391.webp",
-    "priceA": 3500,
+    "priceA": 3400,
     "priceB": 2400,
     "priceC": 1200,
     "priceD": 200
@@ -6044,7 +4734,7 @@
     "code": "212/172",
     "name": "リザードンVSTAR 【SAR】{212/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38392.webp",
-    "priceA": 7500,
+    "priceA": 7400,
     "priceB": 5100,
     "priceC": 2500,
     "priceD": 420
@@ -6074,7 +4764,7 @@
     "code": "091/064",
     "name": "ルチアのアピール 【SAR】{091/064}[SV7a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/59579.webp",
-    "priceA": 8900,
+    "priceA": 8800,
     "priceB": 6000,
     "priceC": 3000,
     "priceD": 500
@@ -6104,17 +4794,17 @@
     "code": "128/098",
     "name": "ロケット団のアテナ 【SAR】{128/098}[SV10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/65288.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "SAR",
     "code": "127/098",
     "name": "ロケット団のクロバットex 【SAR】{127/098}[SV10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/65287.webp",
-    "priceA": 3000,
+    "priceA": 2900,
     "priceB": 2100,
     "priceC": 1000,
     "priceD": 170
@@ -6124,7 +4814,7 @@
     "code": "129/098",
     "name": "ロケット団のサカキ 【SAR】{129/098}[SV10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/65289.webp",
-    "priceA": 1400,
+    "priceA": 1300,
     "priceB": 1000,
     "priceC": 510,
     "priceD": 85
@@ -6134,7 +4824,7 @@
     "code": "126/098",
     "name": "ロケット団のニドキングex 【SAR】{126/098}[SV10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/65286.webp",
-    "priceA": 4400,
+    "priceA": 4300,
     "priceB": 3000,
     "priceC": 1500,
     "priceD": 250
@@ -6144,7 +4834,7 @@
     "code": "124/098",
     "name": "ロケット団のファイヤーex 【SAR】{124/098}[SV10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/65284.webp",
-    "priceA": 8900,
+    "priceA": 8800,
     "priceB": 6000,
     "priceC": 3000,
     "priceD": 500
@@ -6164,7 +4854,7 @@
     "code": "237/193",
     "name": "ロケット団のミュウツーex 【SAR】{237/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73734.webp",
-    "priceA": 4400,
+    "priceA": 4300,
     "priceB": 3000,
     "priceC": 1500,
     "priceD": 250
@@ -6664,27 +5354,17 @@
     "code": "077/071",
     "name": "カビゴン 【CHR】{077/071}[S10a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/35356.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
-  },
-  {
-    "rarity": "CHR",
-    "code": "190/184",
-    "name": "キングドラ 【CHR】{190/184}[S8b]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/22969.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 1100,
+    "priceB": 770,
+    "priceC": 440,
+    "priceD": 55
   },
   {
     "rarity": "CHR",
     "code": "074/071",
     "name": "ゲンガー 【CHR】{074/071}[S10a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/35353.webp",
-    "priceA": 1700,
+    "priceA": 1600,
     "priceB": 1200,
     "priceC": 600,
     "priceD": 100
@@ -6708,16 +5388,6 @@
     "priceB": 420,
     "priceC": 240,
     "priceD": 30
-  },
-  {
-    "rarity": "CHR",
-    "code": "196/184",
-    "name": "サーナイト 【CHR】{196/184}[S8b]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/22975.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
   },
   {
     "rarity": "CHR",
@@ -6751,43 +5421,23 @@
   },
   {
     "rarity": "CHR",
-    "code": "200/184",
-    "name": "デデンネ 【CHR】{200/184}[S8b]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/22979.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
-  },
-  {
-    "rarity": "CHR",
     "code": "056/049",
     "name": "ドガース 【CHR】{056/049}[sm11b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5190.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
-  },
-  {
-    "rarity": "CHR",
-    "code": "059/049",
-    "name": "ドリュウズ 【CHR】{059/049}[sm11b]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/5193.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "CHR",
     "code": "060/049",
     "name": "ハガネール 【CHR】{060/049}[sm11b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5194.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 630,
+    "priceC": 360,
+    "priceD": 45
   },
   {
     "rarity": "CHR",
@@ -6804,7 +5454,7 @@
     "code": "073/071",
     "name": "ピカチュウ 【CHR】{073/071}[S10a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/35352.webp",
-    "priceA": 3000,
+    "priceA": 2900,
     "priceB": 2100,
     "priceC": 1000,
     "priceD": 170
@@ -6814,17 +5464,17 @@
     "code": "188/184",
     "name": "ブースター 【CHR】{188/184}[S8b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/22967.webp",
-    "priceA": 1100,
-    "priceB": 770,
-    "priceC": 440,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 700,
+    "priceC": 400,
+    "priceD": 50
   },
   {
     "rarity": "CHR",
     "code": "052/049",
     "name": "ポッチャマ 【CHR】{052/049}[sm11b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5186.webp",
-    "priceA": 3900,
+    "priceA": 3800,
     "priceB": 2700,
     "priceC": 1300,
     "priceD": 220
@@ -6844,7 +5494,7 @@
     "code": "058/049",
     "name": "ミミッキュ 【CHR】{058/049}[sm11b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5192.webp",
-    "priceA": 6600,
+    "priceA": 6500,
     "priceB": 4500,
     "priceC": 2200,
     "priceD": 370
@@ -7011,39 +5661,9 @@
   },
   {
     "rarity": "SR",
-    "code": "083/064",
-    "name": "アクロマの執念 【SR】{083/064}[SV6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/57372.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
-  },
-  {
-    "rarity": "SR",
-    "code": "084/063",
-    "name": "アセロラのいたずら 【SR】{084/063}[M1S]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/70072.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
-  },
-  {
-    "rarity": "SR",
     "code": "114/101",
     "name": "オーガポンみどりのめんex 【SR】{114/101}[SV6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/55711.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
-  },
-  {
-    "rarity": "SR",
-    "code": "108/081",
-    "name": "カスミの元気 【SR】{108/081}[M5]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/81489.webp",
     "priceA": 200,
     "priceB": 140,
     "priceC": 80,
@@ -7088,6 +5708,16 @@
     "priceB": 2100,
     "priceC": 1000,
     "priceD": 170
+  },
+  {
+    "rarity": "SR",
+    "code": "101/078",
+    "name": "コルニの本気 【SR】{101/078}[M7]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/93425.webp",
+    "priceA": 600,
+    "priceB": 420,
+    "priceC": 240,
+    "priceD": 30
   },
   {
     "rarity": "SR",
@@ -7201,16 +5831,6 @@
   },
   {
     "rarity": "SR",
-    "code": "089/071",
-    "name": "タケルライコex 【SR】{089/071}[SV5K]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/53290.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
-  },
-  {
-    "rarity": "SR",
     "code": "124/102",
     "name": "タロ 【SR】{124/102}[SV7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/58234.webp",
@@ -7228,6 +5848,16 @@
     "priceB": 140,
     "priceC": 80,
     "priceD": 10
+  },
+  {
+    "rarity": "SR",
+    "code": "105/078",
+    "name": "テレパス超エネルギー 【SR】{105/078}[M7]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/93429.webp",
+    "priceA": 400,
+    "priceB": 280,
+    "priceC": 160,
+    "priceD": 20
   },
   {
     "rarity": "SR",
@@ -7334,10 +5964,10 @@
     "code": "095/073",
     "name": "ボスの指令/ゲーチス 【SR】{095/073}[SV1a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/40597.webp",
-    "priceA": 2100,
-    "priceB": 1500,
-    "priceC": 750,
-    "priceD": 120
+    "priceA": 2300,
+    "priceB": 1600,
+    "priceC": 810,
+    "priceD": 130
   },
   {
     "rarity": "SR",
@@ -7361,9 +5991,9 @@
   },
   {
     "rarity": "SR",
-    "code": "129/106",
-    "name": "ミカンのまなざし 【SR】{129/106}[SV8]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/60254.webp",
+    "code": "118/100",
+    "name": "ホップのザシアンex 【SR】{118/100}[SV9]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/63627.webp",
     "priceA": 200,
     "priceB": 140,
     "priceC": 80,
@@ -7388,6 +6018,26 @@
     "priceB": 560,
     "priceC": 320,
     "priceD": 40
+  },
+  {
+    "rarity": "SR",
+    "code": "093/078",
+    "name": "メガアブソルZex 【SR】{093/078}[M7]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/93417.webp",
+    "priceA": 200,
+    "priceB": 140,
+    "priceC": 80,
+    "priceD": 10
+  },
+  {
+    "rarity": "SR",
+    "code": "098/078",
+    "name": "メガガブリアスZex 【SR】{098/078}[M7]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/93422.webp",
+    "priceA": 400,
+    "priceB": 280,
+    "priceC": 160,
+    "priceD": 20
   },
   {
     "rarity": "SR",
@@ -7421,13 +6071,23 @@
   },
   {
     "rarity": "SR",
+    "code": "096/078",
+    "name": "メガルカリオZex 【SR】{096/078}[M7]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/93420.webp",
+    "priceA": 1400,
+    "priceB": 1000,
+    "priceC": 510,
+    "priceD": 85
+  },
+  {
+    "rarity": "SR",
     "code": "095/076",
     "name": "メガレックウザex 【SR】{095/076}[M6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/83030.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1300,
+    "priceB": 909,
+    "priceC": 520,
+    "priceD": 65
   },
   {
     "rarity": "SR",
@@ -7484,16 +6144,6 @@
     "code": "115/098",
     "name": "レジロックex 【SR】{115/098}[SV10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/65275.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
-  },
-  {
-    "rarity": "SR",
-    "code": "119/098",
-    "name": "ロケット団のアテナ 【SR】{119/098}[SV10]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/65279.webp",
     "priceA": 200,
     "priceB": 140,
     "priceC": 80,
@@ -7654,10 +6304,10 @@
     "code": "002/070",
     "name": "バタフリーVMAX 【RRR】{002/070}[S2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/13103.webp",
-    "priceA": 200,
-    "priceB": 140,
-    "priceC": 80,
-    "priceD": 10
+    "priceA": 300,
+    "priceB": 210,
+    "priceC": 120,
+    "priceD": 15
   },
   {
     "rarity": "RRR",
@@ -7774,50 +6424,50 @@
     "code": "031/078",
     "name": "MエルレイドEX 【RR】{031/078}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4074.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "015/059",
     "name": "MオニゴーリEX 【RR】{015/059}[XY8]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80612.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
     "code": "015/060",
     "name": "MカメックスEX 【RR】{015/060}[XY1]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80381.webp",
-    "priceA": 3100,
-    "priceB": 1550,
-    "priceC": 620,
-    "priceD": 155
+    "priceA": 3000,
+    "priceB": 1500,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "RR",
     "code": "022/087",
     "name": "MカメックスEX 【RR】{022/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19721.webp",
-    "priceA": 5100,
-    "priceB": 2550,
-    "priceC": 1020,
-    "priceD": 255
+    "priceA": 5000,
+    "priceB": 2500,
+    "priceC": 1000,
+    "priceD": 250
   },
   {
     "rarity": "RR",
     "code": "065/080",
     "name": "MガルーラEX 【RR】{065/080}[XY2]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80657.webp",
-    "priceA": 2300,
-    "priceB": 1150,
-    "priceC": 460,
-    "priceD": 115
+    "priceA": 2200,
+    "priceB": 1100,
+    "priceC": 440,
+    "priceD": 110
   },
   {
     "rarity": "RR",
@@ -7854,190 +6504,190 @@
     "code": "039/054",
     "name": "MサーナイトEX 【RR】{039/054}[XY11青]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/96.webp",
-    "priceA": 3900,
-    "priceB": 1950,
-    "priceC": 780,
-    "priceD": 195
+    "priceA": 3800,
+    "priceB": 1900,
+    "priceC": 760,
+    "priceD": 190
   },
   {
     "rarity": "RR",
     "code": "051/070",
     "name": "MサーナイトEX 【RR】{051/070}[XY5緑]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/97.webp",
-    "priceA": 4700,
-    "priceB": 2350,
-    "priceC": 940,
-    "priceD": 235
+    "priceA": 4600,
+    "priceB": 2300,
+    "priceC": 920,
+    "priceD": 230
   },
   {
     "rarity": "RR",
     "code": "008/081",
     "name": "MジュカインEX 【RR】{008/081}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4027.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "054/078",
     "name": "MチルタリスEX 【RR】{054/078}[XY10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80648.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
     "code": "028/081",
     "name": "MデンリュウEX 【RR】{028/081}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3880.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 0,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "033/054",
     "name": "MハガネールEX 【RR】{033/054}[XY11]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80640.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "058/080",
     "name": "MハッサムEX 【RR】{058/080}[XY9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80642.webp",
-    "priceA": 2300,
-    "priceB": 1150,
-    "priceC": 460,
-    "priceD": 115
+    "priceA": 2200,
+    "priceB": 1100,
+    "priceC": 440,
+    "priceD": 110
   },
   {
     "rarity": "RR",
     "code": "043/081",
     "name": "MバンギラスEX 【RR】{043/081}[XY]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/69664.webp",
-    "priceA": 3900,
-    "priceB": 1950,
-    "priceC": 780,
-    "priceD": 195
+    "priceA": 3800,
+    "priceB": 1900,
+    "priceC": 760,
+    "priceD": 190
   },
   {
     "rarity": "RR",
     "code": "063/087",
     "name": "MピジョットEX 【RR】{063/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19756.webp",
-    "priceA": 3100,
-    "priceB": 1550,
-    "priceC": 620,
-    "priceD": 155
+    "priceA": 3000,
+    "priceB": 1500,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "RR",
     "code": "024/078",
     "name": "MフーディンEX 【RR】{024/078}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4080.webp",
-    "priceA": 3900,
-    "priceB": 1950,
-    "priceC": 780,
-    "priceD": 195
+    "priceA": 3800,
+    "priceB": 1900,
+    "priceC": 760,
+    "priceD": 190
   },
   {
     "rarity": "RR",
     "code": "002/060",
     "name": "MフシギバナEX 【RR】{002/060}[XY1]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80604.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "002/087",
     "name": "MフシギバナEX 【RR】{002/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19704.webp",
-    "priceA": 5900,
-    "priceB": 2950,
-    "priceC": 1180,
-    "priceD": 295
+    "priceA": 5800,
+    "priceB": 2900,
+    "priceC": 1160,
+    "priceD": 290
   },
   {
     "rarity": "RR",
     "code": "005/096",
     "name": "MヘラクロスEX 【RR】{005/096}[XY3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80607.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "010/059",
     "name": "MヘルガーEX 【RR】{010/059}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4063.webp",
-    "priceA": 2700,
-    "priceB": 1350,
-    "priceC": 540,
-    "priceD": 135
+    "priceA": 2600,
+    "priceB": 1300,
+    "priceC": 520,
+    "priceD": 130
   },
   {
     "rarity": "RR",
     "code": "046/070",
     "name": "MボスゴドラEX 【RR】{046/070}[XY5]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80643.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "026/059",
     "name": "MミュウツーEX X【RR】{026/059}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3871.webp",
-    "priceA": 6300,
-    "priceB": 3150,
-    "priceC": 1260,
-    "priceD": 315
+    "priceA": 6200,
+    "priceB": 3100,
+    "priceC": 1240,
+    "priceD": 310
   },
   {
     "rarity": "RR",
     "code": "028/059",
     "name": "MミュウツーEX Y【RR】{028/059}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3872.webp",
-    "priceA": 6300,
-    "priceB": 3150,
-    "priceC": 1260,
-    "priceD": 315
+    "priceA": 6200,
+    "priceB": 3100,
+    "priceC": 1240,
+    "priceD": 310
   },
   {
     "rarity": "RR",
     "code": "024/088",
     "name": "MライボルトEX 【RR】{024/088}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3916.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
     "code": "049/078",
     "name": "MラティオスEX 【RR】{049/078}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3892.webp",
-    "priceA": 2300,
-    "priceB": 1150,
-    "priceC": 460,
-    "priceD": 115
+    "priceA": 2200,
+    "priceB": 1100,
+    "priceC": 440,
+    "priceD": 110
   },
   {
     "rarity": "RR",
@@ -8064,20 +6714,20 @@
     "code": "053/096",
     "name": "MルカリオEX 【RR】{053/096}[XY3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/106.webp",
-    "priceA": 4700,
-    "priceB": 2350,
-    "priceC": 940,
-    "priceD": 235
+    "priceA": 4600,
+    "priceB": 2300,
+    "priceC": 920,
+    "priceD": 230
   },
   {
     "rarity": "RR",
     "code": "062/078",
     "name": "MレックウザEX 【RR】{062/078}[XY6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/112.webp",
-    "priceA": 9500,
-    "priceB": 4750,
-    "priceC": 1900,
-    "priceD": 475
+    "priceA": 9400,
+    "priceB": 4700,
+    "priceC": 1880,
+    "priceD": 470
   },
   {
     "rarity": "RR",
@@ -8104,10 +6754,10 @@
     "code": "065/095",
     "name": "アルセウス＆ディアルガ＆パルキアGX 【RR】{065/095}[sm12]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5446.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -8124,30 +6774,30 @@
     "code": "066/095",
     "name": "イーブイ＆カビゴンGX 【RR】{066/095}[sm9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/2663.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "034/054",
     "name": "イベルタルBREAK 【RR】{034/054}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3927.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
     "code": "037/060",
     "name": "イベルタルEX 【RR】{037/060}[XY1]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80637.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -8164,40 +6814,40 @@
     "code": "035/080",
     "name": "エーフィEX 【RR】{035/080}[XY9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/235.webp",
-    "priceA": 2300,
-    "priceB": 1150,
-    "priceC": 460,
-    "priceD": 115
+    "priceA": 2200,
+    "priceB": 1100,
+    "priceC": 440,
+    "priceD": 110
   },
   {
     "rarity": "RR",
     "code": "024/060",
     "name": "エーフィGX 【RR】{024/060}[sm1S]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/239.webp",
-    "priceA": 1800,
-    "priceB": 900,
-    "priceC": 360,
-    "priceD": 90
+    "priceA": 1700,
+    "priceB": 850,
+    "priceC": 340,
+    "priceD": 85
   },
   {
     "rarity": "RR",
     "code": "023/060",
     "name": "エモンガEX 【RR】{023/060}[XY1]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80623.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "011/072",
     "name": "エンテイGX 【RR】{011/072}[sm3+]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/275.webp",
-    "priceA": 1000,
-    "priceB": 500,
-    "priceC": 200,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 450,
+    "priceC": 180,
+    "priceD": 45
   },
   {
     "rarity": "RR",
@@ -8264,10 +6914,10 @@
     "code": "017/078",
     "name": "オムスターBREAK 【RR】{017/078}[XY10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63113.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
@@ -8284,20 +6934,20 @@
     "code": "031/070",
     "name": "カイオーガEX 【RR】{031/070}[XY5]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80615.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "058/087",
     "name": "カイリキーBREAK 【RR】{058/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19752.webp",
-    "priceA": 3900,
-    "priceB": 1950,
-    "priceC": 780,
-    "priceD": 195
+    "priceA": 3800,
+    "priceB": 1900,
+    "priceC": 760,
+    "priceD": 190
   },
   {
     "rarity": "RR",
@@ -8324,30 +6974,30 @@
     "code": "069/096",
     "name": "カイリューEX 【RR】{069/096}[XY3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/6382.webp",
-    "priceA": 3100,
-    "priceB": 1550,
-    "priceC": 620,
-    "priceD": 155
+    "priceA": 3000,
+    "priceB": 1500,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "RR",
     "code": "070/087",
     "name": "カイリューEX 【RR】{070/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/322.webp",
-    "priceA": 7100,
-    "priceB": 3550,
-    "priceC": 1420,
-    "priceD": 355
+    "priceA": 7000,
+    "priceB": 3500,
+    "priceC": 1400,
+    "priceD": 350
   },
   {
     "rarity": "RR",
     "code": "028/053",
     "name": "カイリューGX 【RR】{028/053}[sm6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/325.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -8454,30 +7104,30 @@
     "code": "016/064",
     "name": "カメックス＆ポッチャマGX 【RR】{016/064}[sm11a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4980.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "014/060",
     "name": "カメックスEX 【RR】{014/060}[XY1]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80616.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
     "code": "021/087",
     "name": "カメックスEX 【RR】{021/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19720.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -8494,10 +7144,10 @@
     "code": "036/059",
     "name": "ガラガラBREAK 【RR】{036/059}[XY8]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63118.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -8524,20 +7174,20 @@
     "code": "018/080",
     "name": "ギャラドスEX 【RR】{018/080}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4053.webp",
-    "priceA": 2500,
-    "priceB": 1250,
-    "priceC": 500,
-    "priceD": 125
+    "priceA": 2400,
+    "priceB": 1200,
+    "priceC": 480,
+    "priceD": 120
   },
   {
     "rarity": "RR",
     "code": "008/050",
     "name": "ギャラドスGX 【RR】{008/050}[sm4A]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/491.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -8554,40 +7204,40 @@
     "code": "016/087",
     "name": "キュウコンBREAK 【RR】{016/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19715.webp",
-    "priceA": 4700,
-    "priceB": 2350,
-    "priceC": 940,
-    "priceD": 235
+    "priceA": 4600,
+    "priceB": 2300,
+    "priceC": 920,
+    "priceD": 230
   },
   {
     "rarity": "RR",
     "code": "025/081",
     "name": "キュレムEX 【RR】{025/081}[XY7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80619.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "036/093",
     "name": "キュレムEX 【RR】{036/093}[EBB]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80618.webp",
-    "priceA": 2300,
-    "priceB": 1150,
-    "priceC": 460,
-    "priceD": 115
+    "priceA": 2200,
+    "priceB": 1100,
+    "priceC": 440,
+    "priceD": 110
   },
   {
     "rarity": "RR",
     "code": "057/081",
     "name": "ギラティナEX 【RR】{057/081}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3909.webp",
-    "priceA": 3900,
-    "priceB": 1950,
-    "priceC": 780,
-    "priceD": 195
+    "priceA": 3800,
+    "priceB": 1900,
+    "priceC": 760,
+    "priceD": 190
   },
   {
     "rarity": "RR",
@@ -8614,20 +7264,20 @@
     "code": "039/070",
     "name": "グラードンEX 【RR】{039/070}[XY5]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/6367.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "018/078",
     "name": "グレイシアEX 【RR】{018/078}[XY10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/542.webp",
-    "priceA": 3100,
-    "priceB": 1550,
-    "priceC": 620,
-    "priceD": 155
+    "priceA": 3000,
+    "priceB": 1500,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "RR",
@@ -8694,10 +7344,10 @@
     "code": "030/080",
     "name": "ゲッコウガBREAK 【RR】{030/080}[XY9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/559.webp",
-    "priceA": 5500,
-    "priceB": 2750,
-    "priceC": 1100,
-    "priceD": 275
+    "priceA": 5400,
+    "priceB": 2700,
+    "priceC": 1080,
+    "priceD": 270
   },
   {
     "rarity": "RR",
@@ -8764,40 +7414,40 @@
     "code": "032/070",
     "name": "ゲンシカイオーガEX 【RR】{032/070}[XY5緑]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/568.webp",
-    "priceA": 5500,
-    "priceB": 2750,
-    "priceC": 1100,
-    "priceD": 275
+    "priceA": 5400,
+    "priceB": 2700,
+    "priceC": 1080,
+    "priceD": 270
   },
   {
     "rarity": "RR",
     "code": "040/070",
     "name": "ゲンシグラードンEX 【RR】{040/070}[XY5]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/6366.webp",
-    "priceA": 4700,
-    "priceB": 2350,
-    "priceC": 940,
-    "priceD": 235
+    "priceA": 4600,
+    "priceB": 2300,
+    "priceC": 920,
+    "priceD": 230
   },
   {
     "rarity": "RR",
     "code": "019/095",
     "name": "コイキング＆ホエルオーGX 【RR】{019/095}[sm9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/2616.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "031/055",
     "name": "サーナイト＆ニンフィアGX 【RR】{031/055}[SM9a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/2898.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -8814,30 +7464,30 @@
     "code": "038/054",
     "name": "サーナイトEX 【RR】{038/054}[XY11青]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/614.webp",
-    "priceA": 1000,
-    "priceB": 500,
-    "priceC": 200,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 450,
+    "priceC": 180,
+    "priceD": 45
   },
   {
     "rarity": "RR",
     "code": "050/070",
     "name": "サーナイトEX 【RR】{050/070}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4122.webp",
-    "priceA": 1300,
-    "priceB": 650,
-    "priceC": 260,
-    "priceD": 65
+    "priceA": 1200,
+    "priceB": 600,
+    "priceC": 240,
+    "priceD": 60
   },
   {
     "rarity": "RR",
     "code": "043/054",
     "name": "サザンドラBREAK 【RR】{043/054}[XY11]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63110.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
@@ -8944,20 +7594,20 @@
     "code": "030/087",
     "name": "スターミーBREAK 【RR】{030/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19728.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "044/093",
     "name": "ゼクロムEX 【RR】{044/093}[EBB]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80625.webp",
-    "priceA": 2700,
-    "priceB": 1350,
-    "priceC": 540,
-    "priceD": 135
+    "priceA": 2600,
+    "priceB": 1300,
+    "priceC": 520,
+    "priceD": 130
   },
   {
     "rarity": "RR",
@@ -9034,20 +7684,20 @@
     "code": "037/059",
     "name": "ゾロアークBREAK 【RR】{037/059}[XY8青]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/807.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
     "code": "055/080",
     "name": "ダークライEX 【RR】{055/080}[XY9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/814.webp",
-    "priceA": 2700,
-    "priceB": 1350,
-    "priceC": 540,
-    "priceD": 135
+    "priceA": 2600,
+    "priceB": 1300,
+    "priceC": 520,
+    "priceD": 130
   },
   {
     "rarity": "RR",
@@ -9064,10 +7714,10 @@
     "code": "064/114",
     "name": "ダークライGX 【RR】{064/114}[sm4+]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/818.webp",
-    "priceA": 1000,
-    "priceB": 500,
-    "priceC": 200,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 450,
+    "priceC": 180,
+    "priceD": 45
   },
   {
     "rarity": "RR",
@@ -9114,10 +7764,10 @@
     "code": "045/066",
     "name": "ディアルガGX 【RR】{045/066}[sm5s]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/918.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -9174,10 +7824,10 @@
     "code": "049/078",
     "name": "ドータクンBREAK 【RR】{049/078}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3910.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -9234,10 +7884,10 @@
     "code": "044/087",
     "name": "ニドキングBREAK 【RR】{044/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19741.webp",
-    "priceA": 3100,
-    "priceB": 1550,
-    "priceC": 620,
-    "priceD": 155
+    "priceA": 3000,
+    "priceB": 1500,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "RR",
@@ -9254,30 +7904,30 @@
     "code": "025/032",
     "name": "ニンフィアEX 【RR】{025/032}[CP3]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4304.webp",
-    "priceA": 52000,
-    "priceB": 26000,
-    "priceC": 10400,
-    "priceD": 2600
+    "priceA": 56000,
+    "priceB": 28000,
+    "priceC": 11200,
+    "priceD": 2800
   },
   {
     "rarity": "RR",
     "code": "040/051",
     "name": "ニンフィアGX 【RR】{040/051}[sm1+]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/983.webp",
-    "priceA": 1000,
-    "priceB": 500,
-    "priceC": 200,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 450,
+    "priceC": 180,
+    "priceD": 45
   },
   {
     "rarity": "RR",
     "code": "073/114",
     "name": "ニンフィアGX 【RR】{073/114}[sm4+]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/984.webp",
-    "priceA": 1000,
-    "priceB": 500,
-    "priceC": 200,
-    "priceD": 50
+    "priceA": 900,
+    "priceB": 450,
+    "priceC": 180,
+    "priceD": 45
   },
   {
     "rarity": "RR",
@@ -9364,10 +8014,10 @@
     "code": "042/081",
     "name": "バンギラスEX 【RR】{042/081}[XY7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80638.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -9384,20 +8034,20 @@
     "code": "031/095",
     "name": "ピカチュウ＆ゼクロムGX 【RR】{031/095}[sm9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/2628.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "041/173",
     "name": "ピカチュウ＆ゼクロムGX 【RR】{041/173}[sm12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5778.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -9434,10 +8084,10 @@
     "code": "062/087",
     "name": "ピジョットEX 【RR】{062/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19755.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -9454,20 +8104,20 @@
     "code": "035/054",
     "name": "ファイヤー＆サンダー＆フリーザーGX 【RR】{035/054}[sm10b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4356.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "102/173",
     "name": "ファイヤー＆サンダー＆フリーザーGX 【RR】{102/173}[sm12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5880.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -9484,10 +8134,10 @@
     "code": "023/078",
     "name": "フーディンEX 【RR】{023/078}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4078.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -9534,20 +8184,20 @@
     "code": "001/060",
     "name": "フシギバナEX 【RR】{001/060}[XY1]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80605.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
     "code": "001/087",
     "name": "フシギバナEX 【RR】{001/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/19703.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -9594,30 +8244,30 @@
     "code": "037/060",
     "name": "ブラッキーGX 【RR】{037/060}[sm1M]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1282.webp",
-    "priceA": 5500,
-    "priceB": 2750,
-    "priceC": 1100,
-    "priceD": 275
+    "priceA": 5400,
+    "priceB": 2700,
+    "priceC": 1080,
+    "priceD": 270
   },
   {
     "rarity": "RR",
     "code": "084/093",
     "name": "ブラックキュレムEX 【RR】{084/093}[EBB]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80651.webp",
-    "priceA": 2700,
-    "priceB": 1350,
-    "priceC": 540,
-    "priceD": 135
+    "priceA": 2600,
+    "priceB": 1300,
+    "priceC": 520,
+    "priceD": 130
   },
   {
     "rarity": "RR",
     "code": "014/066",
     "name": "フリーザーGX 【RR】{014/066}[sm6b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1287.webp",
-    "priceA": 1200,
-    "priceB": 600,
-    "priceC": 240,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 550,
+    "priceC": 220,
+    "priceD": 55
   },
   {
     "rarity": "RR",
@@ -9634,10 +8284,10 @@
     "code": "020/054",
     "name": "ブロスターBREAK 【RR】{020/054}[XY11]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63108.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -9674,30 +8324,30 @@
     "code": "068/080",
     "name": "ホウオウEX 【RR】{068/080}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3717.webp",
-    "priceA": 2300,
-    "priceB": 1150,
-    "priceC": 460,
-    "priceD": 115
+    "priceA": 2200,
+    "priceB": 1100,
+    "priceC": 440,
+    "priceD": 110
   },
   {
     "rarity": "RR",
     "code": "012/051",
     "name": "ホウオウGX 【RR】{012/051}[sm3H]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1304.webp",
-    "priceA": 1200,
-    "priceB": 600,
-    "priceC": 240,
-    "priceD": 60
+    "priceA": 1100,
+    "priceB": 550,
+    "priceC": 220,
+    "priceD": 55
   },
   {
     "rarity": "RR",
     "code": "013/114",
     "name": "ホウオウGX 【RR】{013/114}[sm4+]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1305.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -9744,10 +8394,10 @@
     "code": "085/093",
     "name": "ホワイトキュレムEX 【RR】{085/093}[EBB]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80653.webp",
-    "priceA": 3100,
-    "priceB": 1550,
-    "priceC": 620,
-    "priceD": 155
+    "priceA": 3000,
+    "priceB": 1500,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "RR",
@@ -9814,50 +8464,70 @@
     "code": "038/050",
     "name": "ミミッキュGX 【RR】{038/050}[sm7b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1747.webp",
-    "priceA": 2100,
-    "priceB": 1050,
-    "priceC": 420,
-    "priceD": 105
+    "priceA": 2000,
+    "priceB": 1000,
+    "priceC": 400,
+    "priceD": 100
+  },
+  {
+    "rarity": "RR",
+    "code": "039/100",
+    "name": "ミュウV 【RR】{039/100}[S8]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/22114.webp",
+    "priceA": 100,
+    "priceB": 50,
+    "priceC": 20,
+    "priceD": 5
+  },
+  {
+    "rarity": "RR",
+    "code": "053/172",
+    "name": "ミュウV 【RR】{053/172}[S12a]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/38137.webp",
+    "priceA": 100,
+    "priceB": 50,
+    "priceC": 20,
+    "priceD": 5
   },
   {
     "rarity": "RR",
     "code": "029/094",
     "name": "ミュウツー＆ミュウGX 【RR】{029/094}[sm11]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4540.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
     "code": "052/173",
     "name": "ミュウツー＆ミュウGX 【RR】{052/173}[sm12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5796.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
     "code": "025/059",
     "name": "ミュウツーEX 【RR】{025/059}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3869.webp",
-    "priceA": 2300,
-    "priceB": 1150,
-    "priceC": 460,
-    "priceD": 115
+    "priceA": 2200,
+    "priceB": 1100,
+    "priceC": 440,
+    "priceD": 110
   },
   {
     "rarity": "RR",
     "code": "027/059",
     "name": "ミュウツーEX 【RR】{027/059}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3865.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -9874,10 +8544,10 @@
     "code": "017/024",
     "name": "ミュウツーGX 【RR】{017/024}[smP2]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4393.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -9941,16 +8611,6 @@
   },
   {
     "rarity": "RR",
-    "code": "057/078",
-    "name": "メガルカリオZex 【RR】{057/078}[M7]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/93362.webp",
-    "priceA": 300,
-    "priceB": 150,
-    "priceC": 60,
-    "priceD": 15
-  },
-  {
-    "rarity": "RR",
     "code": "035/050",
     "name": "メタグロスGX 【RR】{035/050}[sm2L]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1522.webp",
@@ -9984,20 +8644,20 @@
     "code": "011/094",
     "name": "ヤドン＆コダックGX 【RR】{011/094}[sm11]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4522.webp",
-    "priceA": 5100,
-    "priceB": 2550,
-    "priceC": 1020,
-    "priceD": 255
+    "priceA": 5400,
+    "priceB": 2700,
+    "priceC": 1080,
+    "priceD": 270
   },
   {
     "rarity": "RR",
     "code": "008/054",
     "name": "ライチュウ＆アローラライチュウGX 【RR】{008/054}[sm10a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3950.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -10024,30 +8684,30 @@
     "code": "066/080",
     "name": "ラッタBREAK 【RR】{066/080}[XY9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63114.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
     "code": "060/095",
     "name": "ラティアス＆ラティオスGX 【RR】{060/095}[sm9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/2657.webp",
-    "priceA": 1700,
-    "priceB": 850,
-    "priceC": 340,
-    "priceD": 85
+    "priceA": 1600,
+    "priceB": 800,
+    "priceC": 320,
+    "priceD": 80
   },
   {
     "rarity": "RR",
     "code": "048/078",
     "name": "ラティオスEX 【RR】{048/078}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3900.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
@@ -10084,20 +8744,20 @@
     "code": "012/066",
     "name": "リーフィアGX 【RR】{012/066}[sm5s]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1576.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
     "code": "008/064",
     "name": "リザードン＆テールナーGX 【RR】{008/064}[sm11a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4972.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
@@ -10114,10 +8774,10 @@
     "code": "011/080",
     "name": "リザードンEX 【RR】{011/080}[その他]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3848.webp",
-    "priceA": 3900,
-    "priceB": 1950,
-    "priceC": 780,
-    "priceD": 195
+    "priceA": 3800,
+    "priceB": 1900,
+    "priceC": 760,
+    "priceD": 190
   },
   {
     "rarity": "RR",
@@ -10134,50 +8794,50 @@
     "code": "012/087",
     "name": "リザードンEX 金枠【RR】{012/087}[CP6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3844.webp",
-    "priceA": 9500,
-    "priceB": 4750,
-    "priceC": 1900,
-    "priceD": 475
+    "priceA": 9400,
+    "priceB": 4700,
+    "priceC": 1880,
+    "priceD": 470
   },
   {
     "rarity": "RR",
     "code": "007/024",
     "name": "リザードンGX 【RR】{007/024}[smP2]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4383.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
     "code": "011/051",
     "name": "リザードンGX 【RR】{011/051}[sm3H]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1600.webp",
-    "priceA": 3100,
-    "priceB": 1550,
-    "priceC": 620,
-    "priceD": 155
+    "priceA": 3000,
+    "priceB": 1500,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "RR",
     "code": "013/172",
     "name": "リザードンV 【RR】{013/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38097.webp",
-    "priceA": 200,
-    "priceB": 100,
-    "priceC": 40,
-    "priceD": 10
+    "priceA": 300,
+    "priceB": 150,
+    "priceC": 60,
+    "priceD": 15
   },
   {
     "rarity": "RR",
     "code": "014/100",
     "name": "リザードンV 【RR】{014/100}[S9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/24286.webp",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 5
+    "priceA": 300,
+    "priceB": 150,
+    "priceC": 60,
+    "priceD": 15
   },
   {
     "rarity": "RR",
@@ -10224,20 +8884,20 @@
     "code": "068/081",
     "name": "ルギアEX 【RR】{068/081}[XY7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80665.webp",
-    "priceA": 2300,
-    "priceB": 1150,
-    "priceC": 460,
-    "priceD": 115
+    "priceA": 2200,
+    "priceB": 1100,
+    "priceC": 440,
+    "priceD": 110
   },
   {
     "rarity": "RR",
     "code": "072/095",
     "name": "ルギアGX 【RR】{072/095}[sm8]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1880.webp",
-    "priceA": 1900,
-    "priceB": 950,
-    "priceC": 380,
-    "priceD": 95
+    "priceA": 1800,
+    "priceB": 900,
+    "priceC": 360,
+    "priceD": 90
   },
   {
     "rarity": "RR",
@@ -10274,40 +8934,40 @@
     "code": "036/049",
     "name": "レシラム＆ゼクロムGX 【RR】{036/049}[sm11b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5170.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "007/095",
     "name": "レシラム＆リザードンGX 【RR】{007/095}[sm10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3302.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "016/173",
     "name": "レシラム＆リザードンGX 【RR】{016/173}[sm12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5734.webp",
-    "priceA": 1500,
-    "priceB": 750,
-    "priceC": 300,
-    "priceD": 75
+    "priceA": 1400,
+    "priceB": 700,
+    "priceC": 280,
+    "priceD": 70
   },
   {
     "rarity": "RR",
     "code": "021/093",
     "name": "レシラムEX 【RR】{021/093}[EBB]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/80611.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -10334,20 +8994,20 @@
     "code": "061/078",
     "name": "レックウザEX 【RR】{061/078}[XY6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1665.webp",
-    "priceA": 7900,
-    "priceB": 3950,
-    "priceC": 1580,
-    "priceD": 395
+    "priceA": 7800,
+    "priceB": 3900,
+    "priceC": 1560,
+    "priceD": 390
   },
   {
     "rarity": "RR",
     "code": "068/096",
     "name": "レックウザGX 【RR】{068/096}[sm7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1777.webp",
-    "priceA": 1100,
-    "priceB": 550,
-    "priceC": 220,
-    "priceD": 55
+    "priceA": 1000,
+    "priceB": 500,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "RR",
@@ -10378,675 +9038,5 @@
     "priceB": 50,
     "priceC": 20,
     "priceD": 5
-  },
-  {
-    "rarity": "RR",
-    "code": "006/165",
-    "name": "リザードンex 【RR】{006/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43347.webp",
-    "priceA": 500,
-    "priceB": 300,
-    "priceC": 200,
-    "priceD": 40
-  },
-  {
-    "rarity": "RR",
-    "code": "009/165",
-    "name": "カメックスex 【RR】{009/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43350.webp",
-    "priceA": 150,
-    "priceB": 100,
-    "priceC": 40,
-    "priceD": 8
-  },
-  {
-    "rarity": "RR",
-    "code": "003/165",
-    "name": "フシギバナex 【RR】{003/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43344.webp",
-    "priceA": 100,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 10
-  },
-  {
-    "rarity": "RR",
-    "code": "038/165",
-    "name": "キュウコンex 【RR】{038/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43379.webp",
-    "priceA": 80,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "RR",
-    "code": "151/165",
-    "name": "ミュウex 【RR】{151/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43492.webp",
-    "priceA": 100,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 10
-  },
-  {
-    "rarity": "RR",
-    "code": "124/165",
-    "name": "ルージュラex 【RR】{124/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43465.webp",
-    "priceA": 80,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "RR",
-    "code": "145/165",
-    "name": "サンダーex 【RR】{145/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43486.webp",
-    "priceA": 80,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "RR",
-    "code": "076/165",
-    "name": "ゴローニャex 【RR】{076/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43417.webp",
-    "priceA": 80,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "RR",
-    "code": "115/165",
-    "name": "ガルーラex 【RR】{115/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43456.webp",
-    "priceA": 80,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "RR",
-    "code": "065/165",
-    "name": "フーディンex 【RR】{065/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43406.webp",
-    "priceA": 80,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "RR",
-    "code": "040/165",
-    "name": "プクリンex 【RR】{040/165}[SV2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43381.webp",
-    "priceA": 80,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "SR",
-    "code": "066/060",
-    "name": "ジャッジマン 【SR】{066/060}[sm7a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/701.webp",
-    "priceA": 3000,
-    "priceB": 2100,
-    "priceC": 1200,
-    "priceD": 150
-  },
-  {
-    "rarity": "SR",
-    "code": "262/184",
-    "name": "ジャッジマン 【SR】{262/184}[S8b]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/23038.webp",
-    "priceA": 1000,
-    "priceB": 700,
-    "priceC": 400,
-    "priceD": 50
-  },
-  {
-    "rarity": "SR",
-    "code": "123/100",
-    "name": "タケシのスカウト 【SR】{123/100}[SV9]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/63632.webp",
-    "priceA": 400,
-    "priceB": 280,
-    "priceC": 160,
-    "priceD": 20
-  },
-  {
-    "rarity": "SR",
-    "code": "166/086",
-    "name": "トウコ 【SR】{166/086}[SV11W]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/67575.webp",
-    "priceA": 1600,
-    "priceB": 1120,
-    "priceC": 640,
-    "priceD": 80
-  },
-  {
-    "rarity": "SR",
-    "code": "103/080",
-    "name": "ポケパッド 【SR】{103/080}[M3]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/78730.webp",
-    "priceA": 500,
-    "priceB": 350,
-    "priceC": 200,
-    "priceD": 25
-  },
-  {
-    "rarity": "SR",
-    "code": "760/742",
-    "name": "ボスの指令/カラスバ SR仕様【-】{760/742}[MC]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/75871.webp",
-    "priceA": 3000,
-    "priceB": 2100,
-    "priceC": 1200,
-    "priceD": 150
-  },
-  {
-    "rarity": "SR",
-    "code": "086/063",
-    "name": "リーリエの決心 【SR】{086/063}[M1L]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/70045.webp",
-    "priceA": 2500,
-    "priceB": 1750,
-    "priceC": 1000,
-    "priceD": 125
-  },
-  {
-    "rarity": "SR",
-    "code": "122/098",
-    "name": "ロケット団のラムダ 【SR】{122/098}[SV10]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/65282.webp",
-    "priceA": 2200,
-    "priceB": 1540,
-    "priceC": 880,
-    "priceD": 110
-  },
-  {
-    "rarity": "SAR",
-    "code": "087/063",
-    "name": "シロナのガブリアスex 【SAR】{087/063}[SV9a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/64586.webp",
-    "priceA": 24000,
-    "priceB": 16800,
-    "priceC": 9600,
-    "priceD": 1200
-  },
-  {
-    "rarity": "SAR",
-    "code": "173/086",
-    "name": "トウコ 【SAR】{173/086}[SV11W]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/67582.webp",
-    "priceA": 4300,
-    "priceB": 3010,
-    "priceC": 1720,
-    "priceD": 215
-  },
-  {
-    "rarity": "SAR",
-    "code": "114/080",
-    "name": "ニャースex 【SAR】{114/080}[M3]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/78741.webp",
-    "priceA": 4000,
-    "priceB": 2800,
-    "priceC": 1600,
-    "priceD": 200
-  },
-  {
-    "rarity": "SAR",
-    "code": "100/073",
-    "name": "ボスの指令/ゲーチス 【SAR】{100/073}[SV1a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/40602.webp",
-    "priceA": 3000,
-    "priceB": 2100,
-    "priceC": 1200,
-    "priceD": 150
-  },
-  {
-    "rarity": "SAR",
-    "code": "115/080",
-    "name": "メイのはげまし 【SAR】{115/080}[M3]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/78742.webp",
-    "priceA": 4700,
-    "priceB": 3290,
-    "priceC": 1880,
-    "priceD": 235
-  },
-  {
-    "rarity": "SAR",
-    "code": "114/081",
-    "name": "メガダークライex 【SAR】{114/081}[M5]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/81471.webp",
-    "priceA": 8000,
-    "priceB": 5600,
-    "priceC": 3200,
-    "priceD": 400
-  },
-  {
-    "rarity": "SAR",
-    "code": "126/100",
-    "name": "リーリエのピッピex 【SAR】{126/100}[SV9]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/63635.webp",
-    "priceA": 12000,
-    "priceB": 8400,
-    "priceC": 4800,
-    "priceD": 600
-  },
-  {
-    "rarity": "UR",
-    "code": "126/100",
-    "name": "ハイパーボール 【UR】{126/100}[S9]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/24438.webp",
-    "priceA": 5000,
-    "priceB": 3500,
-    "priceC": 2000,
-    "priceD": 250
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "AR・CHR保証",
-    "image": "",
-    "priceA": 160,
-    "priceB": 100,
-    "priceC": 50,
-    "priceD": 10
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SR保証(ポケモン・サポート)スタンダード",
-    "image": "",
-    "priceA": 100,
-    "priceB": 50,
-    "priceC": 20,
-    "priceD": 10
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SR保証(ポケモン・サポート以外)スタンダード",
-    "image": "",
-    "priceA": 20,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "RR保証",
-    "image": "",
-    "priceA": 10,
-    "priceB": 5,
-    "priceC": 5,
-    "priceD": 2
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "ノーマル1センチ1円",
-    "image": "",
-    "priceA": 1,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "R1センチ5円",
-    "image": "",
-    "priceA": 5,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "20000円以上成立500円",
-    "image": "",
-    "priceA": 500,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "30th ピカチュウ保証",
-    "image": "",
-    "priceA": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 2
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "30th保証1円",
-    "image": "",
-    "priceA": 1,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "30th AR未開封",
-    "image": "",
-    "priceA": 100,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "30th AR未開封(初代)",
-    "image": "",
-    "priceA": 500,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "30th AR未開封(金銀)",
-    "image": "",
-    "priceA": 300,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "30th AR未開封(ルビサファ)",
-    "image": "",
-    "priceA": 300,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "151ノーマル保証",
-    "image": "",
-    "priceA": 10,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "151R保証",
-    "image": "",
-    "priceA": 15,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "151RR保証",
-    "image": "",
-    "priceA": 40,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "151AR保証",
-    "image": "",
-    "priceA": 400,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "151モンボ保証",
-    "image": "",
-    "priceA": 30,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "151マスボ保証",
-    "image": "",
-    "priceA": 600,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "B/Wノーマル保証",
-    "image": "",
-    "priceA": 1,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "B/W R保証",
-    "image": "",
-    "priceA": 3,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "B/WRR保証",
-    "image": "",
-    "priceA": 10,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "B/Wモンボ保証",
-    "image": "",
-    "priceA": 5,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "B/Wマスボ保証",
-    "image": "",
-    "priceA": 50,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SV10ノーマル保証",
-    "image": "",
-    "priceA": 2,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SV10R保証",
-    "image": "",
-    "priceA": 2,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SV10RR保証",
-    "image": "",
-    "priceA": 10,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "テラフェスノーマル保証",
-    "image": "",
-    "priceA": 2,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "テラフェスR保証",
-    "image": "",
-    "priceA": 2,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "テラフェスモンボ保証",
-    "image": "",
-    "priceA": 10,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "テラフェスマスボ保証",
-    "image": "",
-    "priceA": 40,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SV4aノーマル保証",
-    "image": "",
-    "priceA": 2,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SV4a R保証",
-    "image": "",
-    "priceA": 2,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SV4a RR保証",
-    "image": "",
-    "priceA": 10,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "SV4a SSR保証",
-    "image": "",
-    "priceA": 50,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "m2ノーマル",
-    "image": "",
-    "priceA": 1,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "m2 R保証",
-    "image": "",
-    "priceA": 3,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "m2 RR保証",
-    "image": "",
-    "priceA": 10,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "25th ノーマル保証",
-    "image": "",
-    "priceA": 20,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "その他",
-    "code": "",
-    "name": "25th エネルギー保証",
-    "image": "",
-    "priceA": 20,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
   }
 ]
