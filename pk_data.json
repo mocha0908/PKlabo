@@ -14,10 +14,10 @@
     "code": "110/078",
     "name": "メガルカリオZex 【SAR】{110/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93434.webp",
-    "priceA": 7500,
-    "priceB": 5250,
-    "priceC": 3000,
-    "priceD": 375
+    "priceA": 7000,
+    "priceB": 4900,
+    "priceC": 2800,
+    "priceD": 350
   },
   {
     "rarity": "SAR",
@@ -44,20 +44,20 @@
     "code": "112/078",
     "name": "コルニの本気 【SAR】{112/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93436.webp",
-    "priceA": 1400,
-    "priceB": 980,
-    "priceC": 560,
-    "priceD": 70
+    "priceA": 1500,
+    "priceB": 1050,
+    "priceC": 600,
+    "priceD": 75
   },
   {
     "rarity": "SAR",
     "code": "113/078",
     "name": "マキシの熱血 【SAR】{113/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93437.webp",
-    "priceA": 1200,
-    "priceB": 840,
-    "priceC": 480,
-    "priceD": 60
+    "priceA": 1300,
+    "priceB": 910,
+    "priceC": 520,
+    "priceD": 65
   },
   {
     "rarity": "SAR",
@@ -114,20 +114,20 @@
     "code": "098/078",
     "name": "メガガブリアスZex 【SR】{098/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93422.webp",
-    "priceA": 300,
+    "priceA": 400,
     "priceB": 100,
     "priceC": 50,
-    "priceD": 15
+    "priceD": 20
   },
   {
     "rarity": "SR",
     "code": "099/078",
     "name": "ポケギア3.0 【SR】{099/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93423.webp",
-    "priceA": 200,
+    "priceA": 150,
     "priceB": 100,
     "priceC": 50,
-    "priceD": 10
+    "priceD": 8
   },
   {
     "rarity": "SR",
@@ -504,10 +504,10 @@
     "code": "160/103",
     "name": "ピカチュウ&ゼクロムGX 30th/復刻版【-】{160/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85134.webp",
-    "priceA": 900,
-    "priceB": 630,
-    "priceC": 360,
-    "priceD": 45
+    "priceA": 1000,
+    "priceB": 700,
+    "priceC": 400,
+    "priceD": 50
   },
   {
     "rarity": "復刻版",
