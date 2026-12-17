@@ -10754,7 +10754,7 @@
     "code": "",
     "name": "151ノーマル保証",
     "image": "",
-    "priceA": 10,
+    "priceA": 8,
     "priceB": 0,
     "priceC": 0,
     "priceD": 0
@@ -10805,9 +10805,9 @@
     "name": "151マスボ保証",
     "image": "",
     "priceA": 600,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
+    "priceB": 400,
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "その他",
@@ -10864,7 +10864,7 @@
     "code": "",
     "name": "SV10ノーマル保証",
     "image": "",
-    "priceA": 2,
+    "priceA": 1,
     "priceB": 0,
     "priceC": 0,
     "priceD": 0
