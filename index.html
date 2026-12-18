@@ -78,9 +78,13 @@ button { cursor: pointer; }
 
 /* 絞り込み */
 .filters { background: var(--surface); border-bottom: 1px solid var(--line); }
-.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 0 10px; }
-.tools { display: flex; gap: 6px; align-items: center; flex: none; }
-.tools select { height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); padding: 0 8px; font-size: 16px; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 0 8px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; flex: none; }
+.seg button { width: 44px; height: 36px; border: 0; background: var(--surface-2); font-size: 1.05rem; }
+.seg button[aria-pressed="true"] { background: var(--navy); color: var(--on-navy); }
+:root[data-theme="dark"] .seg button[aria-pressed="true"] { background: var(--gold); color: var(--gold-ink); }
+.tools { display: flex; gap: 6px; align-items: center; padding: 0 0 10px; }
+.tools select { flex: 1; min-width: 0; height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); padding: 0 8px; font-size: 16px; }
 .chips { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0 8px; scrollbar-width: none; }
 .chips::-webkit-scrollbar { display: none; }
 .chip { flex: none; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-2); border-radius: 999px; padding: 6px 12px; font-size: .86rem; min-height: 36px; }
@@ -100,10 +104,29 @@ button { cursor: pointer; }
 .status { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.3; font-size: .78rem; color: var(--muted); min-width: 0; }
 .status b { color: var(--ink); }
 .notice { background: var(--gold-soft); color: var(--gold-text); border-radius: 10px; padding: 6px 10px; font-size: .72rem; margin: 10px 0 0; }
-.grid { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-bottom: 12px; }
-@media (min-width: 620px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 900px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .adv.open { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.grid { display: grid; gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-bottom: 12px; }
+@media (min-width: 620px) { .grid { gap: 10px; grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } .adv.open { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (max-width: 619px) {
+  .grid:not(.list) .body { padding: 6px 6px 8px; gap: 4px; }
+  .grid:not(.list) .name { font-size: .74rem; }
+  .grid:not(.list) .meta { font-size: .64rem; gap: 2px 4px; }
+  .grid:not(.list) .meta .pk { display: none; }
+  .grid:not(.list) .rar { padding: 0 4px; }
+  .grid:not(.list) .prow { grid-template-columns: 1fr auto; min-height: 36px; padding: 0 6px; border-radius: 8px; }
+  .grid:not(.list) .prow .pill, .grid:not(.list) .prow .plus { display: none; }
+  .grid:not(.list) .yen { font-size: .92rem; text-align: center; }
+  .grid:not(.list) .badge { font-size: .6rem; padding: 1px 6px; top: 4px; left: 4px; }
+  .grid:not(.list) .qty { font-size: .66rem; min-width: 22px; padding: 0 5px; }
+}
+.grid.list { grid-template-columns: 1fr; gap: 8px; }
+@media (min-width: 900px) { .grid.list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.grid.list .card { flex-direction: row; }
+.grid.list .thumb { width: 88px; flex: none; align-self: stretch; }
+.grid.list .body { padding: 8px 10px; justify-content: center; min-width: 0; }
+.grid.list .prices { margin-top: 2px; }
+.grid.list .badge { font-size: .6rem; padding: 1px 6px; top: 4px; left: 4px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
 .card.has-qty { border-color: var(--gold); }
 .thumb { position: relative; aspect-ratio: 5 / 7; background: var(--surface-2); border: 0; padding: 0; width: 100%; }
@@ -201,16 +224,17 @@ footer p { margin: 4px 0; }
     <div class="chips" id="rarityChips" role="group" aria-label="レアリティで絞り込み"></div>
     <div class="toolbar">
       <div class="status" aria-live="polite"><span id="count">読み込み中…</span><span id="updated"></span></div>
-      <div class="tools">
-        <select id="sort" aria-label="並び順">
-          <option value="rec">おすすめ順</option>
-          <option value="high">高い順</option>
-          <option value="low">低い順</option>
-          <option value="name">名前順</option>
-          <option value="code">型番順</option>
-        </select>
-        <button class="toggle" id="advBtn" type="button" aria-expanded="false" aria-controls="adv">絞り込み ＋</button>
-      </div>
+      <div class="seg" role="group" aria-label="表示の切り替え"><button type="button" data-view="tile" aria-pressed="true" aria-label="タイル表示（3列）">▦</button><button type="button" data-view="list" aria-pressed="false" aria-label="リスト表示">☰</button></div>
+    </div>
+    <div class="tools">
+      <select id="sort" aria-label="並び順">
+        <option value="rec">おすすめ順</option>
+        <option value="high">高い順</option>
+        <option value="low">低い順</option>
+        <option value="name">名前順</option>
+        <option value="code">型番順</option>
+      </select>
+      <button class="toggle" id="advBtn" type="button" aria-expanded="false" aria-controls="adv">絞り込み ＋</button>
     </div>
     <div class="adv" id="adv">
       <div class="field wide"><label for="pack">パック</label><select id="pack"><option value="">すべて</option></select></div>
@@ -277,6 +301,8 @@ footer p { margin: 4px 0; }
   var view = [];
   var shown = PAGE;
   var rarity = "";
+  var mode = "tile";
+  try { if (localStorage.getItem("pklabo_view") === "list") mode = "list"; } catch (e) {}
   var visit = loadVisit();
   var $ = function (id) { return document.getElementById(id); };
 
@@ -354,12 +380,14 @@ footer p { margin: 4px 0; }
       (c.hot ? '<span class="badge">強化買取</span>' : '') +
       (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : '<span class="noimg">画像なし</span>') + '</button>' +
       '<div class="body"><div class="name">' + esc(c.title) + (c.extra ? ' <span class="extra">' + esc(c.extra) + '</span>' : '') + '</div>' +
-      '<div class="meta"><span class="rar">' + esc(c.rarity) + '</span><span>' + esc(c.code) + '</span><span>' + esc(c.pack) + '</span></div>' +
+      '<div class="meta"><span class="rar">' + esc(c.rarity) + '</span><span>' + esc(c.code) + '</span><span class="pk">' + esc(c.pack) + '</span></div>' +
       '<div class="prices">' + rows + '</div></div></article>';
   }
 
   function render() {
     var list = view.slice(0, shown);
+    $("grid").className = "grid" + (mode === "list" ? " list" : "");
+    Array.prototype.forEach.call(document.querySelectorAll(".seg button"), function (b) { b.setAttribute("aria-pressed", b.dataset.view === mode ? "true" : "false"); });
     $("grid").innerHTML = list.map(cardHtml).join("");
     $("count").innerHTML = "<b>" + view.length.toLocaleString() + "</b>件";
     $("state").innerHTML = view.length ? "" : '<div class="empty">該当するカードがありません。<br>文字を減らすか、絞り込みを変えてみてください。</div>';
@@ -449,6 +477,12 @@ footer p { margin: 4px 0; }
     Array.prototype.forEach.call(document.querySelectorAll("#rarityChips .chip"), function (b) { b.setAttribute("aria-pressed", b.dataset.rarity === r ? "true" : "false"); });
   }
   $("rarityChips").addEventListener("click", function (e) { var b = e.target.closest(".chip"); if (!b) return; setRarity(b.dataset.rarity); apply(); });
+  document.querySelector(".seg").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    mode = b.dataset.view === "list" ? "list" : "tile";
+    try { localStorage.setItem("pklabo_view", mode); } catch (er) {}
+    render();
+  });
   $("moreBtn").addEventListener("click", function () { shown += PAGE; render(); });
   $("grid").addEventListener("click", function (e) {
     var add = e.target.closest("[data-add]");
