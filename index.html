@@ -114,8 +114,10 @@ button { cursor: pointer; }
   .grid:not(.list) .meta { font-size: .64rem; gap: 2px 4px; }
   .grid:not(.list) .meta .pk { display: none; }
   .grid:not(.list) .rar { padding: 0 4px; }
-  .grid:not(.list) .prow { grid-template-columns: 1fr auto; min-height: 36px; padding: 0 6px; border-radius: 8px; }
-  .grid:not(.list) .prow .pill, .grid:not(.list) .prow .plus { display: none; }
+  .grid:not(.list) .prow { min-height: 36px; border-radius: 8px; }
+  .grid:not(.list) .padd { grid-template-columns: 1fr auto; padding: 0 6px; }
+  .grid:not(.list) .pminus { width: 30px; font-size: 1.15rem; }
+  .grid:not(.list) .padd .pill, .grid:not(.list) .padd .plus { display: none; }
   .grid:not(.list) .yen { font-size: .92rem; text-align: center; }
   .grid:not(.list) .badge { font-size: .6rem; padding: 1px 6px; top: 4px; left: 4px; }
   .grid:not(.list) .qty { font-size: .66rem; min-width: 22px; padding: 0 5px; }
@@ -139,8 +141,12 @@ button { cursor: pointer; }
 .meta { display: flex; flex-wrap: wrap; gap: 4px 6px; font-size: .72rem; color: var(--muted); align-items: center; }
 .rar { background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; font-weight: 700; color: var(--ink-2); }
 .prices { display: grid; gap: 4px; margin-top: auto; }
-.prow { display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 4px; width: 100%; border: 1px solid var(--line-soft); background: var(--surface-2); border-radius: 10px; padding: 0 6px; min-height: 44px; text-align: left; }
-.prow:active { background: var(--line-soft); }
+.prow { display: flex; align-items: stretch; width: 100%; border: 1px solid var(--line-soft); background: var(--surface-2); border-radius: 10px; min-height: 44px; overflow: hidden; }
+.padd { flex: 1; min-width: 0; display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 4px; padding: 0 6px; background: none; border: 0; text-align: left; }
+.padd:active { background: var(--line-soft); }
+.padd:disabled { cursor: default; }
+.pminus { flex: none; width: 40px; border: 0; border-left: 1px solid var(--line-soft); background: none; color: var(--ink-2); font-size: 1.3rem; line-height: 1; font-weight: 700; }
+.pminus:active { background: var(--line-soft); }
 .prow.on { border-color: var(--gold); background: var(--gold-soft); }
 .pill { display: inline-grid; place-items: center; min-width: 26px; height: 22px; padding: 0 4px; border-radius: 6px; font-size: .72rem; font-weight: 700; }
 .pill[data-r="A"] { background: var(--r-a); color: var(--r-a-ink); }
@@ -369,11 +375,12 @@ footer p { margin: 4px 0; }
     var rows = RANKS.filter(function (r) { return c.prices[r[0]] !== null; }).map(function (r) {
       var p = c.prices[r[0]], q = (visit[c.id] || {})[r[0]] || 0;
       var disabled = !(p > 0);
-      return '<button type="button" class="prow ' + (q ? "on" : "") + '" data-add="' + key + '" data-rank="' + r[0] + '"' + (disabled ? " disabled" : "") +
+      return '<div class="prow ' + (q ? "on" : "") + '"><button type="button" class="padd" data-add="' + key + '" data-rank="' + r[0] + '"' + (disabled ? " disabled" : "") +
         ' aria-label="' + esc(c.title) + ' 状態' + r[0] + ' ' + (disabled ? "買取なし" : yen(p) + "を持ち込み予定に追加") + '">' +
         '<span class="pill" data-r="' + r[0] + '">' + r[0] + '</span>' +
         '<span class="yen ' + (disabled ? "zero" : "") + '">' + (disabled ? "—" : yen(p)) + '</span>' +
-        (q ? '<span class="qty">×' + q + '</span>' : (disabled ? '<span class="plus"></span>' : '<span class="plus" aria-hidden="true">＋</span>')) + '</button>';
+        (q ? '<span class="qty">×' + q + '</span>' : (disabled ? '<span class="plus"></span>' : '<span class="plus" aria-hidden="true">＋</span>')) + '</button>' +
+        (q ? '<button type="button" class="pminus" data-sub="' + key + '" data-rank="' + r[0] + '" aria-label="' + esc(c.title) + ' 状態' + r[0] + 'を1枚減らす">−</button>' : '') + '</div>';
     }).join("");
     return '<article class="card ' + (qtyAny ? "has-qty" : "") + '">' +
       '<button class="thumb" type="button" data-zoom="' + esc(c.image) + '" data-alt="' + esc(c.title) + '" aria-label="' + esc(c.title) + 'の画像を拡大">' +
@@ -485,10 +492,11 @@ footer p { margin: 4px 0; }
   });
   $("moreBtn").addEventListener("click", function () { shown += PAGE; render(); });
   $("grid").addEventListener("click", function (e) {
-    var add = e.target.closest("[data-add]");
+    var add = e.target.closest("[data-add],[data-sub]");
     if (add) {
-      change(add.dataset.add, add.dataset.rank, 1);
-      var c = byId(add.dataset.add), art = add.closest(".card");
+      var isSub = add.hasAttribute("data-sub"), cid = isSub ? add.dataset.sub : add.dataset.add;
+      change(cid, add.dataset.rank, isSub ? -1 : 1);
+      var c = byId(cid), art = add.closest(".card");
       // その1枚だけ描き直す（スクロール位置を動かさない）
       if (c && art) { var tmp = document.createElement("div"); tmp.innerHTML = cardHtml(c); art.replaceWith(tmp.firstChild); }
       updateBar(); return;
