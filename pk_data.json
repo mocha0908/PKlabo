@@ -583,17 +583,6 @@
     "priceD": 450
   },
   {
-    "rarity": "-",
-    "code": "142/103",
-    "name": "ルギア 30th/復刻版/クリスタルタイプ【-】{142/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/1558.webp",
-    "priceA": 9000,
-    "priceAm": 6000,
-    "priceB": 4000,
-    "priceC": 2000,
-    "priceD": 500
-  },
-  {
     "rarity": "SAR",
     "code": "101/078",
     "name": "サーナイトex 【SAR】{101/078}[SV1S]",
@@ -665,17 +654,6 @@
       "C": 1800,
       "D": 450
     }
-  },
-  {
-    "rarity": "-",
-    "code": "137/103",
-    "name": "リザードン LV.76 30th/復刻版【-】{137/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/2704.webp",
-    "priceA": 8100,
-    "priceAm": 5400,
-    "priceB": 3600,
-    "priceC": 1800,
-    "priceD": 450
   },
   {
     "rarity": "SAR",
@@ -1376,17 +1354,6 @@
     "image": "https://files.cardrush.media/pokemon/ocha_products/922.webp",
     "priceA": 3600,
     "priceAm": 2400,
-    "priceB": 1600,
-    "priceC": 800,
-    "priceD": 200
-  },
-  {
-    "rarity": "-",
-    "code": "165/103",
-    "name": "コイキング 30th/復刻版【-】{165/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/62003.webp",
-    "priceA": 3700,
-    "priceAm": 2500,
     "priceB": 1600,
     "priceC": 800,
     "priceD": 200
@@ -2168,17 +2135,6 @@
     "priceD": 100
   },
   {
-    "rarity": "-",
-    "code": "136/103",
-    "name": "ピカチュウ LV.12 30th/復刻版【-】{136/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/38408.webp",
-    "priceA": 2600,
-    "priceAm": 1700,
-    "priceB": 1100,
-    "priceC": 550,
-    "priceD": 100
-  },
-  {
     "rarity": "SAR",
     "code": "213/172",
     "name": "エンテイV 【SAR】{213/172}[S12a]",
@@ -2710,17 +2666,6 @@
     "priceA": 1800,
     "priceAm": 1200,
     "priceB": 800,
-    "priceC": 400,
-    "priceD": 100
-  },
-  {
-    "rarity": "-",
-    "code": "150/103",
-    "name": "ゲンガー 30th/復刻版/グレート【-】{150/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/335.webp",
-    "priceA": 1900,
-    "priceAm": 1300,
-    "priceB": 850,
     "priceC": 400,
     "priceD": 100
   },
@@ -5057,28 +5002,6 @@
     "priceD": 60
   },
   {
-    "rarity": "-",
-    "code": "141/103",
-    "name": "ひかるセレビィ LV.18 30th/復刻版【-】{141/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/1849.webp",
-    "priceA": 1100,
-    "priceAm": 750,
-    "priceB": 500,
-    "priceC": 250,
-    "priceD": 60
-  },
-  {
-    "rarity": "-",
-    "code": "160/103",
-    "name": "ピカチュウ&ゼクロムGX 30th/復刻版【-】{160/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/40600.webp",
-    "priceA": 1100,
-    "priceAm": 750,
-    "priceB": 500,
-    "priceC": 250,
-    "priceD": 60
-  },
-  {
     "rarity": "SAR",
     "code": "098/073",
     "name": "ウェーニバルex 【SAR】{098/073}[SV1a]",
@@ -5431,17 +5354,6 @@
     "priceB": 400,
     "priceC": 200,
     "priceD": 50
-  },
-  {
-    "rarity": "-",
-    "code": "154/103",
-    "name": "レックウザEX 30th/復刻版【-】{154/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/34746.webp",
-    "priceA": 1000,
-    "priceAm": 700,
-    "priceB": 450,
-    "priceC": 200,
-    "priceD": 60
   },
   {
     "rarity": "SAR",
@@ -6061,28 +5973,6 @@
     "priceD": 40
   },
   {
-    "rarity": "-",
-    "code": "151/103+152/103",
-    "name": "ダークライ＆クレセリアLEGEND 30th/復刻版【-】{151/103+152/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/36381.webp",
-    "priceA": 900,
-    "priceAm": 600,
-    "priceB": 400,
-    "priceC": 200,
-    "priceD": 50
-  },
-  {
-    "rarity": "-",
-    "code": "163/103",
-    "name": "ミュウVMAX 30th/復刻版【-】{163/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/22198.webp",
-    "priceA": 900,
-    "priceAm": 600,
-    "priceB": 400,
-    "priceC": 200,
-    "priceD": 50
-  },
-  {
     "rarity": "SAR",
     "code": "092/071",
     "name": "チオンジェンex 【SAR】{092/071}[SV2P]",
@@ -6583,17 +6473,6 @@
     "priceA": 700,
     "priceAm": 450,
     "priceB": 300,
-    "priceC": 150,
-    "priceD": 40
-  },
-  {
-    "rarity": "-",
-    "code": "144/103",
-    "name": "わるいバンギラス 30th/復刻版【-】{144/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/1106.webp",
-    "priceA": 800,
-    "priceAm": 500,
-    "priceB": 350,
     "priceC": 150,
     "priceD": 40
   },
@@ -9599,39 +9478,6 @@
     "priceD": 20
   },
   {
-    "rarity": "-",
-    "code": "156/103",
-    "name": "MサーナイトEX 30th/復刻版【-】{156/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/1453.webp",
-    "priceA": 450,
-    "priceAm": 300,
-    "priceB": 200,
-    "priceC": 100,
-    "priceD": 20
-  },
-  {
-    "rarity": "-",
-    "code": "162/103",
-    "name": "ライコウ 30th/復刻版【-】{162/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/5477.webp",
-    "priceA": 450,
-    "priceAm": 300,
-    "priceB": 200,
-    "priceC": 100,
-    "priceD": 20
-  },
-  {
-    "rarity": "-",
-    "code": "164/103",
-    "name": "アルセウスVSTAR 30th/復刻版【-】{164/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/47865.webp",
-    "priceA": 450,
-    "priceAm": 300,
-    "priceB": 200,
-    "priceC": 100,
-    "priceD": 20
-  },
-  {
     "rarity": "SAR",
     "code": "096/071",
     "name": "ピーニャ 【SAR】{096/071}[SV2P]",
@@ -10948,50 +10794,6 @@
     "priceD": 10
   },
   {
-    "rarity": "-",
-    "code": "138/103",
-    "name": "カスミ 30th/復刻版【-】{138/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/7022.webp",
-    "priceA": 350,
-    "priceAm": 200,
-    "priceB": 150,
-    "priceC": 80,
-    "priceD": 20
-  },
-  {
-    "rarity": "-",
-    "code": "151/103",
-    "name": "(上)ダークライ＆クレセリアLEGEND 30th/復刻版【-】{151/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/2923.webp",
-    "priceA": 350,
-    "priceAm": 200,
-    "priceB": 150,
-    "priceC": 80,
-    "priceD": 20
-  },
-  {
-    "rarity": "-",
-    "code": "152/103",
-    "name": "(下)ダークライ＆クレセリアLEGEND 30th/復刻版【-】{152/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/40588.webp",
-    "priceA": 350,
-    "priceAm": 200,
-    "priceB": 150,
-    "priceC": 80,
-    "priceD": 20
-  },
-  {
-    "rarity": "-",
-    "code": "153/103",
-    "name": "N 30th/復刻版【-】{153/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/1060.webp",
-    "priceA": 350,
-    "priceAm": 200,
-    "priceB": 150,
-    "priceC": 80,
-    "priceD": 20
-  },
-  {
     "rarity": "RR",
     "code": "001/173",
     "name": "フェローチェ＆マッシブーンGX 【RR】{001/173}[sm12a]",
@@ -11666,17 +11468,6 @@
       "C": 60,
       "D": 10
     }
-  },
-  {
-    "rarity": "-",
-    "code": "146/103",
-    "name": "メタグロスδ-デルタ種 30th/復刻版【-】{146/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/45912.webp",
-    "priceA": 250,
-    "priceAm": 150,
-    "priceB": 100,
-    "priceC": 60,
-    "priceD": 10
   },
   {
     "rarity": "P",
@@ -12795,17 +12586,6 @@
     }
   },
   {
-    "rarity": "-",
-    "code": "147/103",
-    "name": "パルキアLV.X 30th/復刻版【-】{147/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/45915.webp",
-    "priceA": 150,
-    "priceAm": 100,
-    "priceB": 80,
-    "priceC": 40,
-    "priceD": 10
-  },
-  {
     "rarity": "MA",
     "code": "224/193",
     "name": "メガユキメノコex 通常版【MA】{224/193}[M2a]",
@@ -13684,127 +13464,6 @@
       "C": 30,
       "D": 5
     }
-  },
-  {
-    "rarity": "-",
-    "code": "139/103",
-    "name": "エリカのプリン LV.13 30th/復刻版【-】{139/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/13176.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "140/103",
-    "name": "ニューラ LV.34 30th/復刻版【-】{140/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/7548.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "143/103",
-    "name": "エネコロロ 30th/復刻版【-】{143/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/7020.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "145/103",
-    "name": "ハッサムex 30th/復刻版【-】{145/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/37607.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "148/103",
-    "name": "ユクシー LV.55 30th/復刻版【-】{148/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/36374.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "149/103",
-    "name": "クロバットG LV.44 30th/復刻版【-】{149/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/7549.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "155/103",
-    "name": "ゲノセクトEX 30th/復刻版【-】{155/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/7550.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "157/103",
-    "name": "ゲッコウガBREAK 30th/復刻版【-】{157/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/21450.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "158/103",
-    "name": "ソルガレオGX 30th/復刻版【-】{158/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/18242.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "159/103",
-    "name": "マッシブーンGX 30th/復刻版【-】{159/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/7360.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "161/103",
-    "name": "ザシアンV 30th/復刻版【-】{161/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/41846.webp",
-    "priceA": 100,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
   },
   {
     "rarity": "MA",
