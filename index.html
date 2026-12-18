@@ -116,7 +116,7 @@ button { cursor: pointer; }
 .meta { display: flex; flex-wrap: wrap; gap: 4px 6px; font-size: .72rem; color: var(--muted); align-items: center; }
 .rar { background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; font-weight: 700; color: var(--ink-2); }
 .prices { display: grid; gap: 4px; margin-top: auto; }
-.prow { display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 6px; width: 100%; border: 1px solid var(--line-soft); background: var(--surface-2); border-radius: 10px; padding: 0 8px 0 6px; min-height: 44px; text-align: left; }
+.prow { display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 4px; width: 100%; border: 1px solid var(--line-soft); background: var(--surface-2); border-radius: 10px; padding: 0 6px; min-height: 44px; text-align: left; }
 .prow:active { background: var(--line-soft); }
 .prow.on { border-color: var(--gold); background: var(--gold-soft); }
 .pill { display: inline-grid; place-items: center; min-width: 26px; height: 22px; padding: 0 4px; border-radius: 6px; font-size: .72rem; font-weight: 700; }
@@ -125,11 +125,11 @@ button { cursor: pointer; }
 .pill[data-r="B"] { background: var(--r-b); color: var(--r-b-ink); }
 .pill[data-r="C"] { background: var(--r-c); color: var(--r-c-ink); }
 .pill[data-r="D"] { background: var(--r-d); color: var(--r-d-ink); }
-.yen { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--price); font-size: 1.12rem; text-align: right; }
+.yen { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--price); font-size: 1.05rem; text-align: right; }
 .yen.zero { color: var(--subtle); font-weight: 400; }
-.qty { font-size: .74rem; font-weight: 700; background: var(--navy); color: var(--on-navy); border-radius: 999px; padding: 1px 8px; min-width: 34px; text-align: center; }
+.qty { font-size: .74rem; font-weight: 700; background: var(--navy); color: var(--on-navy); border-radius: 999px; padding: 1px 6px; min-width: 28px; text-align: center; }
 :root[data-theme="dark"] .qty { background: var(--gold); color: var(--gold-ink); }
-.plus { color: var(--muted); font-size: 1.1rem; width: 34px; text-align: center; }
+.plus { color: var(--muted); font-size: 1.1rem; width: 20px; text-align: center; }
 .more { display: block; margin: 8px auto 20px; padding: 12px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-weight: 700; }
 .empty { text-align: center; padding: 40px 12px; color: var(--muted); }
 .loading { text-align: center; padding: 40px 12px; color: var(--muted); }
@@ -361,7 +361,7 @@ footer p { margin: 4px 0; }
   function render() {
     var list = view.slice(0, shown);
     $("grid").innerHTML = list.map(cardHtml).join("");
-    $("count").innerHTML = "<b>" + view.length.toLocaleString() + "</b>件 / 全" + cards.length.toLocaleString() + "件";
+    $("count").innerHTML = "<b>" + view.length.toLocaleString() + "</b>件";
     $("state").innerHTML = view.length ? "" : '<div class="empty">該当するカードがありません。<br>文字を減らすか、絞り込みを変えてみてください。</div>';
     $("moreBtn").hidden = view.length <= shown;
     updateBar();
