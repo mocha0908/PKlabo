@@ -115,8 +115,10 @@ button { cursor: pointer; }
   .grid:not(.list) .meta .pk { display: none; }
   .grid:not(.list) .rar { padding: 0 4px; }
   .grid:not(.list) .prow { min-height: 36px; border-radius: 8px; }
-  .grid:not(.list) .padd { grid-template-columns: 1fr auto; padding: 0 6px; }
-  .grid:not(.list) .pminus { width: 30px; font-size: 1.15rem; }
+  .grid:not(.list) .padd { grid-template-columns: 1fr auto; padding: 0 4px; }
+  .grid:not(.list) .pminus { width: 28px; font-size: 1.15rem; }
+  .grid:not(.list) .padd .qty { display: none; }
+  .grid:not(.list) .qbadge { display: block; }
   .grid:not(.list) .padd .pill, .grid:not(.list) .padd .plus { display: none; }
   .grid:not(.list) .yen { font-size: .92rem; text-align: center; }
   .grid:not(.list) .badge { font-size: .6rem; padding: 1px 6px; top: 4px; left: 4px; }
@@ -158,6 +160,8 @@ button { cursor: pointer; }
 .yen.zero { color: var(--subtle); font-weight: 400; }
 .qty { font-size: .74rem; font-weight: 700; background: var(--navy); color: var(--on-navy); border-radius: 999px; padding: 1px 6px; min-width: 28px; text-align: center; }
 :root[data-theme="dark"] .qty { background: var(--gold); color: var(--gold-ink); }
+.qbadge { display: none; position: absolute; top: 4px; right: 4px; z-index: 1; background: var(--navy); color: var(--on-navy); font-size: .7rem; font-weight: 700; border-radius: 999px; padding: 1px 7px; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+:root[data-theme="dark"] .qbadge { background: var(--gold); color: var(--gold-ink); }
 .plus { color: var(--muted); font-size: 1.1rem; width: 20px; text-align: center; }
 .more { display: block; margin: 8px auto 20px; padding: 12px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-weight: 700; }
 .empty { text-align: center; padding: 40px 12px; color: var(--muted); }
@@ -372,6 +376,7 @@ footer p { margin: 4px 0; }
   function cardHtml(c) {
     var key = esc(c.id);
     var qtyAny = RANKS.some(function (r) { return (visit[c.id] || {})[r[0]] > 0; });
+    var qtySum = RANKS.reduce(function (n, r) { return n + ((visit[c.id] || {})[r[0]] || 0); }, 0);
     var rows = RANKS.filter(function (r) { return c.prices[r[0]] !== null; }).map(function (r) {
       var p = c.prices[r[0]], q = (visit[c.id] || {})[r[0]] || 0;
       var disabled = !(p > 0);
@@ -385,6 +390,7 @@ footer p { margin: 4px 0; }
     return '<article class="card ' + (qtyAny ? "has-qty" : "") + '">' +
       '<button class="thumb" type="button" data-zoom="' + esc(c.image) + '" data-alt="' + esc(c.title) + '" aria-label="' + esc(c.title) + 'の画像を拡大">' +
       (c.hot ? '<span class="badge">強化買取</span>' : '') +
+      (qtySum ? '<span class="qbadge">×' + qtySum + '</span>' : '') +
       (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : '<span class="noimg">画像なし</span>') + '</button>' +
       '<div class="body"><div class="name">' + esc(c.title) + (c.extra ? ' <span class="extra">' + esc(c.extra) + '</span>' : '') + '</div>' +
       '<div class="meta"><span class="rar">' + esc(c.rarity) + '</span><span>' + esc(c.code) + '</span><span class="pk">' + esc(c.pack) + '</span></div>' +
