@@ -4679,6 +4679,17 @@
     "priceD": 60
   },
   {
+    "rarity": "MA",
+    "code": "230/193",
+    "name": "メガゲンガーex 通常版【MA】{230/193}[M2a]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/73727.webp",
+    "priceA": 1000,
+    "priceAm": 700,
+    "priceB": 450,
+    "priceC": 200,
+    "priceD": 60
+  },
+  {
     "rarity": "SAR",
     "code": "248/193",
     "name": "カナリィ 【SAR】{248/193}[M2a]",
@@ -9761,6 +9772,17 @@
     "priceAm": 200,
     "priceB": 100,
     "priceC": 70,
+    "priceD": 10
+  },
+  {
+    "rarity": "MA",
+    "code": "228/193",
+    "name": "メガルカリオex 通常版【MA】{228/193}[M2a]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/73725.webp",
+    "priceA": 250,
+    "priceAm": 150,
+    "priceB": 100,
+    "priceC": 60,
     "priceD": 10
   },
   {
