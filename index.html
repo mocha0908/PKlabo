@@ -106,6 +106,7 @@ button { cursor: pointer; }
 .card.has-qty { border-color: var(--gold); }
 .thumb { position: relative; aspect-ratio: 5 / 7; background: var(--surface-2); border: 0; padding: 0; width: 100%; }
 .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 6px; }
+.badge { position: absolute; top: 6px; left: 6px; z-index: 1; background: var(--gold); color: var(--gold-ink); font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
 .thumb .noimg { position: absolute; inset: 0; display: grid; place-items: center; color: var(--subtle); font-size: .8rem; }
 .body { padding: 10px 10px 8px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .name { font-weight: 700; font-size: .9rem; line-height: 1.35; overflow-wrap: anywhere; }
@@ -203,6 +204,7 @@ footer p { margin: 4px 0; }
       <div class="field"><label for="pack">パック</label><select id="pack"><option value="">すべて</option></select></div>
       <div class="field"><label for="sort">並び順</label>
         <select id="sort">
+          <option value="rec">おすすめ順（強化買取が先）</option>
           <option value="high">状態Aの高い順</option>
           <option value="low">状態Aの低い順</option>
           <option value="name">名前順</option>
@@ -220,7 +222,7 @@ footer p { margin: 4px 0; }
 
 <main class="wrap">
   <div class="status" aria-live="polite"><span id="count">読み込み中…</span><span id="updated"></span></div>
-  <div class="notice">表示の金額は目安です。実際の買取額は、お送りいただいたカードを査定したあとに確定します。相場により予告なく変わることがあります。</div>
+  <div class="notice">表示の金額は、状態Aの場合の目安です。実際の買取額は、お送りいただいたカードを査定したあとに確定します。相場により予告なく変わることがあります。</div>
   <div id="grid" class="grid" style="margin-top:10px"></div>
   <div id="state"></div>
   <button class="more" id="moreBtn" type="button" hidden>もっと見る</button>
@@ -229,7 +231,7 @@ footer p { margin: 4px 0; }
 <footer>
   <div class="wrap">
     <p>古物商許可：東京都公安委員会 第304362220808号</p>
-    <p>状態A〜Dの判定は、査定の際にお店が行います。ご不明な点は、買取のお申し込みの際にご相談ください。</p>
+    <p>表示の金額は「状態A」の場合の目安です。状態の判定と最終的な金額は、査定の際にお店が行います。</p>
   </div>
 </footer>
 
@@ -263,7 +265,7 @@ footer p { margin: 4px 0; }
 <script>
 (function () {
   "use strict";
-  var RANKS = [["A", "priceA"], ["A-", "priceAm"], ["B", "priceB"], ["C", "priceC"], ["D", "priceD"]];
+  var RANKS = [["A", "priceA"]];
   var RARITY_ORDER = ["AR", "SAR", "SR", "CSR", "CHR", "MA", "RRR", "RR", "UR", "MUR", "P"];
   var PAGE = 48;
   var LS_LIST = "pklabo_visit_list_v1", LS_THEME = "pklabo_theme";
@@ -300,7 +302,7 @@ footer p { margin: 4px 0; }
     var code = String(raw.code || (m ? m[3] : ""));
     var pack = m ? m[4] : "";
     return {
-      id: name || ("card-" + idx), title: title, extra: extra, rarity: rar, code: code, pack: pack,
+      id: name || ("card-" + idx), hot: raw.wholesale === true, title: title, extra: extra, rarity: rar, code: code, pack: pack,
       image: /^https:\/\//.test(raw.image || "") ? raw.image : "",
       prices: prices, a: prices.A || 0,
       hay: norm([name, rar, code, pack].join(" ")), idx: idx
@@ -321,6 +323,7 @@ footer p { margin: 4px 0; }
       return true;
     });
     view.sort(function (x, y) {
+      if (sort === "rec" && x.hot !== y.hot) return x.hot ? -1 : 1;
       if (sort === "low") return x.a - y.a || x.idx - y.idx;
       if (sort === "name") return x.title.localeCompare(y.title, "ja") || x.idx - y.idx;
       if (sort === "code") return x.code.localeCompare(y.code, "ja", { numeric: true }) || x.idx - y.idx;
@@ -345,6 +348,7 @@ footer p { margin: 4px 0; }
     }).join("");
     return '<article class="card ' + (qtyAny ? "has-qty" : "") + '">' +
       '<button class="thumb" type="button" data-zoom="' + esc(c.image) + '" data-alt="' + esc(c.title) + '" aria-label="' + esc(c.title) + 'の画像を拡大">' +
+      (c.hot ? '<span class="badge">強化買取</span>' : '') +
       (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : '<span class="noimg">画像なし</span>') + '</button>' +
       '<div class="body"><div class="name">' + esc(c.title) + (c.extra ? ' <span class="extra">' + esc(c.extra) + '</span>' : '') + '</div>' +
       '<div class="meta"><span class="rar">' + esc(c.rarity) + '</span><span>' + esc(c.code) + '</span><span>' + esc(c.pack) + '</span></div>' +
@@ -434,7 +438,7 @@ footer p { margin: 4px 0; }
     this.textContent = open ? "絞り込み －" : "絞り込み ＋";
   });
   $("reset").addEventListener("click", function () {
-    $("q").value = ""; $("pack").value = ""; $("sort").value = "high"; $("pmin").value = ""; $("pmax").value = "";
+    $("q").value = ""; $("pack").value = ""; $("sort").value = "rec"; $("pmin").value = ""; $("pmax").value = "";
     setRarity(""); apply();
   });
   function setRarity(r) {
