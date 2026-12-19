@@ -161,6 +161,8 @@ button { cursor: pointer; }
 .yen.zero { color: var(--subtle); font-weight: 400; }
 .qty { font-size: .74rem; font-weight: 700; background: var(--navy); color: var(--on-navy); border-radius: 999px; padding: 1px 6px; min-width: 28px; text-align: center; }
 :root[data-theme="dark"] .qty { background: var(--gold); color: var(--gold-ink); }
+.want { font-size: .7rem; font-weight: 700; color: var(--gold-ink); background: var(--gold); border-radius: 6px; padding: 1px 6px; margin: 2px 0 4px; display: inline-block; }
+.want b { font-size: .85rem; }
 .qbadge { display: none; position: absolute; top: 4px; right: 4px; z-index: 1; background: var(--navy); color: var(--on-navy); font-size: .7rem; font-weight: 700; border-radius: 999px; padding: 1px 7px; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
 :root[data-theme="dark"] .qbadge { background: var(--gold); color: var(--gold-ink); }
 .plus { color: var(--muted); font-size: 1.1rem; width: 20px; text-align: center; }
@@ -341,7 +343,7 @@ footer p { margin: 4px 0; }
     var code = String(raw.code || (m ? m[3] : ""));
     var pack = m ? m[4] : "";
     return {
-      id: name || ("card-" + idx), hot: raw.wholesale === true, title: title, extra: extra, rarity: rar, code: code, pack: pack,
+      id: name || ("card-" + idx), hot: raw.wholesale === true, want: raw.wholesale === true ? ((raw.wmax === null || raw.wmax === undefined || raw.wmax === "") ? -1 : Number(raw.wmax)) : null, title: title, extra: extra, rarity: rar, code: code, pack: pack,
       image: /^https:\/\//.test(raw.image || "") ? raw.image : "",
       prices: prices, a: prices.A || 0,
       hay: norm([name, rar, code, pack].join(" ")), idx: idx
@@ -394,6 +396,7 @@ footer p { margin: 4px 0; }
       (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : '<span class="noimg">画像なし</span>') + '</button>' +
       '<div class="body"><div class="name">' + esc(c.title) + (c.extra ? ' <span class="extra">' + esc(c.extra) + '</span>' : '') + '</div>' +
       '<div class="meta"><span class="rar">' + esc(c.rarity) + '</span><span>' + esc(c.code) + '</span><span class="pk">' + esc(c.pack) + '</span></div>' +
+      (c.hot && c.want !== null ? '<div class="want">卸 募集 ' + (c.want < 0 ? '枚数制限なし' : '<b>' + c.want + '</b>枚') + '</div>' : '') +
       '<div class="prices">' + rows + '</div></div></article>';
   }
 
