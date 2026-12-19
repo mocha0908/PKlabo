@@ -396,7 +396,7 @@ footer p { margin: 4px 0; }
       (c.image ? '<img src="' + esc(c.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : '<span class="noimg">画像なし</span>') + '</button>' +
       '<div class="body"><div class="name">' + esc(c.title) + (c.extra ? ' <span class="extra">' + esc(c.extra) + '</span>' : '') + '</div>' +
       '<div class="meta"><span class="rar">' + esc(c.rarity) + '</span><span>' + esc(c.code) + '</span><span class="pk">' + esc(c.pack) + '</span></div>' +
-      (c.hot && c.want !== null ? '<div class="want">卸 募集 ' + (c.want < 0 ? '枚数制限なし' : '<b>' + c.want + '</b>枚') + '</div>' : '') +
+      (c.hot && c.want !== null ? '<div class="want">募集 ' + (c.want < 0 ? '枚数制限なし' : '<b>' + c.want + '</b>枚') + '</div>' : '') +
       '<div class="prices">' + rows + '</div></div></article>';
   }
 
