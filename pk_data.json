@@ -952,26 +952,6 @@
     "priceD": 300
   },
   {
-    "rarity": "P",
-    "code": "065/SV-P",
-    "name": "ブースター YU NAGABA【P】{065/SV-P}[その他]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/43151.webp",
-    "priceA": 7100,
-    "priceAm": 6500,
-    "priceB": 2600,
-    "priceC": 1600,
-    "priceD": 300,
-    "wholesale": true,
-    "wmax": 3,
-    "normal": {
-      "A": 5800,
-      "Am": 3900,
-      "B": 2600,
-      "C": 1300,
-      "D": 300
-    }
-  },
-  {
     "rarity": "RR",
     "code": "022/087",
     "name": "MカメックスEX 【RR】{022/087}[CP6]",
@@ -3856,20 +3836,11 @@
     "code": "130/103",
     "name": "ニンフィアex 30th【SAR】{130/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85235.webp",
-    "priceA": 1900,
-    "priceAm": 1800,
-    "priceB": 700,
-    "priceC": 450,
-    "priceD": 90,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 1400,
-      "Am": 950,
-      "B": 600,
-      "C": 300,
-      "D": 80
-    }
+    "priceA": 1400,
+    "priceAm": 950,
+    "priceB": 600,
+    "priceC": 300,
+    "priceD": 80
   },
   {
     "rarity": "SAR",
@@ -4029,26 +4000,6 @@
     "priceB": 600,
     "priceC": 300,
     "priceD": 70
-  },
-  {
-    "rarity": "P",
-    "code": "001/SV-P",
-    "name": "ピカチュウ 未開封/SV【P】{001/SV-P}[その他]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/38015.webp",
-    "priceA": 1700,
-    "priceAm": 1600,
-    "priceB": 600,
-    "priceC": 400,
-    "priceD": 80,
-    "wholesale": true,
-    "wmax": 5,
-    "normal": {
-      "A": 1400,
-      "Am": 950,
-      "B": 600,
-      "C": 300,
-      "D": 80
-    }
   },
   {
     "rarity": "RR",
