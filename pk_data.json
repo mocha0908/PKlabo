@@ -12823,28 +12823,6 @@
     }
   },
   {
-    "rarity": "AR",
-    "code": "105/103",
-    "name": "ファイヤー 30th【AR】{105/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85210.webp",
-    "priceA": 160,
-    "priceAm": 100,
-    "priceB": 80,
-    "priceC": 40,
-    "priceD": 10
-  },
-  {
-    "rarity": "AR",
-    "code": "123/103",
-    "name": "イッカネズミ 30th【AR】{123/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85228.webp",
-    "priceA": 160,
-    "priceAm": 100,
-    "priceB": 80,
-    "priceC": 40,
-    "priceD": 10
-  },
-  {
     "rarity": "-",
     "code": "147/103",
     "name": "パルキアLV.X 30th/復刻版【-】{147/103}[M6a]",
@@ -13617,39 +13595,6 @@
   },
   {
     "rarity": "AR",
-    "code": "106/103",
-    "name": "ラプラス 30th【AR】{106/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85211.webp",
-    "priceA": 160,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "AR",
-    "code": "107/103",
-    "name": "フリーザー 30th【AR】{107/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85212.webp",
-    "priceA": 160,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "AR",
-    "code": "108/103",
-    "name": "サンダー 30th【AR】{108/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85213.webp",
-    "priceA": 160,
-    "priceAm": 90,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5
-  },
-  {
-    "rarity": "AR",
     "code": "121/103",
     "name": "メタモン 30th【AR】{121/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85226.webp",
@@ -14375,17 +14320,6 @@
   },
   {
     "rarity": "AR",
-    "code": "122/103",
-    "name": "ヒスイゾロア 30th【AR】{122/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85227.webp",
-    "priceA": 160,
-    "priceAm": 60,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "AR",
     "code": "083/078",
     "name": "ヤレユータン 【AR】{083/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93407.webp",
@@ -14543,83 +14477,6 @@
       "C": 20,
       "D": 5
     }
-  },
-  {
-    "rarity": "-",
-    "code": "017/103",
-    "name": "ピカチュウ 30th-01/30【-】{017/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85027.webp",
-    "priceA": 30,
-    "priceAm": 60,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "034/103",
-    "name": "ピカチュウ 30th-18/30【-】{034/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85044.webp",
-    "priceA": 30,
-    "priceAm": 60,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "037/103",
-    "name": "ピカチュウ 30th-21/30【-】{037/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85047.webp",
-    "priceA": 30,
-    "priceAm": 60,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "041/103",
-    "name": "ピカチュウ 30th-25/30【-】{041/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85051.webp",
-    "priceA": 30,
-    "priceAm": 60,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "042/103",
-    "name": "ピカチュウ 30th-26/30【-】{042/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85052.webp",
-    "priceA": 30,
-    "priceAm": 60,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "045/103",
-    "name": "ピカチュウ 30th-29/30【-】{045/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85055.webp",
-    "priceA": 30,
-    "priceAm": 60,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
-  },
-  {
-    "rarity": "-",
-    "code": "046/103",
-    "name": "ピカチュウ 30th-30/30【-】{046/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85056.webp",
-    "priceA": 30,
-    "priceAm": 60,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5
   },
   {
     "rarity": "AR",
@@ -14883,28 +14740,6 @@
   },
   {
     "rarity": "AR",
-    "code": "104/103",
-    "name": "アローラナッシー 30th【AR】{104/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85209.webp",
-    "priceA": 160,
-    "priceAm": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1
-  },
-  {
-    "rarity": "AR",
-    "code": "109/103",
-    "name": "ストリンダー 30th【AR】{109/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85214.webp",
-    "priceA": 160,
-    "priceAm": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1
-  },
-  {
-    "rarity": "AR",
     "code": "110/103",
     "name": "モルペコ 30th【AR】{110/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85215.webp",
@@ -14925,39 +14760,6 @@
   },
   {
     "rarity": "AR",
-    "code": "111/103",
-    "name": "フワンテ 30th【AR】{111/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85216.webp",
-    "priceA": 160,
-    "priceAm": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1
-  },
-  {
-    "rarity": "AR",
-    "code": "112/103",
-    "name": "シャンデラ 30th【AR】{112/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85217.webp",
-    "priceA": 160,
-    "priceAm": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1
-  },
-  {
-    "rarity": "AR",
-    "code": "113/103",
-    "name": "ルガルガン 30th【AR】{113/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85218.webp",
-    "priceA": 160,
-    "priceAm": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1
-  },
-  {
-    "rarity": "AR",
     "code": "114/103",
     "name": "ニドリーナ 30th【AR】{114/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85219.webp",
@@ -14975,39 +14777,6 @@
       "C": 10,
       "D": 1
     }
-  },
-  {
-    "rarity": "AR",
-    "code": "116/103",
-    "name": "ズルッグ 30th【AR】{116/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85221.webp",
-    "priceA": 160,
-    "priceAm": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1
-  },
-  {
-    "rarity": "AR",
-    "code": "118/103",
-    "name": "サーフゴー 30th【AR】{118/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85223.webp",
-    "priceA": 160,
-    "priceAm": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1
-  },
-  {
-    "rarity": "AR",
-    "code": "119/103",
-    "name": "ジャラランガ 30th【AR】{119/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85224.webp",
-    "priceA": 160,
-    "priceAm": 30,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1
   },
   {
     "rarity": "P",
@@ -15068,17 +14837,6 @@
       "C": 10,
       "D": 1
     }
-  },
-  {
-    "rarity": "RR",
-    "code": "057/103",
-    "name": "ミュウex 30th【RR】{057/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85067.webp",
-    "priceA": 10,
-    "priceAm": 0,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
   },
   {
     "rarity": "P",
@@ -15439,313 +15197,5 @@
       "C": 5,
       "D": 1
     }
-  },
-  {
-    "rarity": "RR",
-    "code": "048/103",
-    "name": "ピカチュウex 30th【RR】{048/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85058.webp",
-    "priceA": 10,
-    "priceAm": 0,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "RR",
-    "code": "076/103",
-    "name": "ゲンガーex 30th【RR】{076/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85086.webp",
-    "priceA": 10,
-    "priceAm": 0,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "025/103",
-    "name": "ピカチュウ 30th-09/30【-】{025/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85035.webp",
-    "priceA": 30,
-    "priceAm": 10,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "-",
-    "code": "040/103",
-    "name": "ピカチュウ 30th-24/30【-】{040/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85050.webp",
-    "priceA": 30,
-    "priceAm": 10,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "-",
-    "code": "043/103",
-    "name": "ピカチュウ 30th-27/30【-】{043/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85053.webp",
-    "priceA": 30,
-    "priceAm": 10,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "RR",
-    "code": "047/103",
-    "name": "ピカチュウex 30th【RR】{047/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85057.webp",
-    "priceA": 10,
-    "priceAm": 0,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "RR",
-    "code": "055/103",
-    "name": "ミュウツーex 30th【RR】{055/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85065.webp",
-    "priceA": 10,
-    "priceAm": 0,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "RR",
-    "code": "059/103",
-    "name": "ニンフィアex 30th【RR】{059/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85069.webp",
-    "priceA": 10,
-    "priceAm": 0,
-    "priceB": 0,
-    "priceC": 0,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "018/103",
-    "name": "ピカチュウ 30th-02/30【-】{018/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85028.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "019/103",
-    "name": "ピカチュウ 30th-03/30【-】{019/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85029.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "020/103",
-    "name": "ピカチュウ 30th-04/30【-】{020/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85030.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "021/103",
-    "name": "ピカチュウ 30th-05/30【-】{021/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85031.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "022/103",
-    "name": "ピカチュウ 30th-06/30【-】{022/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85032.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "023/103",
-    "name": "ピカチュウ 30th-07/30【-】{023/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85033.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "024/103",
-    "name": "ピカチュウ 30th-08/30【-】{024/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85034.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "026/103",
-    "name": "ピカチュウ 30th-10/30【-】{026/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85036.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "027/103",
-    "name": "ピカチュウ 30th-11/30【-】{027/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85037.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "028/103",
-    "name": "ピカチュウ 30th-12/30【-】{028/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85038.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "029/103",
-    "name": "ピカチュウ 30th-13/30【-】{029/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85039.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "030/103",
-    "name": "ピカチュウ 30th-14/30【-】{030/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85040.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "031/103",
-    "name": "ピカチュウ 30th-15/30【-】{031/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85041.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "032/103",
-    "name": "ピカチュウ 30th-16/30【-】{032/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85042.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "033/103",
-    "name": "ピカチュウ 30th-17/30【-】{033/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85043.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "035/103",
-    "name": "ピカチュウ 30th-19/30【-】{035/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85045.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "036/103",
-    "name": "ピカチュウ 30th-20/30【-】{036/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85046.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "038/103",
-    "name": "ピカチュウ 30th-22/30【-】{038/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85048.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "039/103",
-    "name": "ピカチュウ 30th-23/30【-】{039/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85049.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
-  },
-  {
-    "rarity": "-",
-    "code": "044/103",
-    "name": "ピカチュウ 30th-28/30【-】{044/103}[M6a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/85054.webp",
-    "priceA": 30,
-    "priceAm": 5,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 0
   }
 ]
