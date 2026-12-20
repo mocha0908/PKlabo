@@ -22,6 +22,17 @@
     "priceD": 4400
   },
   {
+    "rarity": "MUR",
+    "code": "116/080",
+    "name": "メガリザードンXex 【MUR】{116/080}[M2]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/71719.webp",
+    "priceA": 76000,
+    "priceAm": 51000,
+    "priceB": 34000,
+    "priceC": 17000,
+    "priceD": 4200
+  },
+  {
     "rarity": "RR",
     "code": "020/032",
     "name": "MサーナイトEX 【RR】{020/032}[CP3]",
@@ -108,6 +119,17 @@
     "priceD": 1700
   },
   {
+    "rarity": "MUR",
+    "code": "113/076",
+    "name": "メガレックウザex 【MUR】{113/076}[M6]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/83048.webp",
+    "priceA": 31000,
+    "priceAm": 21000,
+    "priceB": 14000,
+    "priceC": 7000,
+    "priceD": 1700
+  },
+  {
     "rarity": "SAR",
     "code": "201/165",
     "name": "リザードンex 【SAR】{201/165}[SV2a]",
@@ -117,6 +139,17 @@
     "priceB": 13000,
     "priceC": 6900,
     "priceD": 1700
+  },
+  {
+    "rarity": "MUR",
+    "code": "114/078",
+    "name": "メガルカリオZex 【MUR】{114/078}[M7]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/93438.webp",
+    "priceA": 29000,
+    "priceAm": 19000,
+    "priceB": 13000,
+    "priceC": 6600,
+    "priceD": 1600
   },
   {
     "rarity": "SAR",
@@ -148,6 +181,17 @@
       "C": 5900,
       "D": 1400
     }
+  },
+  {
+    "rarity": "MUR",
+    "code": "092/063",
+    "name": "メガルカリオex 【MUR】{092/063}[M1L]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/70051.webp",
+    "priceA": 27000,
+    "priceAm": 18000,
+    "priceB": 12000,
+    "priceC": 6000,
+    "priceD": 1500
   },
   {
     "rarity": "CHR",
@@ -203,6 +247,28 @@
     "priceB": 7900,
     "priceC": 3900,
     "priceD": 950
+  },
+  {
+    "rarity": "MUR",
+    "code": "120/083",
+    "name": "メガゲッコウガex 【MUR】{120/083}[M4]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/79905.webp",
+    "priceA": 18000,
+    "priceAm": 12000,
+    "priceB": 8000,
+    "priceC": 4000,
+    "priceD": 1000
+  },
+  {
+    "rarity": "MUR",
+    "code": "092/063",
+    "name": "メガサーナイトex 【MUR】{092/063}[M1S]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/70080.webp",
+    "priceA": 18000,
+    "priceAm": 12000,
+    "priceB": 8000,
+    "priceC": 4000,
+    "priceD": 1000
   },
   {
     "rarity": "AR",
@@ -276,6 +342,17 @@
     "priceB": 7100,
     "priceC": 3500,
     "priceD": 850
+  },
+  {
+    "rarity": "MUR",
+    "code": "118/081",
+    "name": "メガダークライex 【MUR】{118/081}[M5]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/81468.webp",
+    "priceA": 16000,
+    "priceAm": 10000,
+    "priceB": 7200,
+    "priceC": 3600,
+    "priceD": 900
   },
   {
     "rarity": "SAR",
@@ -572,6 +649,17 @@
     "priceD": 450
   },
   {
+    "rarity": "MUR",
+    "code": "117/080",
+    "name": "メガジガルデex 【MUR】{117/080}[M3]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/78744.webp",
+    "priceA": 9000,
+    "priceAm": 6000,
+    "priceB": 4000,
+    "priceC": 2000,
+    "priceD": 500
+  },
+  {
     "rarity": "CSR",
     "code": "222/184",
     "name": "ピカチュウV 【CSR】{222/184}[S8b]",
@@ -581,6 +669,17 @@
     "priceB": 3900,
     "priceC": 1900,
     "priceD": 450
+  },
+  {
+    "rarity": "MUR",
+    "code": "250/193",
+    "name": "メガカイリューex 【MUR】{250/193}[M2a]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/73747.webp",
+    "priceA": 9000,
+    "priceAm": 6000,
+    "priceB": 4000,
+    "priceC": 2000,
+    "priceD": 500
   },
   {
     "rarity": "-",
