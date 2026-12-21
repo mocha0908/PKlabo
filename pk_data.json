@@ -11676,26 +11676,6 @@
     }
   },
   {
-    "rarity": "P",
-    "code": "102/M-P",
-    "name": "ヒトカゲ AR仕様【P】{102/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86640.webp",
-    "priceA": 300,
-    "priceAm": 300,
-    "priceB": 100,
-    "priceC": 70,
-    "priceD": 10,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 250,
-      "Am": 150,
-      "B": 100,
-      "C": 60,
-      "D": 10
-    }
-  },
-  {
     "rarity": "-",
     "code": "146/103",
     "name": "メタグロスδ-デルタ種 30th/復刻版【-】{146/103}[M6a]",
@@ -13664,27 +13644,7 @@
     "priceC": 30,
     "priceD": 5,
     "wholesale": true,
-    "wmax": 30,
-    "normal": {
-      "A": 100,
-      "Am": 90,
-      "B": 60,
-      "C": 30,
-      "D": 5
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "103/M-P",
-    "name": "ゼニガメ AR仕様【P】{103/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86641.webp",
-    "priceA": 150,
-    "priceAm": 150,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5,
-    "wholesale": true,
-    "wmax": 25,
+    "wmax": 5,
     "normal": {
       "A": 100,
       "Am": 90,
@@ -14419,66 +14379,6 @@
     }
   },
   {
-    "rarity": "P",
-    "code": "107/M-P",
-    "name": "キモリ AR仕様【P】{107/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86645.webp",
-    "priceA": 100,
-    "priceAm": 100,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 90,
-      "Am": 60,
-      "B": 40,
-      "C": 20,
-      "D": 5
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "108/M-P",
-    "name": "アチャモ AR仕様【P】{108/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86646.webp",
-    "priceA": 100,
-    "priceAm": 100,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 90,
-      "Am": 60,
-      "B": 40,
-      "C": 20,
-      "D": 5
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "109/M-P",
-    "name": "ミズゴロウ AR仕様【P】{109/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86647.webp",
-    "priceA": 100,
-    "priceAm": 100,
-    "priceB": 40,
-    "priceC": 20,
-    "priceD": 5,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 90,
-      "Am": 60,
-      "B": 40,
-      "C": 20,
-      "D": 5
-    }
-  },
-  {
     "rarity": "AR",
     "code": "084/083",
     "name": "ハリマロン 【AR】{084/083}[M4]",
@@ -14780,246 +14680,6 @@
   },
   {
     "rarity": "P",
-    "code": "105/M-P",
-    "name": "ヒノアラシ AR仕様【P】{105/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86643.webp",
-    "priceA": 50,
-    "priceAm": 50,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 40,
-      "Am": 30,
-      "B": 20,
-      "C": 10,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "106/M-P",
-    "name": "ワニノコ AR仕様【P】{106/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86644.webp",
-    "priceA": 50,
-    "priceAm": 50,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 40,
-      "Am": 30,
-      "B": 20,
-      "C": 10,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "112/M-P",
-    "name": "ポッチャマ AR仕様【P】{112/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86650.webp",
-    "priceA": 50,
-    "priceAm": 50,
-    "priceB": 20,
-    "priceC": 10,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 40,
-      "Am": 30,
-      "B": 20,
-      "C": 10,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "104/M-P",
-    "name": "チコリータ AR仕様【P】{104/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86642.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "110/M-P",
-    "name": "ナエトル AR仕様【P】{110/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86648.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "111/M-P",
-    "name": "ヒコザル AR仕様【P】{111/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86649.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "113/M-P",
-    "name": "ツタージャ AR仕様【P】{113/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86651.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "114/M-P",
-    "name": "ポカブ AR仕様【P】{114/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86652.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "115/M-P",
-    "name": "ミジュマル AR仕様【P】{115/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86653.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "116/M-P",
-    "name": "ハリマロン AR仕様【P】{116/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86654.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "117/M-P",
-    "name": "フォッコ AR仕様【P】{117/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86655.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "118/M-P",
-    "name": "ケロマツ AR仕様【P】{118/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86656.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
     "code": "119/M-P",
     "name": "モクロー AR仕様【P】{119/M-P}[PROMO]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/86657.webp",
@@ -15029,7 +14689,7 @@
     "priceC": 5,
     "priceD": 1,
     "wholesale": true,
-    "wmax": 25,
+    "wmax": 21,
     "normal": {
       "A": 20,
       "Am": 10,
@@ -15049,7 +14709,7 @@
     "priceC": 5,
     "priceD": 1,
     "wholesale": true,
-    "wmax": 25,
+    "wmax": 21,
     "normal": {
       "A": 20,
       "Am": 10,
@@ -15069,127 +14729,7 @@
     "priceC": 5,
     "priceD": 1,
     "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "122/M-P",
-    "name": "サルノリ AR仕様【P】{122/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86660.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "123/M-P",
-    "name": "ヒバニー AR仕様【P】{123/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86661.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "124/M-P",
-    "name": "メッソン AR仕様【P】{124/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86662.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "125/M-P",
-    "name": "ニャオハ AR仕様【P】{125/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86663.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "126/M-P",
-    "name": "ホゲータ AR仕様【P】{126/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86664.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "127/M-P",
-    "name": "クワッス AR仕様【P】{127/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86665.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 25,
+    "wmax": 21,
     "normal": {
       "A": 20,
       "Am": 10,
