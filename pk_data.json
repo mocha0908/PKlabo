@@ -6893,6 +6893,17 @@
     "priceD": 40
   },
   {
+    "rarity": "RR",
+    "code": "061/080",
+    "name": "ニャースex 【RR】{061/080}[M3]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/78688.webp",
+    "priceA": 650,
+    "priceAm": 450,
+    "priceB": 300,
+    "priceC": 150,
+    "priceD": 30
+  },
+  {
     "rarity": "SAR",
     "code": "244/193",
     "name": "キチキギスex 【SAR】{244/193}[M2a]",
@@ -7391,17 +7402,6 @@
     "code": "083/066",
     "name": "ゲッコウガex 【SR】{083/066}[SV5a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/54803.webp",
-    "priceA": 600,
-    "priceAm": 400,
-    "priceB": 250,
-    "priceC": 100,
-    "priceD": 30
-  },
-  {
-    "rarity": "RR",
-    "code": "061/080",
-    "name": "ニャースex 【RR】{061/080}[M3]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/78688.webp",
     "priceA": 600,
     "priceAm": 400,
     "priceB": 250,
