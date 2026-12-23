@@ -14107,7 +14107,7 @@
     "priceC": 20,
     "priceD": 5,
     "wholesale": true,
-    "wmax": 20,
+    "wmax": 15,
     "normal": {
       "A": 160,
       "Am": 60,
@@ -14127,7 +14127,7 @@
     "priceC": 20,
     "priceD": 5,
     "wholesale": true,
-    "wmax": 20,
+    "wmax": 17,
     "normal": {
       "A": 160,
       "Am": 60,
@@ -14147,7 +14147,7 @@
     "priceC": 20,
     "priceD": 5,
     "wholesale": true,
-    "wmax": 20,
+    "wmax": 18,
     "normal": {
       "A": 160,
       "Am": 60,
@@ -14553,37 +14553,6 @@
       "Am": 30,
       "B": 20,
       "C": 10,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
-    "code": "120/M-P",
-    "name": "ニャビー AR仕様【P】{120/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86658.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1
-  },
-  {
-    "rarity": "P",
-    "code": "121/M-P",
-    "name": "アシマリ AR仕様【P】{121/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86659.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 21,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
       "D": 1
     }
   }
