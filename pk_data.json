@@ -14558,26 +14558,6 @@
   },
   {
     "rarity": "P",
-    "code": "119/M-P",
-    "name": "モクロー AR仕様【P】{119/M-P}[PROMO]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/86657.webp",
-    "priceA": 30,
-    "priceAm": 30,
-    "priceB": 10,
-    "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 21,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
-  },
-  {
-    "rarity": "P",
     "code": "120/M-P",
     "name": "ニャビー AR仕様【P】{120/M-P}[PROMO]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/86658.webp",
@@ -14585,16 +14565,7 @@
     "priceAm": 30,
     "priceB": 10,
     "priceC": 5,
-    "priceD": 1,
-    "wholesale": true,
-    "wmax": 21,
-    "normal": {
-      "A": 20,
-      "Am": 10,
-      "B": 10,
-      "C": 5,
-      "D": 1
-    }
+    "priceD": 1
   },
   {
     "rarity": "P",
