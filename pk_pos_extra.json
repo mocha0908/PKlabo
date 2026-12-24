@@ -104,10 +104,10 @@
     "code": "",
     "name": "【POS専用】30th AR未開封(初代)",
     "image": "",
-    "priceA": 500,
-    "priceB": 500,
-    "priceC": 500,
-    "priceD": 500
+    "priceA": 700,
+    "priceB": 700,
+    "priceC": 700,
+    "priceD": 700
   },
   {
     "rarity": "保証",
@@ -134,30 +134,30 @@
     "code": "",
     "name": "【POS専用】151ノーマル保証",
     "image": "",
-    "priceA": 8,
-    "priceB": 8,
-    "priceC": 8,
-    "priceD": 8
+    "priceA": 5,
+    "priceB": 5,
+    "priceC": 5,
+    "priceD": 5
   },
   {
     "rarity": "保証",
     "code": "",
     "name": "【POS専用】151R保証",
     "image": "",
-    "priceA": 15,
-    "priceB": 15,
-    "priceC": 15,
-    "priceD": 15
+    "priceA": 10,
+    "priceB": 10,
+    "priceC": 10,
+    "priceD": 10
   },
   {
     "rarity": "保証",
     "code": "",
     "name": "【POS専用】151RR保証",
     "image": "",
-    "priceA": 40,
-    "priceB": 40,
-    "priceC": 40,
-    "priceD": 40
+    "priceA": 30,
+    "priceB": 30,
+    "priceC": 30,
+    "priceD": 30
   },
   {
     "rarity": "保証",
@@ -204,10 +204,10 @@
     "code": "",
     "name": "【POS専用】B/W R保証",
     "image": "",
-    "priceA": 3,
-    "priceB": 3,
-    "priceC": 3,
-    "priceD": 3
+    "priceA": 2,
+    "priceB": 2,
+    "priceC": 2,
+    "priceD": 2
   },
   {
     "rarity": "保証",
@@ -224,10 +224,10 @@
     "code": "",
     "name": "【POS専用】B/Wモンボ保証",
     "image": "",
-    "priceA": 5,
-    "priceB": 5,
-    "priceC": 5,
-    "priceD": 5
+    "priceA": 3,
+    "priceB": 3,
+    "priceC": 3,
+    "priceD": 3
   },
   {
     "rarity": "保証",
@@ -364,10 +364,10 @@
     "code": "",
     "name": "【POS専用】m2 R保証",
     "image": "",
-    "priceA": 3,
-    "priceB": 3,
-    "priceC": 3,
-    "priceD": 3
+    "priceA": 2,
+    "priceB": 2,
+    "priceC": 2,
+    "priceD": 2
   },
   {
     "rarity": "保証",
