@@ -222,11 +222,20 @@
     "code": "240/193",
     "name": "メガゲンガーex 【SAR】{240/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73737.webp",
-    "priceA": 20000,
-    "priceAm": 13000,
-    "priceB": 9100,
-    "priceC": 4500,
-    "priceD": 1100
+    "priceA": 25000,
+    "priceAm": 23000,
+    "priceB": 9200,
+    "priceC": 5700,
+    "priceD": 1100,
+    "wholesale": true,
+    "wmax": 4,
+    "normal": {
+      "A": 20000,
+      "Am": 13000,
+      "B": 9100,
+      "C": 4500,
+      "D": 1100
+    }
   },
   {
     "rarity": "SAR",
@@ -1618,11 +1627,20 @@
     "code": "129/103",
     "name": "ミュウex 30th【SAR】{129/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85234.webp",
-    "priceA": 3400,
-    "priceAm": 2200,
-    "priceB": 1500,
-    "priceC": 750,
-    "priceD": 150
+    "priceA": 4400,
+    "priceAm": 4000,
+    "priceB": 1600,
+    "priceC": 1000,
+    "priceD": 200,
+    "wholesale": true,
+    "wmax": 1,
+    "normal": {
+      "A": 3400,
+      "Am": 2200,
+      "B": 1500,
+      "C": 750,
+      "D": 150
+    }
   },
   {
     "rarity": "SAR",
@@ -1640,11 +1658,20 @@
     "code": "111/078",
     "name": "メガガブリアスZex 【SAR】{111/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93435.webp",
-    "priceA": 3400,
-    "priceAm": 2200,
-    "priceB": 1500,
-    "priceC": 750,
-    "priceD": 150
+    "priceA": 4400,
+    "priceAm": 4000,
+    "priceB": 1600,
+    "priceC": 1000,
+    "priceD": 200,
+    "wholesale": true,
+    "wmax": 3,
+    "normal": {
+      "A": 3400,
+      "Am": 2200,
+      "B": 1500,
+      "C": 750,
+      "D": 150
+    }
   },
   {
     "rarity": "SAR",
