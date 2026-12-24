@@ -5957,7 +5957,7 @@
     "priceC": 250,
     "priceD": 50,
     "wholesale": true,
-    "wmax": 5,
+    "wmax": 4,
     "normal": {
       "A": 900,
       "Am": 600,
@@ -6423,7 +6423,7 @@
     "priceC": 200,
     "priceD": 40,
     "wholesale": true,
-    "wmax": 4,
+    "wmax": 3,
     "normal": {
       "A": 700,
       "Am": 450,
@@ -9941,7 +9941,7 @@
     "priceC": 100,
     "priceD": 20,
     "wholesale": true,
-    "wmax": 4,
+    "wmax": 3,
     "normal": {
       "A": 250,
       "Am": 150,
@@ -11919,7 +11919,7 @@
     "priceC": 50,
     "priceD": 10,
     "wholesale": true,
-    "wmax": 20,
+    "wmax": 19,
     "normal": {
       "A": 160,
       "Am": 100,
@@ -13450,7 +13450,7 @@
     "priceC": 30,
     "priceD": 5,
     "wholesale": true,
-    "wmax": 20,
+    "wmax": 19,
     "normal": {
       "A": 160,
       "Am": 90,
