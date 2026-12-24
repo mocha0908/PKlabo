@@ -390,6 +390,26 @@
     "priceD": 800
   },
   {
+    "rarity": "P",
+    "code": "098/SV-P",
+    "name": "名探偵ピカチュウ 未開封【P】{098/SV-P}[その他]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/48374.webp",
+    "priceA": 18000,
+    "priceAm": 17000,
+    "priceB": 6800,
+    "priceC": 4200,
+    "priceD": 850,
+    "wholesale": true,
+    "wmax": 1,
+    "normal": {
+      "A": 15000,
+      "Am": 10000,
+      "B": 6800,
+      "C": 3400,
+      "D": 850
+    }
+  },
+  {
     "rarity": "SAR",
     "code": "169/086",
     "name": "ゼクロムex 【SAR】{169/086}[SV11B]",
@@ -452,6 +472,26 @@
     "priceB": 5900,
     "priceC": 2900,
     "priceD": 700
+  },
+  {
+    "rarity": "P",
+    "code": "098/SV-P",
+    "name": "名探偵ピカチュウ 【P】{098/SV-P}[その他]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/48375.webp",
+    "priceA": 16000,
+    "priceAm": 15000,
+    "priceB": 6000,
+    "priceC": 3700,
+    "priceD": 750,
+    "wholesale": true,
+    "wmax": 1,
+    "normal": {
+      "A": 13000,
+      "Am": 9000,
+      "B": 6000,
+      "C": 3000,
+      "D": 750
+    }
   },
   {
     "rarity": "SAR",
@@ -4960,11 +5000,20 @@
     "code": "189/184",
     "name": "シャワーズ 【CHR】{189/184}[S8b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/22968.webp",
-    "priceA": 1000,
-    "priceAm": 700,
-    "priceB": 450,
-    "priceC": 200,
-    "priceD": 60
+    "priceA": 1400,
+    "priceAm": 1300,
+    "priceB": 500,
+    "priceC": 300,
+    "priceD": 60,
+    "wholesale": true,
+    "wmax": 15,
+    "normal": {
+      "A": 1000,
+      "Am": 700,
+      "B": 450,
+      "C": 200,
+      "D": 60
+    }
   },
   {
     "rarity": "CHR",
