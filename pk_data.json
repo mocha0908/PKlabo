@@ -12906,7 +12906,7 @@
     "priceC": 30,
     "priceD": 5,
     "wholesale": true,
-    "wmax": 17,
+    "wmax": 16,
     "normal": {
       "A": 160,
       "Am": 90,
@@ -13931,7 +13931,7 @@
     "priceC": 20,
     "priceD": 5,
     "wholesale": true,
-    "wmax": 19,
+    "wmax": 18,
     "normal": {
       "A": 160,
       "Am": 60,
@@ -14131,7 +14131,7 @@
     "priceC": 20,
     "priceD": 5,
     "wholesale": true,
-    "wmax": 15,
+    "wmax": 11,
     "normal": {
       "A": 160,
       "Am": 60,
