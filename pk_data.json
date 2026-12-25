@@ -1948,11 +1948,20 @@
     "code": "210/172",
     "name": "リーフィアVSTAR 【SAR】{210/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38390.webp",
-    "priceA": 2700,
-    "priceAm": 1800,
-    "priceB": 1200,
-    "priceC": 600,
-    "priceD": 150
+    "priceA": 3600,
+    "priceAm": 3300,
+    "priceB": 1300,
+    "priceC": 800,
+    "priceD": 150,
+    "wholesale": true,
+    "wmax": 10,
+    "normal": {
+      "A": 2700,
+      "Am": 1800,
+      "B": 1200,
+      "C": 600,
+      "D": 150
+    }
   },
   {
     "rarity": "SAR",
@@ -2330,11 +2339,20 @@
     "code": "217/172",
     "name": "グレイシアVSTAR 【SAR】{217/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38397.webp",
-    "priceA": 2300,
-    "priceAm": 1500,
-    "priceB": 1000,
-    "priceC": 500,
-    "priceD": 100
+    "priceA": 3000,
+    "priceAm": 2800,
+    "priceB": 1100,
+    "priceC": 700,
+    "priceD": 100,
+    "wholesale": true,
+    "wmax": 10,
+    "normal": {
+      "A": 2300,
+      "Am": 1500,
+      "B": 1000,
+      "C": 500,
+      "D": 100
+    }
   },
   {
     "rarity": "SAR",
