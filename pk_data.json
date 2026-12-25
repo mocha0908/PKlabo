@@ -2454,11 +2454,20 @@
     "code": "218/172",
     "name": "ライコウV 【SAR】{218/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38398.webp",
-    "priceA": 2000,
-    "priceAm": 1300,
-    "priceB": 900,
-    "priceC": 450,
-    "priceD": 100
+    "priceA": 2700,
+    "priceAm": 2500,
+    "priceB": 1000,
+    "priceC": 600,
+    "priceD": 100,
+    "wholesale": true,
+    "wmax": 4,
+    "normal": {
+      "A": 2000,
+      "Am": 1300,
+      "B": 900,
+      "C": 450,
+      "D": 100
+    }
   },
   {
     "rarity": "SAR",
@@ -3837,11 +3846,20 @@
     "code": "141/086",
     "name": "ゾロアーク 【AR】{141/086}[SV11W]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67550.webp",
-    "priceA": 1500,
-    "priceAm": 1000,
-    "priceB": 650,
-    "priceC": 300,
-    "priceD": 80
+    "priceA": 1900,
+    "priceAm": 1800,
+    "priceB": 700,
+    "priceC": 450,
+    "priceD": 90,
+    "wholesale": true,
+    "wmax": 10,
+    "normal": {
+      "A": 1500,
+      "Am": 1000,
+      "B": 650,
+      "C": 300,
+      "D": 80
+    }
   },
   {
     "rarity": "SAR",
@@ -3932,11 +3950,20 @@
     "code": "170/165",
     "name": "ゼニガメ 【AR】{170/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43829.webp",
-    "priceA": 1400,
-    "priceAm": 950,
-    "priceB": 600,
-    "priceC": 300,
-    "priceD": 80
+    "priceA": 1800,
+    "priceAm": 1700,
+    "priceB": 650,
+    "priceC": 400,
+    "priceD": 80,
+    "wholesale": true,
+    "wmax": 10,
+    "normal": {
+      "A": 1400,
+      "Am": 950,
+      "B": 600,
+      "C": 300,
+      "D": 80
+    }
   },
   {
     "rarity": "AR",
@@ -5543,11 +5570,20 @@
     "code": "244/193",
     "name": "キチキギスex 【SAR】{244/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73741.webp",
-    "priceA": 800,
-    "priceAm": 500,
-    "priceB": 350,
-    "priceC": 150,
-    "priceD": 40
+    "priceA": 1100,
+    "priceAm": 1000,
+    "priceB": 400,
+    "priceC": 250,
+    "priceD": 50,
+    "wholesale": true,
+    "wmax": 10,
+    "normal": {
+      "A": 800,
+      "Am": 500,
+      "B": 350,
+      "C": 150,
+      "D": 40
+    }
   },
   {
     "rarity": "SAR",
