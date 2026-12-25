@@ -2337,11 +2337,20 @@
     "code": "071/063",
     "name": "カスミのコダック 【AR】{071/063}[SV9a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/64570.webp",
-    "priceA": 2400,
-    "priceAm": 1600,
-    "priceB": 1000,
-    "priceC": 500,
-    "priceD": 100
+    "priceA": 3000,
+    "priceAm": 2800,
+    "priceB": 1100,
+    "priceC": 700,
+    "priceD": 100,
+    "wholesale": true,
+    "wmax": 10,
+    "normal": {
+      "A": 2400,
+      "Am": 1600,
+      "B": 1000,
+      "C": 500,
+      "D": 100
+    }
   },
   {
     "rarity": "CHR",
@@ -12979,6 +12988,26 @@
     "priceD": 5,
     "wholesale": true,
     "wmax": 20,
+    "normal": {
+      "A": 160,
+      "Am": 90,
+      "B": 60,
+      "C": 30,
+      "D": 5
+    }
+  },
+  {
+    "rarity": "AR",
+    "code": "205/193",
+    "name": "ロケット団のミミッキュ 【AR】{205/193}[M2a]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/73702.webp",
+    "priceA": 160,
+    "priceAm": 150,
+    "priceB": 60,
+    "priceC": 30,
+    "priceD": 5,
+    "wholesale": true,
+    "wmax": 18,
     "normal": {
       "A": 160,
       "Am": 90,
