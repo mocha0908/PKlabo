@@ -211,20 +211,11 @@
     "code": "205/172",
     "name": "ピカチュウ 【AR】{205/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38385.webp",
-    "priceA": 27000,
-    "priceAm": 25000,
-    "priceB": 10000,
-    "priceC": 6200,
-    "priceD": 1200,
-    "wholesale": true,
-    "wmax": null,
-    "normal": {
-      "A": 22000,
-      "Am": 14000,
-      "B": 9900,
-      "C": 4900,
-      "D": 1200
-    }
+    "priceA": 22000,
+    "priceAm": 14000,
+    "priceB": 9900,
+    "priceC": 4900,
+    "priceD": 1200
   },
   {
     "rarity": "SAR",
@@ -1957,20 +1948,11 @@
     "code": "210/172",
     "name": "リーフィアVSTAR 【SAR】{210/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38390.webp",
-    "priceA": 3600,
-    "priceAm": 3300,
-    "priceB": 1300,
-    "priceC": 800,
-    "priceD": 150,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 2700,
-      "Am": 1800,
-      "B": 1200,
-      "C": 600,
-      "D": 150
-    }
+    "priceA": 2700,
+    "priceAm": 1800,
+    "priceB": 1200,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "SAR",
@@ -2348,20 +2330,11 @@
     "code": "217/172",
     "name": "グレイシアVSTAR 【SAR】{217/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38397.webp",
-    "priceA": 3000,
-    "priceAm": 2800,
-    "priceB": 1100,
-    "priceC": 700,
-    "priceD": 100,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 2300,
-      "Am": 1500,
-      "B": 1000,
-      "C": 500,
-      "D": 100
-    }
+    "priceA": 2300,
+    "priceAm": 1500,
+    "priceB": 1000,
+    "priceC": 500,
+    "priceD": 100
   },
   {
     "rarity": "SAR",
@@ -4569,20 +4542,11 @@
     "code": "166/165",
     "name": "フシギダネ 【AR】{166/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43825.webp",
-    "priceA": 1500,
-    "priceAm": 1400,
-    "priceB": 550,
-    "priceC": 350,
-    "priceD": 70,
-    "wholesale": true,
-    "wmax": 20,
-    "normal": {
-      "A": 1100,
-      "Am": 750,
-      "B": 500,
-      "C": 250,
-      "D": 60
-    }
+    "priceA": 1100,
+    "priceAm": 750,
+    "priceB": 500,
+    "priceC": 250,
+    "priceD": 60
   },
   {
     "rarity": "AR",
@@ -4962,20 +4926,11 @@
     "code": "066/062",
     "name": "マイナン 【AR】{066/062}[SV3a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/47855.webp",
-    "priceA": 1400,
-    "priceAm": 1300,
-    "priceB": 500,
-    "priceC": 300,
-    "priceD": 60,
-    "wholesale": true,
-    "wmax": 20,
-    "normal": {
-      "A": 1000,
-      "Am": 700,
-      "B": 450,
-      "C": 200,
-      "D": 60
-    }
+    "priceA": 1000,
+    "priceAm": 700,
+    "priceB": 450,
+    "priceC": 200,
+    "priceD": 60
   },
   {
     "rarity": "AR",
@@ -6552,20 +6507,11 @@
     "code": "109/100",
     "name": "Nのレシラム 【AR】{109/100}[SV9]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/63618.webp",
-    "priceA": 950,
-    "priceAm": 900,
+    "priceA": 800,
+    "priceAm": 500,
     "priceB": 350,
-    "priceC": 200,
-    "priceD": 40,
-    "wholesale": true,
-    "wmax": 20,
-    "normal": {
-      "A": 800,
-      "Am": 500,
-      "B": 350,
-      "C": 150,
-      "D": 40
-    }
+    "priceC": 150,
+    "priceD": 40
   },
   {
     "rarity": "AR",
@@ -9926,20 +9872,11 @@
     "code": "249/193",
     "name": "サーファー 【SAR】{249/193}[M2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/73746.webp",
-    "priceA": 400,
-    "priceAm": 400,
-    "priceB": 150,
-    "priceC": 100,
-    "priceD": 20,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 250,
-      "Am": 150,
-      "B": 100,
-      "C": 60,
-      "D": 10
-    }
+    "priceA": 250,
+    "priceAm": 150,
+    "priceB": 100,
+    "priceC": 60,
+    "priceD": 10
   },
   {
     "rarity": "SR",
@@ -13370,26 +13307,6 @@
     "priceD": 5,
     "wholesale": true,
     "wmax": 20,
-    "normal": {
-      "A": 160,
-      "Am": 90,
-      "B": 60,
-      "C": 30,
-      "D": 5
-    }
-  },
-  {
-    "rarity": "AR",
-    "code": "086/076",
-    "name": "ルリリ 【AR】{086/076}[M6]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/83021.webp",
-    "priceA": 160,
-    "priceAm": 150,
-    "priceB": 60,
-    "priceC": 30,
-    "priceD": 5,
-    "wholesale": true,
-    "wmax": 14,
     "normal": {
       "A": 160,
       "Am": 90,
