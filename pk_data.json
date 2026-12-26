@@ -716,20 +716,11 @@
     "code": "200/165",
     "name": "フシギバナex 【SAR】{200/165}[SV2a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/43859.webp",
-    "priceA": 10000,
-    "priceAm": 9500,
-    "priceB": 3800,
-    "priceC": 2300,
-    "priceD": 450,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 8300,
-      "Am": 5500,
-      "B": 3700,
-      "C": 1800,
-      "D": 450
-    }
+    "priceA": 8300,
+    "priceAm": 5500,
+    "priceB": 3700,
+    "priceC": 1800,
+    "priceD": 450
   },
   {
     "rarity": "SAR",
@@ -1076,20 +1067,11 @@
     "code": "105/078",
     "name": "ミモザ 【SAR】{105/078}[SV1V]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/39556.webp",
-    "priceA": 6600,
-    "priceAm": 6000,
-    "priceB": 2400,
-    "priceC": 1500,
-    "priceD": 300,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 5200,
-      "Am": 3400,
-      "B": 2300,
-      "C": 1100,
-      "D": 250
-    }
+    "priceA": 5200,
+    "priceAm": 3400,
+    "priceB": 2300,
+    "priceC": 1100,
+    "priceD": 250
   },
   {
     "rarity": "RR",
@@ -1500,20 +1482,11 @@
     "code": "129/103",
     "name": "ミュウex 30th【SAR】{129/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85234.webp",
-    "priceA": 4600,
-    "priceAm": 4200,
+    "priceA": 3600,
+    "priceAm": 2400,
     "priceB": 1600,
-    "priceC": 1000,
-    "priceD": 200,
-    "wholesale": true,
-    "wmax": 1,
-    "normal": {
-      "A": 3600,
-      "Am": 2400,
-      "B": 1600,
-      "C": 800,
-      "D": 200
-    }
+    "priceC": 800,
+    "priceD": 200
   },
   {
     "rarity": "SAR",
@@ -2496,20 +2469,11 @@
     "code": "087/063",
     "name": "メガフシギバナex 【SAR】{087/063}[M1L]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70046.webp",
-    "priceA": 2700,
-    "priceAm": 2500,
-    "priceB": 1000,
-    "priceC": 600,
-    "priceD": 100,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 2000,
-      "Am": 1300,
-      "B": 900,
-      "C": 450,
-      "D": 100
-    }
+    "priceA": 2000,
+    "priceAm": 1300,
+    "priceB": 900,
+    "priceC": 450,
+    "priceD": 100
   },
   {
     "rarity": "SAR",
