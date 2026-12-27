@@ -2202,20 +2202,11 @@
     "code": "016/064",
     "name": "カメックス＆ポッチャマGX 【RR】{016/064}[sm11a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4980.webp",
-    "priceA": 3300,
-    "priceAm": 3000,
-    "priceB": 1200,
-    "priceC": 750,
-    "priceD": 150,
-    "wholesale": true,
-    "wmax": 2,
-    "normal": {
-      "A": 2600,
-      "Am": 1700,
-      "B": 1100,
-      "C": 550,
-      "D": 100
-    }
+    "priceA": 2600,
+    "priceAm": 1700,
+    "priceB": 1100,
+    "priceC": 550,
+    "priceD": 100
   },
   {
     "rarity": "RR",
@@ -2662,40 +2653,22 @@
     "code": "016/173",
     "name": "レシラム＆リザードンGX 【RR】{016/173}[sm12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5734.webp",
-    "priceA": 2700,
-    "priceAm": 2500,
-    "priceB": 1000,
-    "priceC": 600,
-    "priceD": 100,
-    "wholesale": true,
-    "wmax": 2,
-    "normal": {
-      "A": 2100,
-      "Am": 1400,
-      "B": 950,
-      "C": 450,
-      "D": 100
-    }
+    "priceA": 2100,
+    "priceAm": 1400,
+    "priceB": 950,
+    "priceC": 450,
+    "priceD": 100
   },
   {
     "rarity": "RR",
     "code": "007/095",
     "name": "レシラム＆リザードンGX 【RR】{007/095}[sm10]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/3302.webp",
-    "priceA": 2700,
-    "priceAm": 2500,
-    "priceB": 1000,
-    "priceC": 600,
-    "priceD": 100,
-    "wholesale": true,
-    "wmax": 2,
-    "normal": {
-      "A": 2100,
-      "Am": 1400,
-      "B": 950,
-      "C": 450,
-      "D": 100
-    }
+    "priceA": 2100,
+    "priceAm": 1400,
+    "priceB": 950,
+    "priceC": 450,
+    "priceD": 100
   },
   {
     "rarity": "RR",
@@ -2843,40 +2816,22 @@
     "code": "102/173",
     "name": "ファイヤー＆サンダー＆フリーザーGX 【RR】{102/173}[sm12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/5880.webp",
-    "priceA": 2600,
-    "priceAm": 2400,
-    "priceB": 950,
-    "priceC": 600,
-    "priceD": 100,
-    "wholesale": true,
-    "wmax": 2,
-    "normal": {
-      "A": 2000,
-      "Am": 1300,
-      "B": 900,
-      "C": 450,
-      "D": 100
-    }
+    "priceA": 2000,
+    "priceAm": 1300,
+    "priceB": 900,
+    "priceC": 450,
+    "priceD": 100
   },
   {
     "rarity": "RR",
     "code": "035/054",
     "name": "ファイヤー＆サンダー＆フリーザーGX 【RR】{035/054}[sm10b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/4356.webp",
-    "priceA": 2600,
-    "priceAm": 2400,
-    "priceB": 950,
-    "priceC": 600,
-    "priceD": 100,
-    "wholesale": true,
-    "wmax": 2,
-    "normal": {
-      "A": 2000,
-      "Am": 1300,
-      "B": 900,
-      "C": 450,
-      "D": 100
-    }
+    "priceA": 2000,
+    "priceAm": 1300,
+    "priceB": 900,
+    "priceC": 450,
+    "priceD": 100
   },
   {
     "rarity": "RR",
@@ -8857,20 +8812,11 @@
     "code": "226/187",
     "name": "テラパゴスex 【SAR】{226/187}[SV8a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/62027.webp",
-    "priceA": 550,
-    "priceAm": 500,
-    "priceB": 200,
-    "priceC": 100,
-    "priceD": 20,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 350,
-      "Am": 200,
-      "B": 150,
-      "C": 80,
-      "D": 20
-    }
+    "priceA": 350,
+    "priceAm": 200,
+    "priceB": 150,
+    "priceC": 80,
+    "priceD": 20
   },
   {
     "rarity": "SAR",
