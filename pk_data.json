@@ -4057,7 +4057,7 @@
     "priceC": 350,
     "priceD": 70,
     "wholesale": true,
-    "wmax": 4,
+    "wmax": 3,
     "normal": {
       "A": 1100,
       "Am": 750,
