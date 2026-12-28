@@ -3921,6 +3921,17 @@
   },
   {
     "rarity": "RR",
+    "code": "013/114",
+    "name": "ホウオウGX 【RR】{013/114}[sm4+]",
+    "image": "https://files.cardrush.media/pokemon/ocha_products/1305.webp",
+    "priceA": 1400,
+    "priceAm": 950,
+    "priceB": 600,
+    "priceC": 300,
+    "priceD": 80
+  },
+  {
+    "rarity": "RR",
     "code": "014/066",
     "name": "フリーザーGX 【RR】{014/066}[sm6b]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/1287.webp",
@@ -4336,17 +4347,6 @@
     "code": "011/072",
     "name": "エンテイGX 【RR】{011/072}[sm3+]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/275.webp",
-    "priceA": 1200,
-    "priceAm": 800,
-    "priceB": 550,
-    "priceC": 250,
-    "priceD": 70
-  },
-  {
-    "rarity": "RR",
-    "code": "013/114",
-    "name": "ホウオウGX 【RR】{013/114}[sm4+]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/1305.webp",
     "priceA": 1200,
     "priceAm": 800,
     "priceB": 550,
@@ -11663,17 +11663,6 @@
     "code": "070/114",
     "name": "ソルガレオGX 【RR】{070/114}[sm4+]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/799.webp",
-    "priceA": 150,
-    "priceAm": 100,
-    "priceB": 80,
-    "priceC": 40,
-    "priceD": 10
-  },
-  {
-    "rarity": "RR",
-    "code": "046/067",
-    "name": "レックウザV 【RR】{046/067}[S7R]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/21326.webp",
     "priceA": 150,
     "priceAm": 100,
     "priceB": 80,
