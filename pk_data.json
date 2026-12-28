@@ -520,20 +520,11 @@
     "code": "087/064",
     "name": "ラティアスex 【SAR】{087/064}[SV7a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/59575.webp",
-    "priceA": 15000,
-    "priceAm": 14000,
-    "priceB": 5600,
-    "priceC": 3500,
-    "priceD": 700,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 12000,
-      "Am": 8200,
-      "B": 5500,
-      "C": 2700,
-      "D": 650
-    }
+    "priceA": 12000,
+    "priceAm": 8200,
+    "priceB": 5500,
+    "priceC": 2700,
+    "priceD": 650
   },
   {
     "rarity": "CSR",
@@ -1504,20 +1495,11 @@
     "code": "111/078",
     "name": "メガガブリアスZex 【SAR】{111/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93435.webp",
-    "priceA": 4600,
-    "priceAm": 4200,
+    "priceA": 3600,
+    "priceAm": 2400,
     "priceB": 1600,
-    "priceC": 1000,
-    "priceD": 200,
-    "wholesale": true,
-    "wmax": 3,
-    "normal": {
-      "A": 3600,
-      "Am": 2400,
-      "B": 1600,
-      "C": 800,
-      "D": 200
-    }
+    "priceC": 800,
+    "priceD": 200
   },
   {
     "rarity": "SAR",
@@ -2405,20 +2387,11 @@
     "code": "102/078",
     "name": "ミライドンex 【SAR】{102/078}[SV1V]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/39553.webp",
-    "priceA": 3000,
-    "priceAm": 2800,
-    "priceB": 1100,
-    "priceC": 700,
-    "priceD": 100,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 2300,
-      "Am": 1500,
-      "B": 1000,
-      "C": 500,
-      "D": 100
-    }
+    "priceA": 2300,
+    "priceAm": 1500,
+    "priceB": 1000,
+    "priceC": 500,
+    "priceD": 100
   },
   {
     "rarity": "SAR",
@@ -2836,20 +2809,11 @@
     "code": "234/172",
     "name": "ヒスイゾロアークVSTAR 【SAR】{234/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38414.webp",
-    "priceA": 2600,
-    "priceAm": 2400,
-    "priceB": 950,
-    "priceC": 600,
-    "priceD": 100,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 1900,
-      "Am": 1300,
-      "B": 850,
-      "C": 400,
-      "D": 100
-    }
+    "priceA": 1900,
+    "priceAm": 1300,
+    "priceB": 850,
+    "priceC": 400,
+    "priceD": 100
   },
   {
     "rarity": "RR",
@@ -5606,20 +5570,11 @@
     "code": "233/172",
     "name": "レジギガスVSTAR 【SAR】{233/172}[S12a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/38413.webp",
-    "priceA": 1100,
-    "priceAm": 1000,
-    "priceB": 400,
-    "priceC": 250,
-    "priceD": 50,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 800,
-      "Am": 500,
-      "B": 350,
-      "C": 150,
-      "D": 40
-    }
+    "priceA": 800,
+    "priceAm": 500,
+    "priceB": 350,
+    "priceC": 150,
+    "priceD": 40
   },
   {
     "rarity": "SAR",
@@ -8792,20 +8747,11 @@
     "code": "107/076",
     "name": "メガグソクムシャex 【SAR】{107/076}[M6]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/83042.webp",
-    "priceA": 550,
-    "priceAm": 500,
-    "priceB": 200,
-    "priceC": 100,
-    "priceD": 20,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 350,
-      "Am": 200,
-      "B": 150,
-      "C": 80,
-      "D": 20
-    }
+    "priceA": 350,
+    "priceAm": 200,
+    "priceB": 150,
+    "priceC": 80,
+    "priceD": 20
   },
   {
     "rarity": "SAR",
@@ -9933,20 +9879,11 @@
     "code": "090/063",
     "name": "マチスの取引 【SAR】{090/063}[M1L]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/70049.webp",
-    "priceA": 400,
-    "priceAm": 400,
-    "priceB": 150,
-    "priceC": 100,
-    "priceD": 20,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 250,
-      "Am": 150,
-      "B": 100,
-      "C": 60,
-      "D": 10
-    }
+    "priceA": 250,
+    "priceAm": 150,
+    "priceB": 100,
+    "priceC": 60,
+    "priceD": 10
   },
   {
     "rarity": "SAR",
@@ -10496,26 +10433,6 @@
     "priceB": 150,
     "priceC": 80,
     "priceD": 20
-  },
-  {
-    "rarity": "CHR",
-    "code": "072/068",
-    "name": "サーナイト 【CHR】{072/068}[S11a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/37011.webp",
-    "priceA": 400,
-    "priceAm": 400,
-    "priceB": 150,
-    "priceC": 100,
-    "priceD": 20,
-    "wholesale": true,
-    "wmax": 15,
-    "normal": {
-      "A": 250,
-      "Am": 150,
-      "B": 100,
-      "C": 60,
-      "D": 10
-    }
   },
   {
     "rarity": "SR",
@@ -11980,26 +11897,6 @@
     "priceD": 10,
     "wholesale": true,
     "wmax": 20,
-    "normal": {
-      "A": 160,
-      "Am": 100,
-      "B": 80,
-      "C": 40,
-      "D": 10
-    }
-  },
-  {
-    "rarity": "AR",
-    "code": "205/193",
-    "name": "ロケット団のミミッキュ 【AR】{205/193}[M2a]",
-    "image": "https://files.cardrush.media/pokemon/ocha_products/73702.webp",
-    "priceA": 200,
-    "priceAm": 200,
-    "priceB": 80,
-    "priceC": 50,
-    "priceD": 10,
-    "wholesale": true,
-    "wmax": 18,
     "normal": {
       "A": 160,
       "Am": 100,
