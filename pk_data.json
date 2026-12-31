@@ -1577,11 +1577,20 @@
     "code": "111/078",
     "name": "メガガブリアスZex 【SAR】{111/078}[M7]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/93435.webp",
-    "priceA": 3400,
-    "priceAm": 2200,
-    "priceB": 1500,
-    "priceC": 750,
-    "priceD": 150
+    "priceA": 4400,
+    "priceAm": 4000,
+    "priceB": 1600,
+    "priceC": 1000,
+    "priceD": 200,
+    "wholesale": true,
+    "wmax": 3,
+    "normal": {
+      "A": 3400,
+      "Am": 2200,
+      "B": 1500,
+      "C": 750,
+      "D": 150
+    }
   },
   {
     "rarity": "SR",
@@ -1685,11 +1694,20 @@
     "code": "129/103",
     "name": "ミュウex 30th【SAR】{129/103}[M6a]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/85234.webp",
-    "priceA": 3200,
-    "priceAm": 2100,
-    "priceB": 1400,
-    "priceC": 700,
-    "priceD": 150
+    "priceA": 4100,
+    "priceAm": 3800,
+    "priceB": 1500,
+    "priceC": 950,
+    "priceD": 150,
+    "wholesale": true,
+    "wmax": 1,
+    "normal": {
+      "A": 3200,
+      "Am": 2100,
+      "B": 1400,
+      "C": 700,
+      "D": 150
+    }
   },
   {
     "rarity": "RR",
@@ -1881,20 +1899,11 @@
     "code": "173/086",
     "name": "Nの筋書き 【SAR】{173/086}[SV11B]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/67342.webp",
-    "priceA": 3700,
-    "priceAm": 3400,
-    "priceB": 1300,
-    "priceC": 850,
-    "priceD": 150,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 2800,
-      "Am": 1900,
-      "B": 1200,
-      "C": 600,
-      "D": 150
-    }
+    "priceA": 2800,
+    "priceAm": 1900,
+    "priceB": 1200,
+    "priceC": 600,
+    "priceD": 150
   },
   {
     "rarity": "SAR",
@@ -5402,20 +5411,11 @@
     "code": "112/081",
     "name": "メガゼラオラex 【SAR】{112/081}[M5]",
     "image": "https://files.cardrush.media/pokemon/ocha_products/81469.webp",
-    "priceA": 1200,
-    "priceAm": 1100,
+    "priceA": 900,
+    "priceAm": 600,
     "priceB": 400,
-    "priceC": 250,
-    "priceD": 50,
-    "wholesale": true,
-    "wmax": 4,
-    "normal": {
-      "A": 900,
-      "Am": 600,
-      "B": 400,
-      "C": 200,
-      "D": 50
-    }
+    "priceC": 200,
+    "priceD": 50
   },
   {
     "rarity": "SAR",
