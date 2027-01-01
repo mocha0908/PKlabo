@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#16213e">
+<meta name="theme-color" content="#f3f6f9">
 <title>買取価格検索｜ポケカ買取ラボ</title>
 <meta name="description" content="ポケカ買取ラボの買取価格を、カード名・型番で検索できます。持ち込み予定の目安計算つき。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -209,12 +209,134 @@ footer p { margin: 4px 0; }
 .toast.show { opacity: 1; }
 @media (min-width: 900px) { .prow { min-height: 36px; } .btn:hover, .chip:hover { filter: brightness(.97); } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* BUYBACK COUNTER — PKlabo: compact, image-led, price-first.
+ * Component tokens: 4/8px spacing, white/navy, gold only for featured buyback.
+ * Interaction and data source code intentionally unchanged. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --ink:#15263f;--ink-2:#31455d;--muted:#53657a;--subtle:#6d7b90;
+  --canvas:#f3f6f9;--surface:#fff;--surface-2:#f4f7fa;
+  --line:#d6e0e8;--line-soft:#e6edf2;
+  --navy:#173650;--navy-2:#254b68;--on-navy:#fff;
+  --gold:#e9ba44;--gold-ink:#3e2d00;--gold-soft:#fff5d9;--gold-text:#714c00;
+  --green:#18744a;--red:#b63a2d;--link:#245f99;--price:#173650;
+  --focus:#2865a2;--shadow:0 1px 2px rgba(19,44,68,.06);
+}
+:root { --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--radius-ctl:7px; }
+body { font-size:15px;line-height:1.5; padding-bottom:calc(72px + env(safe-area-inset-bottom)); }
+.wrap { max-width:1440px;padding-inline:clamp(12px,2.5vw,32px); }
+.top { background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line); }
+.top .wrap { min-height:62px;gap:16px; }
+.brand { align-items:center;gap:12px;flex-wrap:nowrap;min-width:0; }
+.brand-mark { display:grid;place-items:center;width:36px;height:36px;flex:none;background:var(--navy);color:var(--on-navy);font-size:13px;font-weight:700;letter-spacing:-.04em;border-radius:6px; }
+.brand-copy { display:grid;gap:0; }
+.brand b { font-size:15px;letter-spacing:.025em;white-space:nowrap; }
+.brand span:not(.brand-mark) { color:var(--muted);font-size:10px;letter-spacing:.08em;line-height:1.35; }
+.brand .brand-copy { display:grid;color:var(--ink); }
+.top-actions { gap:8px;flex:none; }
+.top .apply-link, .top .icon-btn { border-radius:var(--radius-ctl);min-height:42px; }
+.top .apply-link { background:var(--navy);color:var(--on-navy);border:1px solid var(--navy);box-shadow:none;padding:9px 16px;font-weight:700; }
+.top .icon-btn { color:var(--ink);background:var(--surface);border:1px solid var(--line); }
+.search { background:var(--surface);color:var(--ink);padding:14px 0 12px; }
+.search-intro { display:flex;align-items:baseline;gap:12px;margin:0 0 10px; }
+.search-intro h1 { font-size:clamp(18px,2vw,24px);line-height:1.2;margin:0;letter-spacing:.015em; }
+.search-intro span { color:var(--muted);font-size:12px; }
+.search-box { gap:8px; }
+.search-box input { background:var(--surface-2);color:var(--ink);height:46px;border:1px solid var(--line);border-radius:var(--radius-ctl);font-size:16px;padding-left:40px; }
+.search-box .search-field { position:relative;display:flex;flex:1;min-width:0; }
+.search-box .search-field svg { pointer-events:none;position:absolute;left:13px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--muted); }
+.search-box input::placeholder { color:var(--muted); }
+.search-box button { height:46px;min-width:100px;padding:0 18px;border-radius:var(--radius-ctl);background:var(--navy);color:var(--on-navy); }
+.hint { color:var(--muted);font-size:12px;margin:6px 0 0; }
+.filters { border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line); }
+.filters .wrap { display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center; }
+.chips { grid-column:1/-1;gap:6px;padding:8px 0;scrollbar-width:thin; }
+.chip { border-radius:6px;min-height:34px;padding:6px 10px;font-size:13px; }
+.toolbar { padding:0 0 8px;gap:12px;justify-content:flex-start;min-width:0; }
+.status { display:flex;flex-direction:row;gap:12px;align-items:center;font-size:12px;flex:1;min-width:0;flex-wrap:wrap; }
+.status #count { font-size:15px;white-space:nowrap; }
+.status #count b { font-size:16px;font-variant-numeric:tabular-nums; }
+.status #updated { color:var(--muted);white-space:nowrap; }
+.seg { border-radius:6px;flex:none; }
+.seg button { width:40px;height:34px;font-size:16px;color:var(--muted); }
+.seg button[aria-pressed=true] { color:var(--on-navy); }
+.tools { padding:0 0 8px;gap:8px; }
+.tools select { flex:auto;min-width:148px;height:36px;border-radius:6px;font-size:13px;background:var(--surface); }
+.toggle { border-radius:6px;min-height:36px;white-space:nowrap;font-size:13px;background:var(--surface); }
+.adv { grid-column:1/-1;border-top:1px solid var(--line-soft);padding-top:12px; }
+.notice { margin:12px 0 8px;border:1px solid var(--line);border-left:3px solid var(--navy);background:var(--surface);color:var(--muted);border-radius:5px;padding:7px 12px;font-size:12px; }
+.grid { gap:12px;grid-template-columns:repeat(2,minmax(0,1fr)); }
+.card { border-color:var(--line);border-radius:8px;box-shadow:var(--shadow);transition:border-color .14s ease,box-shadow .14s ease;min-width:0; }
+.card.has-qty { border-color:var(--navy);box-shadow:0 0 0 1px var(--navy); }
+.thumb { aspect-ratio:auto;height:clamp(144px,40vw,200px);background:var(--surface-2);border-bottom:1px solid var(--line-soft); }
+.thumb img { padding:8px 8px;object-fit:contain; }
+.badge { top:7px;left:7px;border-radius:4px;box-shadow:none;font-size:10px;padding:3px 7px; }
+.body { padding:10px;gap:5px;min-width:0; }
+.name { font-size:14px;line-height:1.4;min-height:2.8em; }
+.extra { display:inline;font-size:10px; }
+.meta { font-size:11px;gap:3px 5px;line-height:1.35; }
+.rar { border-radius:4px;background:var(--surface-2);font-size:10px; }
+.want { width:max-content;max-width:100%;color:var(--gold-text);background:var(--gold-soft);border:1px solid #e6ce8a;font-size:11px;margin:1px 0 3px;padding:3px 6px;border-radius:4px;line-height:1.25; }
+.want b { font-size:12px;font-variant-numeric:tabular-nums; }
+.prices { gap:4px; }
+.prow { background:var(--surface-2);border:1px solid var(--line);border-radius:6px;min-height:43px; }
+.padd { grid-template-columns:24px minmax(0,1fr) 24px;gap:4px;padding:0 6px; }
+.pill[data-r="A"] { background:var(--navy);color:var(--on-navy); }
+.pill { border-radius:4px;min-width:22px;height:20px;font-size:10px; }
+.yen { font-size:clamp(15px,1.4vw,19px);font-weight:700;color:var(--price);letter-spacing:-.035em;text-align:right;white-space:nowrap; }
+.plus { display:grid;place-items:center;width:23px;height:23px;background:var(--navy);color:var(--on-navy);border-radius:5px;font-size:16px;font-weight:400; }
+.padd:disabled .plus { display:none; }
+.pminus { width:34px;color:var(--ink); }
+.prow.on { background:var(--surface-2);border-color:var(--navy); }
+.qty { border-radius:5px;padding:2px 4px;font-size:11px;min-width:22px; }
+.qbadge { background:var(--navy);border-radius:4px;box-shadow:none; }
+.grid.list { grid-template-columns:1fr;gap:8px; }
+.grid.list .thumb { height:auto;min-height:104px;aspect-ratio:5/7;width:76px;border-bottom:none;border-right:1px solid var(--line-soft); }
+.grid.list .name { min-height:0;font-size:14px; }
+.grid.list .body { padding:8px 12px;gap:4px; }
+.grid.list .prow { min-height:43px; }
+.grid.list .padd { grid-template-columns:24px minmax(0,1fr) 24px; }
+.bar { background:var(--surface);color:var(--ink);border-top:1px solid var(--line);box-shadow:0 -3px 18px rgba(19,43,69,.10);padding:8px 0 calc(8px + env(safe-area-inset-bottom)); }
+.bar .sum { flex-direction:row;align-items:center;gap:16px; }
+.bar .sum small { color:var(--muted);font-size:12px; }
+.bar .sum b { color:var(--price);font-size:22px;letter-spacing:-.03em; }
+.bar button { background:var(--navy);color:var(--on-navy);border-radius:7px;height:44px; }
+.sheet { border-radius:12px 12px 0 0;box-shadow:0 12px 48px rgba(19,43,69,.22); }
+.sheet-head { padding:16px 20px; }
+.sheet-body { padding:8px 20px; }
+.sheet-foot { padding:16px 20px calc(16px + env(safe-area-inset-bottom)); }
+.sheet-foot .btn,.sheet-foot .clear,.stepper,.more { border-radius:7px; }
+.sheet-foot .primary { background:var(--navy);color:var(--on-navy); }
+.sheet-foot .total b { color:var(--price); }
+footer { background:var(--surface);border-top:1px solid var(--line);padding-top:20px;color:var(--muted); }
+:root[data-theme=dark] .top .apply-link,:root[data-theme=dark] .search-box button,:root[data-theme=dark] .bar button { background:var(--gold);color:var(--gold-ink);border-color:var(--gold); }
+:root[data-theme=dark] .pill[data-r="A"],:root[data-theme=dark] .plus { background:var(--gold);color:var(--gold-ink); }
+:root[data-theme=dark] .want { border-color:var(--line); }
+@media(min-width:620px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));}.thumb{height:180px}.chips{flex-wrap:wrap}.grid.list .thumb{width:92px;min-height:124px}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(5,minmax(0,1fr));}.grid.list{grid-template-columns:repeat(2,minmax(0,1fr));}.grid.list .body{padding:10px 14px}.grid.list .thumb{width:100px;min-height:135px}.thumb{height:184px}.tools select{min-width:160px}.sheet{left:auto;right:24px;bottom:74px;width:min(480px,calc(100% - 48px));max-height:min(78vh,680px);border-radius:12px}.prow{min-height:43px}}
+@media(min-width:1150px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));}.thumb{height:192px}}
+@media(min-width:1500px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));}.thumb{height:205px}}
+@media(max-width:619px){
+ .top .wrap{min-height:56px;gap:8px}.brand{gap:8px}.brand-mark{width:30px;height:30px}.brand b{font-size:13px}.brand span:not(.brand-mark){font-size:9px}
+ .top .apply-link{font-size:11px;padding:8px 10px;min-height:40px}.top .icon-btn{width:36px;min-height:40px}
+ .search{padding:12px 0 10px}.search-intro{margin-bottom:8px;gap:8px}.search-intro span{font-size:10px}.search-box button{min-width:66px;padding:0 12px}.search-box input{height:44px}.search-box button{height:44px}
+ .hint{font-size:10px}.filters .wrap{grid-template-columns:1fr;gap:0}.chips{padding:8px 0;scrollbar-width:thin}.chip{font-size:12px;min-height:34px}
+ .toolbar{padding:0 0 6px}.status{gap:6px}.status #count{font-size:13px}.status #count b{font-size:14px}.status #updated{font-size:10px}.tools{padding:0 0 8px;display:flex}.tools select{flex:1;font-size:13px}
+ .grid:not(.list){gap:9px}.grid:not(.list) .thumb{height:clamp(148px,42vw,200px)}.grid:not(.list) .body{padding:8px;gap:4px}.grid:not(.list) .name{font-size:13px;min-height:2.8em}.grid:not(.list) .meta{font-size:10px;gap:3px 4px}.grid:not(.list) .meta .pk{display:inline}.grid:not(.list) .prow{min-height:44px;border-radius:6px}.grid:not(.list) .padd{grid-template-columns:18px minmax(0,1fr) 22px;padding:0 4px;gap:3px}
+ .grid:not(.list) .padd .pill,.grid:not(.list) .padd .plus{display:grid}.grid:not(.list) .padd .qty{display:block}.grid:not(.list) .pill{min-width:18px;padding:0 2px;font-size:10px}
+ .grid:not(.list) .yen{font-size:16px;text-align:right}.grid:not(.list) .prow:has(.pminus) .yen{font-size:14px}.grid:not(.list) .pminus{width:28px}.grid:not(.list) .plus{width:21px;height:21px}
+ .bar .sum{flex-direction:column;align-items:flex-start;gap:0}.bar .sum b{font-size:19px}.bar button{font-size:13px;padding:0 14px}.sheet-head,.sheet-body,.sheet-foot{padding-inline:14px}
+}
+@media(max-width:350px){.brand span:not(.brand-mark){display:none}.top-actions{gap:4px}.top .apply-link{padding-inline:7px}.grid:not(.list) .padd{grid-template-columns:17px minmax(0,1fr) 18px}.grid:not(.list) .yen{font-size:14px}.grid:not(.list) .plus{width:18px;height:18px}}
+@media(hover:hover){.card:hover{border-color:#9bb0c4;box-shadow:0 2px 9px rgba(19,44,68,.10)}.padd:not(:disabled):hover{background:var(--line-soft)}.top .apply-link:hover,.search-box button:hover,.bar button:hover{filter:brightness(1.09)}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <div class="brand"><b>ポケカ買取ラボ</b><span>買取価格検索</span></div>
+    <div class="brand"><span class="brand-mark" aria-hidden="true">PK</span><div class="brand-copy"><b>ポケカ買取ラボ</b><span>BUYBACK COUNTER</span></div></div>
     <div class="top-actions">
       <a class="apply-link" href="https://mocha0908.github.io/PKlab/entry.html" rel="noopener">買取を申し込む</a>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="表示の明るさを切り替え">◐</button>
@@ -224,8 +346,9 @@ footer p { margin: 4px 0; }
 
 <section class="search">
   <div class="wrap">
+    <div class="search-intro"><h1>買取価格検索</h1><span>カード名・型番で簡単検索</span></div>
     <form class="search-box" id="searchForm" role="search">
-      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="カード名・型番で検索" aria-label="カード名または型番で検索">
+      <div class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="カード名・型番で検索" aria-label="カード名または型番で検索"></div>
       <button type="submit">検索</button>
     </form>
     <p class="hint">例：ピカチュウ ／ 201/165 ／ リザードン SAR</p>
@@ -237,7 +360,7 @@ footer p { margin: 4px 0; }
     <div class="chips" id="rarityChips" role="group" aria-label="レアリティで絞り込み"></div>
     <div class="toolbar">
       <div class="status" aria-live="polite"><span id="count">読み込み中…</span><span id="updated"></span></div>
-      <div class="seg" role="group" aria-label="表示の切り替え"><button type="button" data-view="tile" aria-pressed="true" aria-label="タイル表示（3列）">▦</button><button type="button" data-view="list" aria-pressed="false" aria-label="リスト表示">☰</button></div>
+      <div class="seg" role="group" aria-label="表示の切り替え"><button type="button" data-view="tile" aria-pressed="true" aria-label="カード表示">▦</button><button type="button" data-view="list" aria-pressed="false" aria-label="リスト表示">☰</button></div>
     </div>
     <div class="tools">
       <select id="sort" aria-label="並び順">
