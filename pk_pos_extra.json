@@ -82,6 +82,26 @@
   {
     "rarity": "保証",
     "code": "",
+    "name": "【POS専用】30th 復刻保証",
+    "image": "",
+    "priceA": 300,
+    "priceB": 300,
+    "priceC": 300,
+    "priceD": 300
+  },
+  {
+    "rarity": "保証",
+    "code": "",
+    "name": "【POS専用】30th SAR保証",
+    "image": "",
+    "priceA": 800,
+    "priceB": 800,
+    "priceC": 800,
+    "priceD": 800
+  },
+  {
+    "rarity": "保証",
+    "code": "",
     "name": "【POS専用】30th保証1センチ10円",
     "image": "",
     "priceA": 10,
@@ -272,7 +292,7 @@
   {
     "rarity": "保証",
     "code": "",
-    "name": "【POS専用】テラフェスノーマル保証",
+    "name": "【POS専用】SV8aノーマル保証",
     "image": "",
     "priceA": 2,
     "priceB": 2,
@@ -282,27 +302,37 @@
   {
     "rarity": "保証",
     "code": "",
-    "name": "【POS専用】テラフェスR保証",
+    "name": "【POS専用】SV8aR保証",
     "image": "",
-    "priceA": 2,
-    "priceB": 2,
-    "priceC": 2,
-    "priceD": 2
+    "priceA": 1,
+    "priceB": 1,
+    "priceC": 1,
+    "priceD": 1
   },
   {
     "rarity": "保証",
     "code": "",
-    "name": "【POS専用】テラフェスモンボ保証",
+    "name": "【POS専用】SV8aRR保証",
     "image": "",
-    "priceA": 10,
-    "priceB": 10,
-    "priceC": 10,
-    "priceD": 10
+    "priceA": 20,
+    "priceB": 20,
+    "priceC": 20,
+    "priceD": 20
   },
   {
     "rarity": "保証",
     "code": "",
-    "name": "【POS専用】テラフェスマスボ保証",
+    "name": "【POS専用】SV8aモンボ保証",
+    "image": "",
+    "priceA": 20,
+    "priceB": 20,
+    "priceC": 20,
+    "priceD": 20
+  },
+  {
+    "rarity": "保証",
+    "code": "",
+    "name": "【POS専用】SV8aマスボ保証",
     "image": "",
     "priceA": 40,
     "priceB": 40,
@@ -324,10 +354,10 @@
     "code": "",
     "name": "【POS専用】SV4a R保証",
     "image": "",
-    "priceA": 2,
-    "priceB": 2,
-    "priceC": 2,
-    "priceD": 2
+    "priceA": 1,
+    "priceB": 1,
+    "priceC": 1,
+    "priceD": 1
   },
   {
     "rarity": "保証",
@@ -378,25 +408,5 @@
     "priceB": 10,
     "priceC": 10,
     "priceD": 10
-  },
-  {
-    "rarity": "保証",
-    "code": "",
-    "name": "【POS専用】25th ノーマル保証",
-    "image": "",
-    "priceA": 20,
-    "priceB": 20,
-    "priceC": 20,
-    "priceD": 20
-  },
-  {
-    "rarity": "保証",
-    "code": "",
-    "name": "【POS専用】25th エネルギー保証",
-    "image": "",
-    "priceA": 20,
-    "priceB": 20,
-    "priceC": 20,
-    "priceD": 20
   }
 ]
