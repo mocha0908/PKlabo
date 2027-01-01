@@ -82,12 +82,12 @@
   {
     "rarity": "保証",
     "code": "",
-    "name": "【POS専用】30th保証1円",
+    "name": "【POS専用】30th保証1センチ10円",
     "image": "",
-    "priceA": 1,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 1
+    "priceA": 10,
+    "priceB": 10,
+    "priceC": 10,
+    "priceD": 10
   },
   {
     "rarity": "保証",
@@ -164,10 +164,10 @@
     "code": "",
     "name": "【POS専用】151AR保証",
     "image": "",
-    "priceA": 400,
-    "priceB": 400,
-    "priceC": 400,
-    "priceD": 400
+    "priceA": 500,
+    "priceB": 500,
+    "priceC": 500,
+    "priceD": 500
   },
   {
     "rarity": "保証",
@@ -192,12 +192,12 @@
   {
     "rarity": "保証",
     "code": "",
-    "name": "【POS専用】B/Wノーマル保証",
+    "name": "【POS専用】B/Wノーマル保証1センチ10円",
     "image": "",
-    "priceA": 1,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 1
+    "priceA": 10,
+    "priceB": 10,
+    "priceC": 10,
+    "priceD": 10
   },
   {
     "rarity": "保証",
@@ -352,12 +352,12 @@
   {
     "rarity": "保証",
     "code": "",
-    "name": "【POS専用】m2ノーマル",
+    "name": "【POS専用】m2ノーマル保証1センチ10円",
     "image": "",
-    "priceA": 1,
-    "priceB": 1,
-    "priceC": 1,
-    "priceD": 1
+    "priceA": 10,
+    "priceB": 10,
+    "priceC": 10,
+    "priceD": 10
   },
   {
     "rarity": "保証",
